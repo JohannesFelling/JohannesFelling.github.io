@@ -45,7 +45,7 @@ h2{font-family:var(--titel);font-weight:700;font-size:1.7rem;letter-spacing:2px;
 
 /* Fragen */
 .frage-nr{display:flex;justify-content:space-between;gap:8px}
-.frage{font-size:1.35rem;font-weight:800;margin:10px 0 18px;line-height:1.35}
+.frage{font-size:1.35rem;font-weight:800;margin:10px 0 18px;line-height:1.35;white-space:pre-line}
 .optionen{display:grid;gap:10px}
 .opt{border:1px solid var(--linie);background:var(--panel2);border-radius:12px;padding:14px 16px;font-size:1.05rem;text-align:left;cursor:pointer;color:var(--text);font-family:inherit;font-weight:600;transition:border-color .15s}
 .opt:hover:not(:disabled){border-color:var(--akzent)}
@@ -342,3 +342,4 @@ textarea.offen-feld:focus{border-color:var(--akzent);box-shadow:0 0 0 3px var(--
 .db-text small{opacity:.85}
 .db-knoepfe{display:flex;gap:8px}
 .db-knoepfe .mini-knopf{flex:1;padding:11px}
+.hoer-knopf{margin:0 8px 14px 0}

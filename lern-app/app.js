@@ -667,7 +667,8 @@ function frageZeigen() {
       el("b", {}, ok ? (duell ? zufall(person.lob) : [`${zufall(person.lob)} +`, punkte(person.id, 1)]) : "Knapp daneben."),
       extra || null,
       !ok && !extra ? el("div", {}, "Richtig ist: ", el("b", {}, [].concat(q.antwort)[0])) : null,
-      q.erklaerung ? el("div", {}, "💡 ", q.erklaerung) : null));
+      q.erklaerung ? el("div", {}, "💡 ", q.erklaerung) : null,
+      q.hoeren ? el("div", { class: "klein" }, "🔊 Gesprochen wurde: „", q.hoeren, "“") : null));
     const w = !test && !duell && wissenFuer(q);
     if (w) feedback.append(el("details", { class: "erklaer-mehr" }, el("summary", {}, `📖 Ausführlich erklärt: ${w.titel}`), el("div", { class: "wissen-text" }, vorleseKnopf(w), ...wissenInhalt(w))));
     weiter.hidden = false; setTimeout(() => weiter.focus(), 0);
@@ -691,7 +692,7 @@ function frageZeigen() {
     } }, test ? "Antwort abgeben" : "Prüfen ✔");
     if (muendlich()) {
       const info = el("div");
-      const mik = el("button", { class: "mikro klein-mikro", onclick: () => { if (!fertig) zuhoeren("de-AT", mik, alts => { ta.value = (ta.value ? ta.value + " " : "") + alts[0]; }, info); } }, ic("mikro"));
+      const mik = el("button", { class: "mikro klein-mikro", onclick: () => { if (!fertig) zuhoeren(q.sprache || "de-AT", mik, alts => { ta.value = (ta.value ? ta.value + " " : "") + alts[0]; }, info); } }, ic("mikro"));
       teil = el("div", {}, mik, el("p", { class: "klein mitte" }, "Tippe aufs Mikro und erzähl – du kannst mehrmals sprechen."), info, ta, abgeben);
     } else { teil = el("div", {}, ta, abgeben); setTimeout(() => ta.focus(), 50); }
   } else if (q.typ === "karte") {
@@ -753,7 +754,19 @@ function frageZeigen() {
     el("div", { class: "karte pop frage-karte" },
       el("div", { class: "frage-nr" }, el("span", { class: "label" }, `${test ? "Test" : "Frage"} ${runde.i + 1} / ${runde.fragen.length}`), el("span", { class: "label" }, q.art || "")),
       SR && q.typ !== "karte" && !fertig ? modusWahl(() => { try { if (HOERT) HOERT.abort(); } catch (e) {} if (!fertig) frageZeigen(); }, true) : null,
-      el("p", { class: "frage" }, q.frage), q.karte && q.typ !== "karte" ? kartePlatz(q.karte) : null, teil, feedback, weiter));
+      el("p", { class: "frage" }, q.frage), q.hoeren ? hoerKnopf(q.hoeren) : null, q.karte && q.typ !== "karte" ? kartePlatz(q.karte) : null, teil, feedback, weiter));
+}
+
+// Listening: der Text wird nur vorgelesen (englische Stimme), nicht angezeigt
+function hoerKnopf(text) {
+  if (!window.speechSynthesis) return el("p", { class: "klein" }, "Text: „" + text + "“");
+  let n = 0;
+  const k = el("button", { class: "knopf zweit hoer-knopf", type: "button", onclick: () => {
+    try { if (HOERT) HOERT.abort(); } catch (e) {}
+    n++; vorlesen(text, "en-GB"); k.lastChild.textContent = "Nochmal anhören";
+    if (n === 2) k.after(el("button", { class: "knopf zweit hoer-knopf", type: "button", onclick: () => { try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = "en-GB"; u.rate = .7; const v = speechSynthesis.getVoices().find(v => /^en/i.test(v.lang)); if (v) u.voice = v; speechSynthesis.speak(u); } catch (e) {} } }, "🐢 Langsam"));
+  } }, "🔊 ", el("span", {}, "Anhören"));
+  return k;
 }
 
 function naechste() { runde.i++; if (runde.i < runde.fragen.length) frageZeigen(); else ergebnis(); }
