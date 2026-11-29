@@ -349,3 +349,6 @@ textarea.offen-feld:focus{border-color:var(--akzent);box-shadow:0 0 0 3px var(--
 .marke-u.klein{margin:0 0 0 6px;font-size:.7rem;padding:2px 7px;vertical-align:middle}
 mark.gelb{background:linear-gradient(transparent 55%,rgba(255,225,77,.55) 55%);color:inherit;padding:0 1px}
 .ts-punkt.ts-markiert{border-left:4px solid #ffe14d;padding-left:8px}
+.gs-zeile{align-items:center;gap:8px}
+.gs-rechts{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.gs-weg{font:inherit;font-size:.78rem;font-weight:700;padding:5px 10px;border-radius:999px;border:1px solid rgba(255,90,90,.6);background:transparent;color:#ff8a8a;cursor:pointer}

@@ -1435,6 +1435,20 @@ async function elternReset(p, f, st, lokal) {
   try { await fb.F.setDoc(fb.F.doc(fb.db, "fortschritt", st._uid), { stand, kind: p.id, zeit: fb.F.serverTimestamp() }); elternLaden(); }
   catch (e) { console.error(e); alert("Zurücksetzen hat nicht geklappt. Wahrscheinlich fehlt in Firebase noch die neue Regel, die dem Papa-Konto das Ändern erlaubt."); }
 }
+// Eingelösten Gutschein wegnehmen: aus dem Profil des Kindes löschen (Kinder-Handy übernimmt den Stand über _reset)
+async function elternGutscheinWeg(p, g, st, lokal) {
+  if (!confirm(`Gutschein „${g.was}“ (${g.code}) von ${p.name} als eingelöst wegnehmen?`)) return;
+  if (lokal) {
+    try { const k = key(p.id, PROFIL), pr = JSON.parse(localStorage.getItem(k) || "{}"); pr.gutscheine = (pr.gutscheine || []).filter(x => x.code !== g.code); localStorage.setItem(k, JSON.stringify(pr)); } catch (e) {}
+    elternStart(); return;
+  }
+  if (!st._uid) return;
+  const stand = Object.fromEntries(Object.entries(st).filter(([k]) => !k.startsWith("_") || k === PROFIL));
+  stand[PROFIL] = Object.assign({}, stand[PROFIL], { gutscheine: ((stand[PROFIL] || {}).gutscheine || []).filter(x => x.code !== g.code) });
+  stand._reset = Date.now();
+  try { await fb.F.setDoc(fb.F.doc(fb.db, "fortschritt", st._uid), { stand, kind: p.id, zeit: fb.F.serverTimestamp() }); elternLaden(); }
+  catch (e) { console.error(e); alert("Wegnehmen hat nicht geklappt. Bitte Internet prüfen und nochmal versuchen."); }
+}
 function kindStatistik(p, st, dateien, lokal) {
   const pr = Object.assign(PROFIL_LEER(), st[PROFIL] || {});
   const tage = []; for (let i = 13; i >= 0; i--) { const d = new Date(); d.setDate(d.getDate() - i); tage.push(heute(d)); }
@@ -1471,7 +1485,10 @@ function kindStatistik(p, st, dateien, lokal) {
     }),
     el("div", { class: "karte" }, el("div", { class: "label" }, `Gutscheine (${pr.gutscheine.length})`),
       pr.gutscheine.length ? null : el("p", { class: "klein" }, "Noch keine."),
-      ...pr.gutscheine.slice().reverse().map(g => el("div", { class: "zeile" }, el("span", {}, `${g.was} · ${g.grund}`), el("b", { class: "code" }, `${datumDE(g.datum)} ${g.code}`)))),
+      pr.gutscheine.length && !nurLesen() ? el("p", { class: "klein" }, "Eingelöst? Mit „Wegnehmen“ verschwindet der Gutschein auch beim Kind.") : null,
+      ...pr.gutscheine.slice().reverse().map(g => el("div", { class: "zeile gs-zeile" }, el("span", {}, `${g.was} · ${g.grund}`),
+        el("span", { class: "gs-rechts" }, el("b", { class: "code" }, `${datumDE(g.datum)} ${g.code}`),
+          nurLesen() ? null : el("button", { class: "gs-weg", onclick: () => elternGutscheinWeg(p, g, st, lokal) }, "Wegnehmen"))))),
     el("div", { class: "karte" }, el("div", { class: "label" }, "Verlauf (zuletzt)"),
       pr.log.length ? null : el("p", { class: "klein" }, "Noch keine Aktivitäten."),
       ...pr.log.slice(-40).reverse().map(e => el("div", { class: "zeile" }, el("span", {}, `${datumDE(e.d)} ${e.t} · ${fachName(e.f)} · ${e.art}${e.titel ? " · " + e.titel : ""}`), el("b", {}, e.erg || "")))));
