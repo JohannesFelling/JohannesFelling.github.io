@@ -2,6 +2,38 @@
  "titel": "Englisch-Helden",
  "untertitel": "Workbook Unit 3 (Halloween) & Unit 4 (What an animal!)",
  "platzhalter": false,
+ "podcast": [
+  {
+   "titel": "Unregelmäßige Verben",
+   "kurz": "Die Past-Simple-Formen aus deiner Liste, in Gruppen gelernt.",
+   "kapitel": [
+    {
+     "titel": "Warum unregelmäßig?",
+     "text": "Hallo Valentin!\nHeute geht's um die unregelmäßigen Verben.\nDu kennst das Past Simple schon. Damit erzählst du, was gestern passiert ist.\nBei normalen Verben hängst du einfach e d an. Play wird played. Fertig.\nAber bei deiner Liste klappt das nicht.\nGo wird nicht goed. Go wird went.\nSolche Verben heißen unregelmäßig.\nDie muss man auswendig lernen. Aber keine Sorge.\nMit ein paar Tricks geht das viel leichter.\nDer wichtigste Trick: Lern sie in Gruppen.\nUnd sag sie immer laut. Grundform, Past Simple, Deutsch.\nAlso: go, went, gehen. Sag's mal mit.\nUnd das erste Verb auf deiner Liste ist gleich ein Sonderfall.\nBe heißt sein.\nIm Past Simple hat es zwei Formen: was und were.\nI was, he was, she was, it was.\nAber: we were, you were, they were.\nAchtung, Falle! Thor was strong. Die Avengers were strong.\nMerk dir: einer, was. Mehrere, were."
+    },
+    {
+     "titel": "Die Faulen: Formen, die gleich bleiben",
+     "text": "Jetzt kommt die leichteste Gruppe.\nIch nenne sie die Faulen.\nDiese Verben ändern sich im Past Simple gar nicht.\nCost, cost. Kosten.\nCut, cut. Schneiden.\nHit, hit. Schlagen oder treffen.\nLet, let. Lassen.\nPut, put. Legen oder stellen.\nUnd read, read. Lesen.\nBei read gibt es aber einen Trick.\nMan schreibt es gleich. Aber man spricht es anders.\nHeute heißt es „ried“. Gestern heißt es „red“, wie die Farbe Rot.\nDenk mal mit: Yesterday Hulk hit the wall. Hit bleibt hit.\nSechs Verben, null Arbeit. Super, oder?"
+    },
+    {
+     "titel": "Die ought- und aught-Familie",
+     "text": "Nächste Gruppe. Die klingt fast gleich.\nBring wird brought. Bringen.\nBuy wird bought. Kaufen.\nThink wird thought. Denken.\nCatch wird caught. Fangen.\nTeach wird taught. Unterrichten.\nAchtung, Falle!\nBrought und bought sehen sich sehr ähnlich.\nBrought hat ein r. Wie bRing.\nBought hat kein r. Wie buy.\nUnd thought und taught?\nThought kommt von think, denken. Mit t h am Anfang, wie think.\nTaught kommt von teach, unterrichten. Mit t und a, wie teach.\nHawkeye bought a new bow. Shuri taught Spider-Man.\nSag sie dreimal hintereinander. Dann sitzen sie."
+    },
+    {
+     "titel": "Die mit t am Ende",
+     "text": "Viele Verben enden im Past Simple auf t.\nFeel wird felt. Fühlen.\nKeep wird kept. Behalten.\nSleep wird slept. Schlafen.\nDa wird aus dem langen i ein kurzes e. Hör mal: sleep, slept.\nLend wird lent. Ausleihen.\nSend wird sent. Schicken.\nSpend wird spent. Ausgeben oder verbringen.\nDa wird aus dem d einfach ein t.\nUnd dann noch zwei Wichtige.\nLeave wird left. Verlassen.\nLose wird lost. Verlieren.\nAchtung, Falle!\nFelt kommt von feel, fühlen. Fell kommt von fall, fallen.\nHulk fell down the stairs. Spider-Man felt tired.\nUnd lent ist nicht left. Lent ist ausleihen. Left ist verlassen."
+    },
+    {
+     "titel": "Der Vokal tanzt",
+     "text": "Bei dieser Gruppe ändert sich nur ein Buchstabe in der Mitte.\nBegin, began. Beginnen.\nDrink, drank. Trinken.\nSing, sang. Singen.\nSwim, swam. Schwimmen.\nAus dem i wird ein a.\nUnd dann die mit o.\nBreak, broke. Choose, chose. Speak, spoke.\nDrive, drove. Ride, rode. Write, wrote. Wake, woke. Wear, wore.\nUnd ein paar mit ew.\nDraw, drew. Fly, flew. Grow, grew. Know, knew. Throw, threw.\nThor threw his hammer. Captain Marvel flew over the mountains.\nKlingt fast wie ein Lied, oder?"
+    },
+    {
+     "titel": "Die Einzelgänger und Zusammenfassung",
+     "text": "Zum Schluss die Einzelgänger. Die passen in keine Gruppe.\nGo, went. Gehen.\nDo, did. Machen oder tun.\nMake, made. Auch machen.\nHave, had. Haben.\nSay, said. Sagen.\nSee, saw. Sehen.\nEat, ate. Essen.\nCome, came. Kommen.\nGive, gave. Geben.\nTake, took. Nehmen.\nWin, won. Gewinnen.\nRun, ran. Laufen.\nAchtung, Falle! Saw kommt von see, nicht von say. Say wird said.\nUnd jetzt die Zusammenfassung.\nUnregelmäßige Verben bekommen nie e d.\nLern sie in Gruppen: die Faulen, die ought-Familie, die mit t, die tanzenden Vokale und die Einzelgänger.\nSag sie immer laut: Grundform, Past Simple, Deutsch.\nUnd jetzt ab zum Kapiteltest. Du schaffst das!"
+    }
+   ]
+  }
+ ],
  "thema": "helden",
  "fragen": [
   {
@@ -893,6 +925,4678 @@
    ],
    "erklaerung": "c-h-i-m-p-a-n-z-e-e.",
    "id": "ve077"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „be“ (sein)?",
+   "antwort": [
+    "was",
+    "were",
+    "was / were",
+    "was/were",
+    "was or were"
+   ],
+   "erklaerung": "be – was / were – sein. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-01"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „become“ (werden)?",
+   "antwort": [
+    "became"
+   ],
+   "erklaerung": "become – became – werden. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-02"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „begin“ (beginnen)?",
+   "antwort": [
+    "began"
+   ],
+   "erklaerung": "begin – began – beginnen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-03"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „break“ (brechen)?",
+   "antwort": [
+    "broke"
+   ],
+   "erklaerung": "break – broke – brechen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-04"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „bring“ (bringen)?",
+   "antwort": [
+    "brought"
+   ],
+   "erklaerung": "bring – brought – bringen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-05"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „build“ (bauen)?",
+   "antwort": [
+    "built"
+   ],
+   "erklaerung": "build – built – bauen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-06"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „buy“ (kaufen)?",
+   "antwort": [
+    "bought"
+   ],
+   "erklaerung": "buy – bought – kaufen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-07"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „catch“ (fangen)?",
+   "antwort": [
+    "caught"
+   ],
+   "erklaerung": "catch – caught – fangen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-08"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „choose“ (wählen)?",
+   "antwort": [
+    "chose"
+   ],
+   "erklaerung": "choose – chose – wählen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-09"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „come“ (kommen)?",
+   "antwort": [
+    "came"
+   ],
+   "erklaerung": "come – came – kommen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-10"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „cost“ (kosten)?",
+   "antwort": [
+    "cost"
+   ],
+   "erklaerung": "cost – cost – kosten. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-11"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „cut“ (schneiden)?",
+   "antwort": [
+    "cut"
+   ],
+   "erklaerung": "cut – cut – schneiden. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-12"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „do“ (machen / tun)?",
+   "antwort": [
+    "did"
+   ],
+   "erklaerung": "do – did – machen / tun. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-13"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „draw“ (zeichnen)?",
+   "antwort": [
+    "drew"
+   ],
+   "erklaerung": "draw – drew – zeichnen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-14"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „drink“ (trinken)?",
+   "antwort": [
+    "drank"
+   ],
+   "erklaerung": "drink – drank – trinken. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-15"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „drive“ (fahren)?",
+   "antwort": [
+    "drove"
+   ],
+   "erklaerung": "drive – drove – fahren. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-16"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „eat“ (essen)?",
+   "antwort": [
+    "ate"
+   ],
+   "erklaerung": "eat – ate – essen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-17"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „fall“ (fallen)?",
+   "antwort": [
+    "fell"
+   ],
+   "erklaerung": "fall – fell – fallen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-18"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „feel“ (fühlen)?",
+   "antwort": [
+    "felt"
+   ],
+   "erklaerung": "feel – felt – fühlen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-19"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „find“ (finden)?",
+   "antwort": [
+    "found"
+   ],
+   "erklaerung": "find – found – finden. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-20"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „fly“ (fliegen)?",
+   "antwort": [
+    "flew"
+   ],
+   "erklaerung": "fly – flew – fliegen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-21"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „forget“ (vergessen)?",
+   "antwort": [
+    "forgot"
+   ],
+   "erklaerung": "forget – forgot – vergessen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-22"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „get“ (bekommen)?",
+   "antwort": [
+    "got"
+   ],
+   "erklaerung": "get – got – bekommen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-23"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „give“ (geben)?",
+   "antwort": [
+    "gave"
+   ],
+   "erklaerung": "give – gave – geben. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-24"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „go“ (gehen)?",
+   "antwort": [
+    "went"
+   ],
+   "erklaerung": "go – went – gehen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-25"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „grow“ (wachsen)?",
+   "antwort": [
+    "grew"
+   ],
+   "erklaerung": "grow – grew – wachsen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-26"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „have“ (haben)?",
+   "antwort": [
+    "had"
+   ],
+   "erklaerung": "have – had – haben. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-27"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „hear“ (hören)?",
+   "antwort": [
+    "heard"
+   ],
+   "erklaerung": "hear – heard – hören. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-28"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „hit“ (schlagen / treffen)?",
+   "antwort": [
+    "hit"
+   ],
+   "erklaerung": "hit – hit – schlagen / treffen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-29"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „hold“ (halten)?",
+   "antwort": [
+    "held"
+   ],
+   "erklaerung": "hold – held – halten. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-30"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „keep“ (behalten)?",
+   "antwort": [
+    "kept"
+   ],
+   "erklaerung": "keep – kept – behalten. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-31"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „know“ (wissen)?",
+   "antwort": [
+    "knew"
+   ],
+   "erklaerung": "know – knew – wissen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-32"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „leave“ (verlassen)?",
+   "antwort": [
+    "left"
+   ],
+   "erklaerung": "leave – left – verlassen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-33"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „lend“ (ausleihen)?",
+   "antwort": [
+    "lent"
+   ],
+   "erklaerung": "lend – lent – ausleihen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-34"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „let“ (lassen)?",
+   "antwort": [
+    "let"
+   ],
+   "erklaerung": "let – let – lassen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-35"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „lose“ (verlieren)?",
+   "antwort": [
+    "lost"
+   ],
+   "erklaerung": "lose – lost – verlieren. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-36"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „make“ (machen)?",
+   "antwort": [
+    "made"
+   ],
+   "erklaerung": "make – made – machen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-37"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „meet“ (treffen)?",
+   "antwort": [
+    "met"
+   ],
+   "erklaerung": "meet – met – treffen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-38"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „pay“ (bezahlen)?",
+   "antwort": [
+    "paid"
+   ],
+   "erklaerung": "pay – paid – bezahlen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-39"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „put“ (legen / stellen)?",
+   "antwort": [
+    "put"
+   ],
+   "erklaerung": "put – put – legen / stellen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-40"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „read“ (lesen)?",
+   "antwort": [
+    "read"
+   ],
+   "erklaerung": "read – read – lesen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-41"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „ride“ (reiten / fahren)?",
+   "antwort": [
+    "rode"
+   ],
+   "erklaerung": "ride – rode – reiten / fahren. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-42"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „run“ (laufen)?",
+   "antwort": [
+    "ran"
+   ],
+   "erklaerung": "run – ran – laufen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-43"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „say“ (sagen)?",
+   "antwort": [
+    "said"
+   ],
+   "erklaerung": "say – said – sagen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-44"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „see“ (sehen)?",
+   "antwort": [
+    "saw"
+   ],
+   "erklaerung": "see – saw – sehen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-45"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „sell“ (verkaufen)?",
+   "antwort": [
+    "sold"
+   ],
+   "erklaerung": "sell – sold – verkaufen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-46"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „send“ (schicken)?",
+   "antwort": [
+    "sent"
+   ],
+   "erklaerung": "send – sent – schicken. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-47"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „sing“ (singen)?",
+   "antwort": [
+    "sang"
+   ],
+   "erklaerung": "sing – sang – singen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-48"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „sit“ (sitzen)?",
+   "antwort": [
+    "sat"
+   ],
+   "erklaerung": "sit – sat – sitzen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-49"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „sleep“ (schlafen)?",
+   "antwort": [
+    "slept"
+   ],
+   "erklaerung": "sleep – slept – schlafen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-50"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „speak“ (sprechen)?",
+   "antwort": [
+    "spoke"
+   ],
+   "erklaerung": "speak – spoke – sprechen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-51"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „spend“ (ausgeben / verbringen)?",
+   "antwort": [
+    "spent"
+   ],
+   "erklaerung": "spend – spent – ausgeben / verbringen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-52"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „stand“ (stehen)?",
+   "antwort": [
+    "stood"
+   ],
+   "erklaerung": "stand – stood – stehen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-53"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „swim“ (schwimmen)?",
+   "antwort": [
+    "swam"
+   ],
+   "erklaerung": "swim – swam – schwimmen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-54"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „take“ (nehmen)?",
+   "antwort": [
+    "took"
+   ],
+   "erklaerung": "take – took – nehmen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-55"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „teach“ (unterrichten)?",
+   "antwort": [
+    "taught"
+   ],
+   "erklaerung": "teach – taught – unterrichten. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-56"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „tell“ (erzählen)?",
+   "antwort": [
+    "told"
+   ],
+   "erklaerung": "tell – told – erzählen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-57"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „think“ (denken)?",
+   "antwort": [
+    "thought"
+   ],
+   "erklaerung": "think – thought – denken. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-58"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „throw“ (werfen)?",
+   "antwort": [
+    "threw"
+   ],
+   "erklaerung": "throw – threw – werfen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-59"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „understand“ (verstehen)?",
+   "antwort": [
+    "understood"
+   ],
+   "erklaerung": "understand – understood – verstehen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-60"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „wake“ (aufwachen)?",
+   "antwort": [
+    "woke"
+   ],
+   "erklaerung": "wake – woke – aufwachen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-61"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „wear“ (tragen)?",
+   "antwort": [
+    "wore"
+   ],
+   "erklaerung": "wear – wore – tragen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-62"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „win“ (gewinnen)?",
+   "antwort": [
+    "won"
+   ],
+   "erklaerung": "win – won – gewinnen. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-63"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Past Simple",
+   "frage": "Past Simple von „write“ (schreiben)?",
+   "antwort": [
+    "wrote"
+   ],
+   "erklaerung": "write – wrote – schreiben. (Liste „Irregular Verbs – Past Simple“)",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-64"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „sein“ auf Englisch? (Grundform)",
+   "antwort": [
+    "be"
+   ],
+   "erklaerung": "sein = be (Past Simple: was / were).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-65"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „werden“ auf Englisch? (Grundform)",
+   "antwort": [
+    "become"
+   ],
+   "erklaerung": "werden = become (Past Simple: became).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-66"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „beginnen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "begin"
+   ],
+   "erklaerung": "beginnen = begin (Past Simple: began).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-67"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „brechen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "break"
+   ],
+   "erklaerung": "brechen = break (Past Simple: broke).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-68"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „bringen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "bring"
+   ],
+   "erklaerung": "bringen = bring (Past Simple: brought).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-69"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „bauen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "build"
+   ],
+   "erklaerung": "bauen = build (Past Simple: built).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-70"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „kaufen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "buy"
+   ],
+   "erklaerung": "kaufen = buy (Past Simple: bought).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-71"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „fangen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "catch"
+   ],
+   "erklaerung": "fangen = catch (Past Simple: caught).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-72"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „wählen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "choose"
+   ],
+   "erklaerung": "wählen = choose (Past Simple: chose).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-73"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „kommen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "come"
+   ],
+   "erklaerung": "kommen = come (Past Simple: came).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-74"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „kosten“ auf Englisch? (Grundform)",
+   "antwort": [
+    "cost"
+   ],
+   "erklaerung": "kosten = cost (Past Simple: cost).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-75"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „schneiden“ auf Englisch? (Grundform)",
+   "antwort": [
+    "cut"
+   ],
+   "erklaerung": "schneiden = cut (Past Simple: cut).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-76"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "„machen / tun“ – wie heißt die Grundform auf Englisch? (Past Simple: did)",
+   "antwort": [
+    "do"
+   ],
+   "erklaerung": "machen / tun = do (Past Simple: did).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-77"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „zeichnen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "draw"
+   ],
+   "erklaerung": "zeichnen = draw (Past Simple: drew).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-78"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „trinken“ auf Englisch? (Grundform)",
+   "antwort": [
+    "drink"
+   ],
+   "erklaerung": "trinken = drink (Past Simple: drank).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-79"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "„fahren“ – wie heißt die Grundform auf Englisch? (Past Simple: drove)",
+   "antwort": [
+    "drive"
+   ],
+   "erklaerung": "fahren = drive (Past Simple: drove).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-80"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „essen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "eat"
+   ],
+   "erklaerung": "essen = eat (Past Simple: ate).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-81"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „fallen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "fall"
+   ],
+   "erklaerung": "fallen = fall (Past Simple: fell).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-82"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „fühlen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "feel"
+   ],
+   "erklaerung": "fühlen = feel (Past Simple: felt).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-83"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „finden“ auf Englisch? (Grundform)",
+   "antwort": [
+    "find"
+   ],
+   "erklaerung": "finden = find (Past Simple: found).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-84"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „fliegen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "fly"
+   ],
+   "erklaerung": "fliegen = fly (Past Simple: flew).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-85"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „vergessen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "forget"
+   ],
+   "erklaerung": "vergessen = forget (Past Simple: forgot).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-86"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „bekommen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "get"
+   ],
+   "erklaerung": "bekommen = get (Past Simple: got).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-87"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „geben“ auf Englisch? (Grundform)",
+   "antwort": [
+    "give"
+   ],
+   "erklaerung": "geben = give (Past Simple: gave).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-88"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „gehen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "go"
+   ],
+   "erklaerung": "gehen = go (Past Simple: went).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-89"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „wachsen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "grow"
+   ],
+   "erklaerung": "wachsen = grow (Past Simple: grew).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-90"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „haben“ auf Englisch? (Grundform)",
+   "antwort": [
+    "have"
+   ],
+   "erklaerung": "haben = have (Past Simple: had).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-91"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „hören“ auf Englisch? (Grundform)",
+   "antwort": [
+    "hear"
+   ],
+   "erklaerung": "hören = hear (Past Simple: heard).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-92"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "„schlagen / treffen“ – wie heißt die Grundform auf Englisch? (Past Simple: hit)",
+   "antwort": [
+    "hit"
+   ],
+   "erklaerung": "schlagen / treffen = hit (Past Simple: hit).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-93"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „halten“ auf Englisch? (Grundform)",
+   "antwort": [
+    "hold"
+   ],
+   "erklaerung": "halten = hold (Past Simple: held).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-94"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „behalten“ auf Englisch? (Grundform)",
+   "antwort": [
+    "keep"
+   ],
+   "erklaerung": "behalten = keep (Past Simple: kept).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-95"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „wissen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "know"
+   ],
+   "erklaerung": "wissen = know (Past Simple: knew).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-96"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „verlassen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "leave"
+   ],
+   "erklaerung": "verlassen = leave (Past Simple: left).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-97"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „ausleihen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "lend"
+   ],
+   "erklaerung": "ausleihen = lend (Past Simple: lent).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-98"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „lassen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "let"
+   ],
+   "erklaerung": "lassen = let (Past Simple: let).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-99"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „verlieren“ auf Englisch? (Grundform)",
+   "antwort": [
+    "lose"
+   ],
+   "erklaerung": "verlieren = lose (Past Simple: lost).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-100"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "„machen“ – wie heißt die Grundform auf Englisch? (Past Simple: made)",
+   "antwort": [
+    "make"
+   ],
+   "erklaerung": "machen = make (Past Simple: made).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-101"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "„treffen“ – wie heißt die Grundform auf Englisch? (Past Simple: met)",
+   "antwort": [
+    "meet"
+   ],
+   "erklaerung": "treffen = meet (Past Simple: met).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-102"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „bezahlen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "pay"
+   ],
+   "erklaerung": "bezahlen = pay (Past Simple: paid).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-103"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „legen / stellen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "put"
+   ],
+   "erklaerung": "legen / stellen = put (Past Simple: put).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-104"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „lesen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "read"
+   ],
+   "erklaerung": "lesen = read (Past Simple: read).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-105"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "„reiten / fahren“ – wie heißt die Grundform auf Englisch? (Past Simple: rode)",
+   "antwort": [
+    "ride"
+   ],
+   "erklaerung": "reiten / fahren = ride (Past Simple: rode).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-106"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „laufen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "run"
+   ],
+   "erklaerung": "laufen = run (Past Simple: ran).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-107"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „sagen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "say"
+   ],
+   "erklaerung": "sagen = say (Past Simple: said).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-108"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „sehen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "see"
+   ],
+   "erklaerung": "sehen = see (Past Simple: saw).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-109"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „verkaufen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "sell"
+   ],
+   "erklaerung": "verkaufen = sell (Past Simple: sold).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-110"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „schicken“ auf Englisch? (Grundform)",
+   "antwort": [
+    "send"
+   ],
+   "erklaerung": "schicken = send (Past Simple: sent).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-111"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „singen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "sing"
+   ],
+   "erklaerung": "singen = sing (Past Simple: sang).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-112"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „sitzen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "sit"
+   ],
+   "erklaerung": "sitzen = sit (Past Simple: sat).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-113"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „schlafen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "sleep"
+   ],
+   "erklaerung": "schlafen = sleep (Past Simple: slept).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-114"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „sprechen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "speak"
+   ],
+   "erklaerung": "sprechen = speak (Past Simple: spoke).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-115"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „ausgeben / verbringen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "spend"
+   ],
+   "erklaerung": "ausgeben / verbringen = spend (Past Simple: spent).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-116"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „stehen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "stand"
+   ],
+   "erklaerung": "stehen = stand (Past Simple: stood).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-117"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „schwimmen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "swim"
+   ],
+   "erklaerung": "schwimmen = swim (Past Simple: swam).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-118"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „nehmen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "take"
+   ],
+   "erklaerung": "nehmen = take (Past Simple: took).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-119"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „unterrichten“ auf Englisch? (Grundform)",
+   "antwort": [
+    "teach"
+   ],
+   "erklaerung": "unterrichten = teach (Past Simple: taught).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-120"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „erzählen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "tell"
+   ],
+   "erklaerung": "erzählen = tell (Past Simple: told).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-121"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „denken“ auf Englisch? (Grundform)",
+   "antwort": [
+    "think"
+   ],
+   "erklaerung": "denken = think (Past Simple: thought).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-122"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „werfen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "throw"
+   ],
+   "erklaerung": "werfen = throw (Past Simple: threw).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-123"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „verstehen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "understand"
+   ],
+   "erklaerung": "verstehen = understand (Past Simple: understood).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-124"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „aufwachen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "wake"
+   ],
+   "erklaerung": "aufwachen = wake (Past Simple: woke).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-125"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „tragen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "wear"
+   ],
+   "erklaerung": "tragen = wear (Past Simple: wore).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-126"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „gewinnen“ auf Englisch? (Grundform)",
+   "antwort": [
+    "win"
+   ],
+   "erklaerung": "gewinnen = win (Past Simple: won).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-127"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vokabel",
+   "frage": "Was heißt „schreiben“ auf Englisch? (Grundform)",
+   "antwort": [
+    "write"
+   ],
+   "erklaerung": "schreiben = write (Past Simple: wrote).",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-128"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„became“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "become"
+   ],
+   "erklaerung": "became kommt von become (werden).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-129"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„began“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "begin"
+   ],
+   "erklaerung": "began kommt von begin (beginnen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-130"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„broke“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "break"
+   ],
+   "erklaerung": "broke kommt von break (brechen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-131"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„brought“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "bring"
+   ],
+   "erklaerung": "brought kommt von bring (bringen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-132"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„built“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "build"
+   ],
+   "erklaerung": "built kommt von build (bauen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-133"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„bought“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "buy"
+   ],
+   "erklaerung": "bought kommt von buy (kaufen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-134"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„caught“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "catch"
+   ],
+   "erklaerung": "caught kommt von catch (fangen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-135"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„chose“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "choose"
+   ],
+   "erklaerung": "chose kommt von choose (wählen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-136"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„came“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "come"
+   ],
+   "erklaerung": "came kommt von come (kommen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-137"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„did“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "do"
+   ],
+   "erklaerung": "did kommt von do (machen / tun).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-138"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„drew“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "draw"
+   ],
+   "erklaerung": "drew kommt von draw (zeichnen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-139"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„drank“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "drink"
+   ],
+   "erklaerung": "drank kommt von drink (trinken).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-140"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„drove“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "drive"
+   ],
+   "erklaerung": "drove kommt von drive (fahren).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-141"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„ate“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "eat"
+   ],
+   "erklaerung": "ate kommt von eat (essen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-142"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„fell“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "fall"
+   ],
+   "erklaerung": "fell kommt von fall (fallen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-143"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„felt“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "feel"
+   ],
+   "erklaerung": "felt kommt von feel (fühlen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-144"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„found“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "find"
+   ],
+   "erklaerung": "found kommt von find (finden).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-145"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„flew“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "fly"
+   ],
+   "erklaerung": "flew kommt von fly (fliegen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-146"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„forgot“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "forget"
+   ],
+   "erklaerung": "forgot kommt von forget (vergessen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-147"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„got“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "get"
+   ],
+   "erklaerung": "got kommt von get (bekommen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-148"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„gave“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "give"
+   ],
+   "erklaerung": "gave kommt von give (geben).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-149"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„went“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "go"
+   ],
+   "erklaerung": "went kommt von go (gehen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-150"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„grew“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "grow"
+   ],
+   "erklaerung": "grew kommt von grow (wachsen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-151"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„had“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "have"
+   ],
+   "erklaerung": "had kommt von have (haben).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-152"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„heard“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "hear"
+   ],
+   "erklaerung": "heard kommt von hear (hören).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-153"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„held“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "hold"
+   ],
+   "erklaerung": "held kommt von hold (halten).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-154"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„kept“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "keep"
+   ],
+   "erklaerung": "kept kommt von keep (behalten).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-155"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„knew“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "know"
+   ],
+   "erklaerung": "knew kommt von know (wissen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-156"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„left“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "leave"
+   ],
+   "erklaerung": "left kommt von leave (verlassen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-157"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„lent“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "lend"
+   ],
+   "erklaerung": "lent kommt von lend (ausleihen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-158"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„lost“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "lose"
+   ],
+   "erklaerung": "lost kommt von lose (verlieren).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-159"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„made“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "make"
+   ],
+   "erklaerung": "made kommt von make (machen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-160"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„met“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "meet"
+   ],
+   "erklaerung": "met kommt von meet (treffen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-161"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„paid“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "pay"
+   ],
+   "erklaerung": "paid kommt von pay (bezahlen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-162"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„rode“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "ride"
+   ],
+   "erklaerung": "rode kommt von ride (reiten / fahren).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-163"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„ran“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "run"
+   ],
+   "erklaerung": "ran kommt von run (laufen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-164"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„said“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "say"
+   ],
+   "erklaerung": "said kommt von say (sagen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-165"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„saw“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "see"
+   ],
+   "erklaerung": "saw kommt von see (sehen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-166"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„sold“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "sell"
+   ],
+   "erklaerung": "sold kommt von sell (verkaufen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-167"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„sent“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "send"
+   ],
+   "erklaerung": "sent kommt von send (schicken).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-168"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„sang“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "sing"
+   ],
+   "erklaerung": "sang kommt von sing (singen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-169"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„sat“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "sit"
+   ],
+   "erklaerung": "sat kommt von sit (sitzen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-170"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„slept“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "sleep"
+   ],
+   "erklaerung": "slept kommt von sleep (schlafen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-171"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„spoke“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "speak"
+   ],
+   "erklaerung": "spoke kommt von speak (sprechen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-172"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„spent“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "spend"
+   ],
+   "erklaerung": "spent kommt von spend (ausgeben / verbringen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-173"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„stood“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "stand"
+   ],
+   "erklaerung": "stood kommt von stand (stehen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-174"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„swam“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "swim"
+   ],
+   "erklaerung": "swam kommt von swim (schwimmen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-175"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„took“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "take"
+   ],
+   "erklaerung": "took kommt von take (nehmen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-176"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„taught“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "teach"
+   ],
+   "erklaerung": "taught kommt von teach (unterrichten).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-177"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„told“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "tell"
+   ],
+   "erklaerung": "told kommt von tell (erzählen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-178"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„thought“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "think"
+   ],
+   "erklaerung": "thought kommt von think (denken).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-179"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„threw“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "throw"
+   ],
+   "erklaerung": "threw kommt von throw (werfen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-180"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„understood“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "understand"
+   ],
+   "erklaerung": "understood kommt von understand (verstehen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-181"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„woke“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "wake"
+   ],
+   "erklaerung": "woke kommt von wake (aufwachen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-182"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„wore“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "wear"
+   ],
+   "erklaerung": "wore kommt von wear (tragen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-183"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„won“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "win"
+   ],
+   "erklaerung": "won kommt von win (gewinnen).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-184"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grundform",
+   "frage": "„wrote“ ist Past Simple. Wie lautet die Grundform?",
+   "antwort": [
+    "write"
+   ],
+   "erklaerung": "wrote kommt von write (schreiben).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-185"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „become“?",
+   "optionen": [
+    "made",
+    "built",
+    "became",
+    "becomed"
+   ],
+   "antwort": "became",
+   "erklaerung": "become ist unregelmäßig: become – became. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-186"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „begin“?",
+   "optionen": [
+    "begined",
+    "began",
+    "bought",
+    "lent"
+   ],
+   "antwort": "began",
+   "erklaerung": "begin ist unregelmäßig: begin – began. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-187"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „break“?",
+   "optionen": [
+    "began",
+    "breaked",
+    "broke",
+    "wrote"
+   ],
+   "antwort": "broke",
+   "erklaerung": "break ist unregelmäßig: break – broke. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-188"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „bring“?",
+   "optionen": [
+    "brought",
+    "ran",
+    "bringed",
+    "drove"
+   ],
+   "antwort": "brought",
+   "erklaerung": "bring ist unregelmäßig: bring – brought. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-189"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „build“?",
+   "optionen": [
+    "understood",
+    "builded",
+    "got",
+    "built"
+   ],
+   "antwort": "built",
+   "erklaerung": "build ist unregelmäßig: build – built. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-190"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „buy“?",
+   "optionen": [
+    "held",
+    "bought",
+    "buyed",
+    "wrote"
+   ],
+   "antwort": "bought",
+   "erklaerung": "buy ist unregelmäßig: buy – bought. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-191"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „catch“?",
+   "optionen": [
+    "spent",
+    "caught",
+    "catched",
+    "heard"
+   ],
+   "antwort": "caught",
+   "erklaerung": "catch ist unregelmäßig: catch – caught. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-192"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „choose“?",
+   "optionen": [
+    "flew",
+    "felt",
+    "chose",
+    "choosed"
+   ],
+   "antwort": "chose",
+   "erklaerung": "choose ist unregelmäßig: choose – chose. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-193"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „come“?",
+   "optionen": [
+    "comed",
+    "came",
+    "cost",
+    "let"
+   ],
+   "antwort": "came",
+   "erklaerung": "come ist unregelmäßig: come – came. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-194"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „cost“?",
+   "optionen": [
+    "cost",
+    "costed",
+    "had",
+    "swam"
+   ],
+   "antwort": "cost",
+   "erklaerung": "cost ist unregelmäßig: cost – cost. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-195"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „cut“?",
+   "optionen": [
+    "cut",
+    "taught",
+    "cuted",
+    "came"
+   ],
+   "antwort": "cut",
+   "erklaerung": "cut ist unregelmäßig: cut – cut. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-196"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „do“?",
+   "optionen": [
+    "doed",
+    "built",
+    "stood",
+    "did"
+   ],
+   "antwort": "did",
+   "erklaerung": "do ist unregelmäßig: do – did. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-197"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „draw“?",
+   "optionen": [
+    "ran",
+    "rode",
+    "drawed",
+    "drew"
+   ],
+   "antwort": "drew",
+   "erklaerung": "draw ist unregelmäßig: draw – drew. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-198"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „drink“?",
+   "optionen": [
+    "drinked",
+    "woke",
+    "drank",
+    "read"
+   ],
+   "antwort": "drank",
+   "erklaerung": "drink ist unregelmäßig: drink – drank. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-199"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „drive“?",
+   "optionen": [
+    "felt",
+    "drived",
+    "drove",
+    "said"
+   ],
+   "antwort": "drove",
+   "erklaerung": "drive ist unregelmäßig: drive – drove. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-200"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „eat“?",
+   "optionen": [
+    "eated",
+    "woke",
+    "ate",
+    "heard"
+   ],
+   "antwort": "ate",
+   "erklaerung": "eat ist unregelmäßig: eat – ate. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-201"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „fall“?",
+   "optionen": [
+    "found",
+    "understood",
+    "fell",
+    "falled"
+   ],
+   "antwort": "fell",
+   "erklaerung": "fall ist unregelmäßig: fall – fell. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-202"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „feel“?",
+   "optionen": [
+    "feeled",
+    "felt",
+    "ran",
+    "slept"
+   ],
+   "antwort": "felt",
+   "erklaerung": "feel ist unregelmäßig: feel – felt. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-203"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „find“?",
+   "optionen": [
+    "rode",
+    "wore",
+    "found",
+    "finded"
+   ],
+   "antwort": "found",
+   "erklaerung": "find ist unregelmäßig: find – found. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-204"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „fly“?",
+   "optionen": [
+    "did",
+    "cost",
+    "flyed",
+    "flew"
+   ],
+   "antwort": "flew",
+   "erklaerung": "fly ist unregelmäßig: fly – flew. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-205"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „forget“?",
+   "optionen": [
+    "built",
+    "forgeted",
+    "forgot",
+    "began"
+   ],
+   "antwort": "forgot",
+   "erklaerung": "forget ist unregelmäßig: forget – forgot. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-206"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „get“?",
+   "optionen": [
+    "got",
+    "came",
+    "began",
+    "geted"
+   ],
+   "antwort": "got",
+   "erklaerung": "get ist unregelmäßig: get – got. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-207"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „give“?",
+   "optionen": [
+    "gived",
+    "broke",
+    "taught",
+    "gave"
+   ],
+   "antwort": "gave",
+   "erklaerung": "give ist unregelmäßig: give – gave. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-208"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „go“?",
+   "optionen": [
+    "rode",
+    "drank",
+    "went",
+    "goed"
+   ],
+   "antwort": "went",
+   "erklaerung": "go ist unregelmäßig: go – went. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-209"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „grow“?",
+   "optionen": [
+    "growed",
+    "grew",
+    "thought",
+    "swam"
+   ],
+   "antwort": "grew",
+   "erklaerung": "grow ist unregelmäßig: grow – grew. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-210"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „have“?",
+   "optionen": [
+    "had",
+    "spent",
+    "sent",
+    "haved"
+   ],
+   "antwort": "had",
+   "erklaerung": "have ist unregelmäßig: have – had. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-211"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „hear“?",
+   "optionen": [
+    "heard",
+    "heared",
+    "saw",
+    "spent"
+   ],
+   "antwort": "heard",
+   "erklaerung": "hear ist unregelmäßig: hear – heard. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-212"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „hit“?",
+   "optionen": [
+    "found",
+    "met",
+    "hit",
+    "hited"
+   ],
+   "antwort": "hit",
+   "erklaerung": "hit ist unregelmäßig: hit – hit. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-213"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „hold“?",
+   "optionen": [
+    "chose",
+    "holded",
+    "saw",
+    "held"
+   ],
+   "antwort": "held",
+   "erklaerung": "hold ist unregelmäßig: hold – held. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-214"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „keep“?",
+   "optionen": [
+    "kept",
+    "keeped",
+    "left",
+    "heard"
+   ],
+   "antwort": "kept",
+   "erklaerung": "keep ist unregelmäßig: keep – kept. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-215"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „know“?",
+   "optionen": [
+    "came",
+    "knew",
+    "grew",
+    "knowed"
+   ],
+   "antwort": "knew",
+   "erklaerung": "know ist unregelmäßig: know – knew. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-216"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „leave“?",
+   "optionen": [
+    "knew",
+    "leaved",
+    "read",
+    "left"
+   ],
+   "antwort": "left",
+   "erklaerung": "leave ist unregelmäßig: leave – left. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-217"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „lend“?",
+   "optionen": [
+    "forgot",
+    "lended",
+    "drew",
+    "lent"
+   ],
+   "antwort": "lent",
+   "erklaerung": "lend ist unregelmäßig: lend – lent. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-218"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „let“?",
+   "optionen": [
+    "drove",
+    "took",
+    "let",
+    "leted"
+   ],
+   "antwort": "let",
+   "erklaerung": "let ist unregelmäßig: let – let. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-219"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „lose“?",
+   "optionen": [
+    "told",
+    "lost",
+    "losed",
+    "ran"
+   ],
+   "antwort": "lost",
+   "erklaerung": "lose ist unregelmäßig: lose – lost. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-220"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „make“?",
+   "optionen": [
+    "wore",
+    "broke",
+    "maked",
+    "made"
+   ],
+   "antwort": "made",
+   "erklaerung": "make ist unregelmäßig: make – made. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-221"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „meet“?",
+   "optionen": [
+    "meeted",
+    "sold",
+    "met",
+    "flew"
+   ],
+   "antwort": "met",
+   "erklaerung": "meet ist unregelmäßig: meet – met. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-222"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „pay“?",
+   "optionen": [
+    "paid",
+    "payed",
+    "forgot",
+    "drove"
+   ],
+   "antwort": "paid",
+   "erklaerung": "pay ist unregelmäßig: pay – paid. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-223"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „put“?",
+   "optionen": [
+    "put",
+    "taught",
+    "sold",
+    "puted"
+   ],
+   "antwort": "put",
+   "erklaerung": "put ist unregelmäßig: put – put. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-224"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „read“?",
+   "optionen": [
+    "stood",
+    "read",
+    "readed",
+    "caught"
+   ],
+   "antwort": "read",
+   "erklaerung": "read ist unregelmäßig: read – read. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-225"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „ride“?",
+   "optionen": [
+    "rided",
+    "rode",
+    "became",
+    "cost"
+   ],
+   "antwort": "rode",
+   "erklaerung": "ride ist unregelmäßig: ride – rode. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-226"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „run“?",
+   "optionen": [
+    "runed",
+    "ran",
+    "hit",
+    "drove"
+   ],
+   "antwort": "ran",
+   "erklaerung": "run ist unregelmäßig: run – ran. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-227"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „say“?",
+   "optionen": [
+    "forgot",
+    "sayed",
+    "had",
+    "said"
+   ],
+   "antwort": "said",
+   "erklaerung": "say ist unregelmäßig: say – said. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-228"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „see“?",
+   "optionen": [
+    "saw",
+    "said",
+    "seed",
+    "chose"
+   ],
+   "antwort": "saw",
+   "erklaerung": "see ist unregelmäßig: see – saw. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-229"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „sell“?",
+   "optionen": [
+    "ran",
+    "selled",
+    "sold",
+    "fell"
+   ],
+   "antwort": "sold",
+   "erklaerung": "sell ist unregelmäßig: sell – sold. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-230"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „send“?",
+   "optionen": [
+    "sent",
+    "came",
+    "sended",
+    "drank"
+   ],
+   "antwort": "sent",
+   "erklaerung": "send ist unregelmäßig: send – sent. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-231"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „sing“?",
+   "optionen": [
+    "spoke",
+    "said",
+    "sang",
+    "singed"
+   ],
+   "antwort": "sang",
+   "erklaerung": "sing ist unregelmäßig: sing – sang. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-232"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „sit“?",
+   "optionen": [
+    "sat",
+    "found",
+    "rode",
+    "sited"
+   ],
+   "antwort": "sat",
+   "erklaerung": "sit ist unregelmäßig: sit – sat. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-233"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „sleep“?",
+   "optionen": [
+    "sleeped",
+    "stood",
+    "sat",
+    "slept"
+   ],
+   "antwort": "slept",
+   "erklaerung": "sleep ist unregelmäßig: sleep – slept. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-234"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „speak“?",
+   "optionen": [
+    "spoke",
+    "speaked",
+    "ran",
+    "saw"
+   ],
+   "antwort": "spoke",
+   "erklaerung": "speak ist unregelmäßig: speak – spoke. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-235"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „spend“?",
+   "optionen": [
+    "sold",
+    "spent",
+    "read",
+    "spended"
+   ],
+   "antwort": "spent",
+   "erklaerung": "spend ist unregelmäßig: spend – spent. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-236"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „stand“?",
+   "optionen": [
+    "lent",
+    "began",
+    "standed",
+    "stood"
+   ],
+   "antwort": "stood",
+   "erklaerung": "stand ist unregelmäßig: stand – stood. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-237"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „swim“?",
+   "optionen": [
+    "swimed",
+    "won",
+    "drank",
+    "swam"
+   ],
+   "antwort": "swam",
+   "erklaerung": "swim ist unregelmäßig: swim – swam. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-238"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „take“?",
+   "optionen": [
+    "drank",
+    "taked",
+    "understood",
+    "took"
+   ],
+   "antwort": "took",
+   "erklaerung": "take ist unregelmäßig: take – took. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-239"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „teach“?",
+   "optionen": [
+    "lent",
+    "lost",
+    "taught",
+    "teached"
+   ],
+   "antwort": "taught",
+   "erklaerung": "teach ist unregelmäßig: teach – taught. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-240"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „tell“?",
+   "optionen": [
+    "telled",
+    "told",
+    "sent",
+    "kept"
+   ],
+   "antwort": "told",
+   "erklaerung": "tell ist unregelmäßig: tell – told. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-241"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „think“?",
+   "optionen": [
+    "let",
+    "thinked",
+    "thought",
+    "told"
+   ],
+   "antwort": "thought",
+   "erklaerung": "think ist unregelmäßig: think – thought. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-242"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „throw“?",
+   "optionen": [
+    "threw",
+    "drove",
+    "swam",
+    "throwed"
+   ],
+   "antwort": "threw",
+   "erklaerung": "throw ist unregelmäßig: throw – threw. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-243"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „understand“?",
+   "optionen": [
+    "understanded",
+    "drank",
+    "rode",
+    "understood"
+   ],
+   "antwort": "understood",
+   "erklaerung": "understand ist unregelmäßig: understand – understood. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-244"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „wake“?",
+   "optionen": [
+    "waked",
+    "woke",
+    "broke",
+    "spoke"
+   ],
+   "antwort": "woke",
+   "erklaerung": "wake ist unregelmäßig: wake – woke. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-245"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „wear“?",
+   "optionen": [
+    "became",
+    "wore",
+    "weared",
+    "felt"
+   ],
+   "antwort": "wore",
+   "erklaerung": "wear ist unregelmäßig: wear – wore. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-246"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „win“?",
+   "optionen": [
+    "wined",
+    "won",
+    "ate",
+    "built"
+   ],
+   "antwort": "won",
+   "erklaerung": "win ist unregelmäßig: win – won. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-247"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welche Form ist das Past Simple von „write“?",
+   "optionen": [
+    "writed",
+    "wrote",
+    "won",
+    "chose"
+   ],
+   "antwort": "wrote",
+   "erklaerung": "write ist unregelmäßig: write – wrote. Ein „-ed“ gibt es hier nicht.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-248"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„sat“ (Past Simple von sit) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "sitzen",
+    "werden",
+    "fallen",
+    "singen"
+   ],
+   "antwort": "sitzen",
+   "erklaerung": "sit – sat = sitzen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-249"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„spoke“ (Past Simple von speak) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "sprechen",
+    "sitzen",
+    "erzählen",
+    "bauen"
+   ],
+   "antwort": "sprechen",
+   "erklaerung": "speak – spoke = sprechen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-250"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„said“ (Past Simple von say) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "erzählen",
+    "verlieren",
+    "sagen",
+    "lassen"
+   ],
+   "antwort": "sagen",
+   "erklaerung": "say – said = sagen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-251"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„told“ (Past Simple von tell) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "vergessen",
+    "tragen",
+    "erzählen",
+    "schreiben"
+   ],
+   "antwort": "erzählen",
+   "erklaerung": "tell – told = erzählen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-252"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„slept“ (Past Simple von sleep) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "fliegen",
+    "zeichnen",
+    "schlafen",
+    "sprechen"
+   ],
+   "antwort": "schlafen",
+   "erklaerung": "sleep – slept = schlafen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-253"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„flew“ (Past Simple von fly) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "sein",
+    "zeichnen",
+    "stehen",
+    "fliegen"
+   ],
+   "antwort": "fliegen",
+   "erklaerung": "fly – flew = fliegen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-254"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„woke“ (Past Simple von wake) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "verlassen",
+    "essen",
+    "aufwachen",
+    "fangen"
+   ],
+   "antwort": "aufwachen",
+   "erklaerung": "wake – woke = aufwachen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-255"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„came“ (Past Simple von come) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "sprechen",
+    "essen",
+    "halten",
+    "kommen"
+   ],
+   "antwort": "kommen",
+   "erklaerung": "come – came = kommen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-256"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„let“ (Past Simple von let) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "werfen",
+    "lassen",
+    "gewinnen",
+    "fangen"
+   ],
+   "antwort": "lassen",
+   "erklaerung": "let – let = lassen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-257"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„held“ (Past Simple von hold) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "halten",
+    "treffen",
+    "machen / tun",
+    "ausleihen"
+   ],
+   "antwort": "halten",
+   "erklaerung": "hold – held = halten.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-258"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„cost“ (Past Simple von cost) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "kosten",
+    "hören",
+    "lassen",
+    "gewinnen"
+   ],
+   "antwort": "kosten",
+   "erklaerung": "cost – cost = kosten.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-259"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„caught“ (Past Simple von catch) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "fahren",
+    "fangen",
+    "bauen",
+    "singen"
+   ],
+   "antwort": "fangen",
+   "erklaerung": "catch – caught = fangen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-260"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„gave“ (Past Simple von give) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "geben",
+    "werden",
+    "halten",
+    "bekommen"
+   ],
+   "antwort": "geben",
+   "erklaerung": "give – gave = geben.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-261"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„thought“ (Past Simple von think) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "beginnen",
+    "denken",
+    "aufwachen",
+    "stehen"
+   ],
+   "antwort": "denken",
+   "erklaerung": "think – thought = denken.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-262"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„became“ (Past Simple von become) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "werden",
+    "kosten",
+    "aufwachen",
+    "lassen"
+   ],
+   "antwort": "werden",
+   "erklaerung": "become – became = werden.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-263"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„began“ (Past Simple von begin) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "beginnen",
+    "fliegen",
+    "fallen",
+    "erzählen"
+   ],
+   "antwort": "beginnen",
+   "erklaerung": "begin – began = beginnen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-264"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„left“ (Past Simple von leave) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "verlassen",
+    "bezahlen",
+    "vergessen",
+    "erzählen"
+   ],
+   "antwort": "verlassen",
+   "erklaerung": "leave – left = verlassen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-265"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„grew“ (Past Simple von grow) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "bekommen",
+    "fahren",
+    "bringen",
+    "wachsen"
+   ],
+   "antwort": "wachsen",
+   "erklaerung": "grow – grew = wachsen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-266"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„swam“ (Past Simple von swim) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "schwimmen",
+    "kosten",
+    "gehen",
+    "kommen"
+   ],
+   "antwort": "schwimmen",
+   "erklaerung": "swim – swam = schwimmen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-267"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„had“ (Past Simple von have) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "sehen",
+    "geben",
+    "halten",
+    "haben"
+   ],
+   "antwort": "haben",
+   "erklaerung": "have – had = haben.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-268"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„was / were“ (Past Simple von be) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "sein",
+    "reiten / fahren",
+    "fühlen",
+    "vergessen"
+   ],
+   "antwort": "sein",
+   "erklaerung": "be – was / were = sein.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-269"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„built“ (Past Simple von build) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "lassen",
+    "bauen",
+    "kosten",
+    "sehen"
+   ],
+   "antwort": "bauen",
+   "erklaerung": "build – built = bauen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-270"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„sang“ (Past Simple von sing) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "wissen",
+    "trinken",
+    "singen",
+    "legen / stellen"
+   ],
+   "antwort": "singen",
+   "erklaerung": "sing – sang = singen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-271"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„sent“ (Past Simple von send) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "schicken",
+    "werden",
+    "fahren",
+    "verstehen"
+   ],
+   "antwort": "schicken",
+   "erklaerung": "send – sent = schicken.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-272"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„heard“ (Past Simple von hear) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "hören",
+    "werden",
+    "nehmen",
+    "unterrichten"
+   ],
+   "antwort": "hören",
+   "erklaerung": "hear – heard = hören.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-273"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„did“ (Past Simple von do) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "schneiden",
+    "machen / tun",
+    "brechen",
+    "hören"
+   ],
+   "antwort": "machen / tun",
+   "erklaerung": "do – did = machen / tun.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-274"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„threw“ (Past Simple von throw) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "beginnen",
+    "werfen",
+    "wählen",
+    "finden"
+   ],
+   "antwort": "werfen",
+   "erklaerung": "throw – threw = werfen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-275"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„paid“ (Past Simple von pay) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "laufen",
+    "fallen",
+    "sehen",
+    "bezahlen"
+   ],
+   "antwort": "bezahlen",
+   "erklaerung": "pay – paid = bezahlen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-276"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„bought“ (Past Simple von buy) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "verlieren",
+    "kaufen",
+    "wachsen",
+    "bekommen"
+   ],
+   "antwort": "kaufen",
+   "erklaerung": "buy – bought = kaufen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-277"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "„ate“ (Past Simple von eat) – was bedeutet das Verb auf Deutsch?",
+   "optionen": [
+    "essen",
+    "machen",
+    "sprechen",
+    "denken"
+   ],
+   "antwort": "essen",
+   "erklaerung": "eat – ate = essen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-278"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Yesterday Thor ___ his hammer across the room. (throw)",
+   "antwort": [
+    "threw"
+   ],
+   "erklaerung": "throw – threw (werfen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-279"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Last night Spider-Man ___ for ten hours. (sleep)",
+   "antwort": [
+    "slept"
+   ],
+   "erklaerung": "sleep – slept (schlafen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-280"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Iron Man ___ a new suit last week. (build)",
+   "antwort": [
+    "built"
+   ],
+   "erklaerung": "build – built (bauen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-281"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Hulk ___ a huge pizza yesterday. (eat)",
+   "antwort": [
+    "ate"
+   ],
+   "erklaerung": "eat – ate (essen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-282"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Captain America ___ the bad guy in the park. (catch)",
+   "antwort": [
+    "caught"
+   ],
+   "erklaerung": "catch – caught (fangen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-283"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Black Panther ___ very fast to the city. (run)",
+   "antwort": [
+    "ran"
+   ],
+   "erklaerung": "run – ran (laufen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-284"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Groot only ___ „I am Groot“. (say)",
+   "antwort": [
+    "said"
+   ],
+   "erklaerung": "say – said (sagen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-285"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Doctor Strange ___ a big book about magic. (read)",
+   "antwort": [
+    "read"
+   ],
+   "erklaerung": "read – read (lesen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-286"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Captain Marvel ___ over the mountains. (fly)",
+   "antwort": [
+    "flew"
+   ],
+   "erklaerung": "fly – flew (fliegen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-287"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Black Widow ___ a secret message to Hawkeye. (send)",
+   "antwort": [
+    "sent"
+   ],
+   "erklaerung": "send – sent (schicken).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-288"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Loki ___ the battle again. (lose)",
+   "antwort": [
+    "lost"
+   ],
+   "erklaerung": "lose – lost (verlieren).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-289"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: The Avengers ___ the battle in the end. (win)",
+   "antwort": [
+    "won"
+   ],
+   "erklaerung": "win – won (gewinnen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-290"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Ant-Man ___ his keys at home. (forget)",
+   "antwort": [
+    "forgot"
+   ],
+   "erklaerung": "forget – forgot (vergessen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-291"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Wanda ___ a red dress at the party. (wear)",
+   "antwort": [
+    "wore"
+   ],
+   "erklaerung": "wear – wore (tragen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-292"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Star-Lord ___ a song for his friends. (sing)",
+   "antwort": [
+    "sang"
+   ],
+   "erklaerung": "sing – sang (singen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-293"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Shuri ___ Spider-Man how to use the new gadget. (teach)",
+   "antwort": [
+    "taught"
+   ],
+   "erklaerung": "teach – taught (unterrichten).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-294"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Hawkeye ___ a new bow in a shop. (buy)",
+   "antwort": [
+    "bought"
+   ],
+   "erklaerung": "buy – bought (kaufen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-295"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Thor ___ to Asgard last weekend. (go)",
+   "antwort": [
+    "went"
+   ],
+   "erklaerung": "go – went (gehen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-296"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Hulk ___ the wall with his fist. (hit)",
+   "antwort": [
+    "hit"
+   ],
+   "erklaerung": "hit – hit (schlagen / treffen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-297"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Spider-Man ___ Iron Man in New York. (meet)",
+   "antwort": [
+    "met"
+   ],
+   "erklaerung": "meet – met (treffen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-298"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Vision ___ a story about the Infinity Stones. (tell)",
+   "antwort": [
+    "told"
+   ],
+   "erklaerung": "tell – told (erzählen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-299"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Peter Parker ___ up at 6 o'clock. (wake)",
+   "antwort": [
+    "woke"
+   ],
+   "erklaerung": "wake – woke (aufwachen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-300"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Captain America ___ the shield in his hand. (hold)",
+   "antwort": [
+    "held"
+   ],
+   "erklaerung": "hold – held (halten).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-301"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Rocket ___ that the plan was crazy. (think)",
+   "antwort": [
+    "thought"
+   ],
+   "erklaerung": "think – thought (denken).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-302"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: The ticket ___ ten dollars. (cost)",
+   "antwort": [
+    "cost"
+   ],
+   "erklaerung": "cost – cost (kosten).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-303"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Black Panther ___ the food for everybody. (pay)",
+   "antwort": [
+    "paid"
+   ],
+   "erklaerung": "pay – paid (bezahlen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-304"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Iron Man ___ in his car to the lab. (drive)",
+   "antwort": [
+    "drove"
+   ],
+   "erklaerung": "drive – drove (fahren).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-305"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Nick Fury ___ to all the heroes on the phone. (speak)",
+   "antwort": [
+    "spoke"
+   ],
+   "erklaerung": "speak – spoke (sprechen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-306"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Gamora ___ the door and went out. (leave – verlassen)",
+   "antwort": [
+    "left"
+   ],
+   "erklaerung": "leave – left (verlassen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-307"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Drax ___ Thor's question at last. (understand)",
+   "antwort": [
+    "understood"
+   ],
+   "erklaerung": "understand – understood (verstehen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-308"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Spider-Man ___ his homework in the evening. (write)",
+   "antwort": [
+    "wrote"
+   ],
+   "erklaerung": "write – wrote (schreiben).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-309"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Wolverine's claws ___ the rope. (cut)",
+   "antwort": [
+    "cut"
+   ],
+   "erklaerung": "cut – cut (schneiden).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-310"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Thor ___ next to the window. (stand)",
+   "antwort": [
+    "stood"
+   ],
+   "erklaerung": "stand – stood (stehen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-311"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Hulk ___ very angry. (become)",
+   "antwort": [
+    "became"
+   ],
+   "erklaerung": "become – became (werden).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-312"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Ant-Man ___ his phone in his bag. (find)",
+   "antwort": [
+    "found"
+   ],
+   "erklaerung": "find – found (finden).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-313"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: The fight ___ at midnight. (begin)",
+   "antwort": [
+    "began"
+   ],
+   "erklaerung": "begin – began (beginnen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-314"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Hulk ___ the table. (break)",
+   "antwort": [
+    "broke"
+   ],
+   "erklaerung": "break – broke (brechen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-315"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Groot ___ very tall. (grow)",
+   "antwort": [
+    "grew"
+   ],
+   "erklaerung": "grow – grew (wachsen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-316"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Hawkeye ___ his bike to school. (ride)",
+   "antwort": [
+    "rode"
+   ],
+   "erklaerung": "ride – rode (reiten / fahren).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-317"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Thor ___ his hammer on the table. (put)",
+   "antwort": [
+    "put"
+   ],
+   "erklaerung": "put – put (legen / stellen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-318"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Spider-Man ___ a strange noise. (hear)",
+   "antwort": [
+    "heard"
+   ],
+   "erklaerung": "hear – heard (hören).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-319"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Black Widow ___ all his secrets. (know)",
+   "antwort": [
+    "knew"
+   ],
+   "erklaerung": "know – knew (wissen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-320"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Captain Marvel ___ a glass of orange juice. (drink)",
+   "antwort": [
+    "drank"
+   ],
+   "erklaerung": "drink – drank (trinken).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-321"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Iron Man ___ all his money on new suits. (spend)",
+   "antwort": [
+    "spent"
+   ],
+   "erklaerung": "spend – spent (ausgeben / verbringen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-322"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Wanda ___ a picture of her family. (draw)",
+   "antwort": [
+    "drew"
+   ],
+   "erklaerung": "draw – drew (zeichnen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-323"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Hulk ___ down the stairs. (fall)",
+   "antwort": [
+    "fell"
+   ],
+   "erklaerung": "fall – fell (fallen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-324"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Doctor Strange ___ Wong his book. (lend)",
+   "antwort": [
+    "lent"
+   ],
+   "erklaerung": "lend – lent (ausleihen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-325"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Captain America ___ a cool jacket. (choose)",
+   "antwort": [
+    "chose"
+   ],
+   "erklaerung": "choose – chose (wählen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-326"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Spider-Man ___ very tired after the fight. (feel)",
+   "antwort": [
+    "felt"
+   ],
+   "erklaerung": "feel – felt (fühlen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-327"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lücke füllen",
+   "frage": "Setze das Verb ins Past Simple: Loki ___ in the river. (swim)",
+   "antwort": [
+    "swam"
+   ],
+   "erklaerung": "swim – swam (schwimmen).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-328"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Bei welchem Verb ist das Past Simple genau gleich wie die Grundform?",
+   "optionen": [
+    "cut",
+    "come",
+    "sit",
+    "take"
+   ],
+   "antwort": "cut",
+   "erklaerung": "cut – cut. Ebenso: cost, hit, let, put, read.",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-329"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welches Verb bleibt im Past Simple gleich?",
+   "optionen": [
+    "put",
+    "pay",
+    "speak",
+    "teach"
+   ],
+   "antwort": "put",
+   "erklaerung": "put – put. Ebenso: cost, cut, hit, let, read.",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-330"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welches Verb bleibt im Past Simple gleich?",
+   "optionen": [
+    "let",
+    "lend",
+    "leave",
+    "lose"
+   ],
+   "antwort": "let",
+   "erklaerung": "let – let. Aber: lend – lent, leave – left, lose – lost.",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-331"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welches Verb bleibt im Past Simple gleich (nur die Aussprache ändert sich)?",
+   "optionen": [
+    "read",
+    "ride",
+    "write",
+    "speak"
+   ],
+   "antwort": "read",
+   "erklaerung": "read – read: gleiche Schreibweise, im Past Simple spricht man es aber wie „red“.",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-332"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "Welches Verb bleibt im Past Simple gleich?",
+   "optionen": [
+    "hit",
+    "hold",
+    "hear",
+    "have"
+   ],
+   "antwort": "hit",
+   "erklaerung": "hit – hit. Aber: hold – held, hear – heard, have – had.",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-333"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "„be“ hat im Past Simple zwei Formen. Welche gehört zu „they“?",
+   "optionen": [
+    "were",
+    "was",
+    "been",
+    "be"
+   ],
+   "antwort": "were",
+   "erklaerung": "be – was / were: I/he/she/it was, we/you/they were.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-334"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Auswählen",
+   "frage": "„be“ hat im Past Simple zwei Formen. Welche gehört zu „Thor“ (he)?",
+   "optionen": [
+    "was",
+    "were",
+    "be",
+    "is"
+   ],
+   "antwort": "was",
+   "erklaerung": "be – was / were: he was, they were.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-335"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Verwechslung",
+   "frage": "„lend“ oder „leave“: Was ist das Past Simple von „lend“ (ausleihen)?",
+   "optionen": [
+    "lent",
+    "left",
+    "lend",
+    "lended"
+   ],
+   "antwort": "lent",
+   "erklaerung": "lend – lent (ausleihen), leave – left (verlassen).",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-336"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Verwechslung",
+   "frage": "Welche Grundform gehört zu „left“?",
+   "optionen": [
+    "leave",
+    "let",
+    "lend",
+    "lose"
+   ],
+   "antwort": "leave",
+   "erklaerung": "leave – left = verlassen.",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-337"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Verwechslung",
+   "frage": "„thought“ oder „taught“: Was ist das Past Simple von „teach“?",
+   "optionen": [
+    "taught",
+    "thought",
+    "teached",
+    "tought"
+   ],
+   "antwort": "taught",
+   "erklaerung": "teach – taught (unterrichten); think – thought (denken).",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-338"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Verwechslung",
+   "frage": "„brought“ oder „bought“: Was ist das Past Simple von „buy“?",
+   "optionen": [
+    "bought",
+    "brought",
+    "buyed",
+    "boughted"
+   ],
+   "antwort": "bought",
+   "erklaerung": "buy – bought (kaufen); bring – brought (bringen).",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-339"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Verwechslung",
+   "frage": "„won“ ist das Past Simple von …",
+   "optionen": [
+    "win",
+    "wake",
+    "wear",
+    "write"
+   ],
+   "antwort": "win",
+   "erklaerung": "win – won = gewinnen.",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-340"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Verwechslung",
+   "frage": "„wore“ ist das Past Simple von …",
+   "optionen": [
+    "wear",
+    "win",
+    "wake",
+    "write"
+   ],
+   "antwort": "wear",
+   "erklaerung": "wear – wore = tragen (Kleidung).",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-341"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Verwechslung",
+   "frage": "„saw“ ist das Past Simple von …",
+   "optionen": [
+    "see",
+    "say",
+    "sit",
+    "sell"
+   ],
+   "antwort": "see",
+   "erklaerung": "see – saw = sehen. Achtung: say – said.",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-342"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Verwechslung",
+   "frage": "„fell“ oder „felt“: Past Simple von „feel“?",
+   "optionen": [
+    "felt",
+    "fell",
+    "feeled",
+    "fall"
+   ],
+   "antwort": "felt",
+   "erklaerung": "feel – felt (fühlen); fall – fell (fallen).",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-343"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Verwechslung",
+   "frage": "„fell“ ist das Past Simple von …",
+   "optionen": [
+    "fall",
+    "feel",
+    "fly",
+    "find"
+   ],
+   "antwort": "fall",
+   "erklaerung": "fall – fell = fallen.",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-344"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Nenne drei Verben aus der Liste, bei denen das Past Simple genau gleich ist wie die Grundform.",
+   "kern": [
+    {
+     "t": "cost",
+     "w": [
+      "\\bcost"
+     ]
+    },
+    {
+     "t": "cut",
+     "w": [
+      "\\bcut"
+     ]
+    },
+    {
+     "t": "hit",
+     "w": [
+      "\\bhit"
+     ]
+    },
+    {
+     "t": "let",
+     "w": [
+      "\\blet\\b"
+     ]
+    },
+    {
+     "t": "put",
+     "w": [
+      "\\bput"
+     ]
+    },
+    {
+     "t": "read",
+     "w": [
+      "\\bread"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Zum Beispiel: cost – cost, cut – cut, hit – hit, let – let, put – put, read – read.",
+   "antwort": "Zum Beispiel: cost – cost, cut – cut, hit – hit, let – let, put – put, read – read.",
+   "stoff": 2,
+   "id": "valentin-mx1oq8qv-345"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Nenne drei Verben aus der Liste, deren Past Simple auf „-ought“ oder „-aught“ endet.",
+   "kern": [
+    {
+     "t": "bring – brought",
+     "w": [
+      "brought"
+     ]
+    },
+    {
+     "t": "buy – bought",
+     "w": [
+      "bought"
+     ]
+    },
+    {
+     "t": "think – thought",
+     "w": [
+      "thought"
+     ]
+    },
+    {
+     "t": "catch – caught",
+     "w": [
+      "caught"
+     ]
+    },
+    {
+     "t": "teach – taught",
+     "w": [
+      "taught"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "bring – brought, buy – bought, think – thought, catch – caught, teach – taught.",
+   "antwort": "bring – brought, buy – bought, think – thought, catch – caught, teach – taught.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-346"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Schreib drei Verben aus der Liste mit Grundform und Past Simple auf, die mit „s“ beginnen.",
+   "kern": [
+    {
+     "t": "say – said",
+     "w": [
+      "said"
+     ]
+    },
+    {
+     "t": "see – saw",
+     "w": [
+      "\\bsaw"
+     ]
+    },
+    {
+     "t": "sell – sold",
+     "w": [
+      "sold"
+     ]
+    },
+    {
+     "t": "send – sent",
+     "w": [
+      "\\bsent"
+     ]
+    },
+    {
+     "t": "sing – sang",
+     "w": [
+      "sang"
+     ]
+    },
+    {
+     "t": "sit – sat",
+     "w": [
+      "\\bsat"
+     ]
+    },
+    {
+     "t": "sleep – slept",
+     "w": [
+      "slept"
+     ]
+    },
+    {
+     "t": "speak – spoke",
+     "w": [
+      "spoke"
+     ]
+    },
+    {
+     "t": "spend – spent",
+     "w": [
+      "spent"
+     ]
+    },
+    {
+     "t": "stand – stood",
+     "w": [
+      "stood"
+     ]
+    },
+    {
+     "t": "swim – swam",
+     "w": [
+      "swam"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Zum Beispiel: say – said, see – saw, sell – sold, send – sent, sing – sang, sit – sat, sleep – slept, speak – spoke, spend – spent, stand – stood, swim – swam.",
+   "antwort": "Zum Beispiel: say – said, see – saw, sell – sold, send – sent, sing – sang, sit – sat, sleep – slept, speak – spoke, spend – spent, stand – stood, swim – swam.",
+   "stoff": 0,
+   "id": "valentin-mx1oq8qv-347"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Erzähl in drei Sätzen im Past Simple, was ein Superheld gestern gemacht hat. Verwende drei Verben aus der Liste.",
+   "kern": [
+    {
+     "t": "ein unregelmäßiges Past Simple",
+     "w": [
+      "\\b(went|ate|saw|flew|ran|took|made|found|got|gave|came|did|had|met|told|wrote|threw|won|caught|bought|drove|drank|slept|swam|sang|spoke|felt|fell|left|lost|thought|heard|wore|woke|said|sat|stood|broke|built|became|began|brought|chose|drew|forgot|grew|held|kept|knew|lent|paid|rode|sold|sent|spent|taught|understood|was|were)\\b"
+     ]
+    },
+    {
+     "t": "zweites Verb",
+     "w": [
+      "\\b(went|ate|saw|flew|ran|took|made|found|got|gave|came|did|had|met|told|wrote|threw|won|caught|bought|drove|drank|slept|swam|sang|spoke|felt|fell|left|lost|thought|heard|wore|woke|said|sat|stood|broke|built|became|began|brought|chose|drew|forgot|grew|held|kept|knew|lent|paid|rode|sold|sent|spent|taught|understood|was|were)\\b.*\\b(went|ate|saw|flew|ran|took|made|found|got|gave|came|did|had|met|told|wrote|threw|won|caught|bought|drove|drank|slept|swam|sang|spoke|felt|fell|left|lost|thought|heard|wore|woke|said|sat|stood|broke|built|became|began|brought|chose|drew|forgot|grew|held|kept|knew|lent|paid|rode|sold|sent|spent|taught|understood|was|were)\\b"
+     ]
+    },
+    {
+     "t": "„yesterday“",
+     "w": [
+      "yesterday"
+     ]
+    }
+   ],
+   "mindest": 2,
+   "muster": "Yesterday Thor flew to New York. He met Spider-Man and they ate a pizza. Then Thor went home and slept.",
+   "antwort": "Yesterday Thor flew to New York. He met Spider-Man and they ate a pizza. Then Thor went home and slept.",
+   "stoff": 3,
+   "id": "valentin-mx1oq8qv-348"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Nenne drei Verben aus der Liste, die im Deutschen „machen“, „fahren“ oder „treffen“ heißen können, mit Past Simple.",
+   "kern": [
+    {
+     "t": "do – did",
+     "w": [
+      "\\bdid"
+     ]
+    },
+    {
+     "t": "make – made",
+     "w": [
+      "\\bmade"
+     ]
+    },
+    {
+     "t": "drive – drove",
+     "w": [
+      "drove"
+     ]
+    },
+    {
+     "t": "ride – rode",
+     "w": [
+      "rode"
+     ]
+    },
+    {
+     "t": "meet – met",
+     "w": [
+      "\\bmet\\b"
+     ]
+    },
+    {
+     "t": "hit – hit",
+     "w": [
+      "\\bhit"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "machen: do – did, make – made; fahren: drive – drove, ride – rode; treffen: meet – met, hit – hit.",
+   "antwort": "machen: do – did, make – made; fahren: drive – drove, ride – rode; treffen: meet – met, hit – hit.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-349"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Was ist der Unterschied zwischen „lend – lent“ und „leave – left“? Erkläre auf Deutsch.",
+   "kern": [
+    {
+     "t": "lend = ausleihen",
+     "w": [
+      "leih"
+     ]
+    },
+    {
+     "t": "leave = verlassen",
+     "w": [
+      "verlass"
+     ]
+    }
+   ],
+   "mindest": 2,
+   "muster": "lend – lent heißt ausleihen, leave – left heißt verlassen.",
+   "antwort": "lend – lent heißt ausleihen, leave – left heißt verlassen.",
+   "stoff": 1,
+   "id": "valentin-mx1oq8qv-350"
   }
  ],
  "tests": [
@@ -1248,6 +5952,157 @@
      "id": "unit4-12"
     }
    ]
+  },
+  {
+   "id": "valentin-mx1oq8qv",
+   "titel": "Test Irregular Verbs – Past Simple",
+   "fragen": [
+    {
+     "typ": "eingabe",
+     "art": "Past Simple",
+     "frage": "Past Simple von „throw“ (werfen)?",
+     "antwort": [
+      "threw"
+     ],
+     "erklaerung": "throw – threw – werfen. (Liste „Irregular Verbs – Past Simple“)",
+     "sprache": "en-GB",
+     "stoff": 0,
+     "id": "valentin-mx1oq8qv-01"
+    },
+    {
+     "typ": "eingabe",
+     "art": "Past Simple",
+     "frage": "Past Simple von „let“ (lassen)?",
+     "antwort": [
+      "let"
+     ],
+     "erklaerung": "let – let – lassen. (Liste „Irregular Verbs – Past Simple“)",
+     "sprache": "en-GB",
+     "stoff": 0,
+     "id": "valentin-mx1oq8qv-02"
+    },
+    {
+     "typ": "eingabe",
+     "art": "Past Simple",
+     "frage": "Past Simple von „break“ (brechen)?",
+     "antwort": [
+      "broke"
+     ],
+     "erklaerung": "break – broke – brechen. (Liste „Irregular Verbs – Past Simple“)",
+     "sprache": "en-GB",
+     "stoff": 0,
+     "id": "valentin-mx1oq8qv-03"
+    },
+    {
+     "typ": "eingabe",
+     "art": "Past Simple",
+     "frage": "Past Simple von „ride“ (reiten / fahren)?",
+     "antwort": [
+      "rode"
+     ],
+     "erklaerung": "ride – rode – reiten / fahren. (Liste „Irregular Verbs – Past Simple“)",
+     "sprache": "en-GB",
+     "stoff": 0,
+     "id": "valentin-mx1oq8qv-04"
+    },
+    {
+     "typ": "eingabe",
+     "art": "Vokabel",
+     "frage": "Was heißt „kaufen“ auf Englisch? (Grundform)",
+     "antwort": [
+      "buy"
+     ],
+     "erklaerung": "kaufen = buy (Past Simple: bought).",
+     "sprache": "en-GB",
+     "stoff": 1,
+     "id": "valentin-mx1oq8qv-05"
+    },
+    {
+     "typ": "eingabe",
+     "art": "Vokabel",
+     "frage": "Was heißt „schicken“ auf Englisch? (Grundform)",
+     "antwort": [
+      "send"
+     ],
+     "erklaerung": "schicken = send (Past Simple: sent).",
+     "sprache": "en-GB",
+     "stoff": 1,
+     "id": "valentin-mx1oq8qv-06"
+    },
+    {
+     "typ": "eingabe",
+     "art": "Grundform",
+     "frage": "„drank“ ist Past Simple. Wie lautet die Grundform?",
+     "antwort": [
+      "drink"
+     ],
+     "erklaerung": "drank kommt von drink (trinken).",
+     "stoff": 2,
+     "id": "valentin-mx1oq8qv-07"
+    },
+    {
+     "typ": "eingabe",
+     "art": "Grundform",
+     "frage": "„understood“ ist Past Simple. Wie lautet die Grundform?",
+     "antwort": [
+      "understand"
+     ],
+     "erklaerung": "understood kommt von understand (verstehen).",
+     "stoff": 2,
+     "id": "valentin-mx1oq8qv-08"
+    },
+    {
+     "typ": "auswahl",
+     "art": "Auswählen",
+     "frage": "Welche Form ist das Past Simple von „throw“?",
+     "optionen": [
+      "threw",
+      "drove",
+      "swam",
+      "throwed"
+     ],
+     "antwort": "threw",
+     "erklaerung": "throw ist unregelmäßig: throw – threw. Ein „-ed“ gibt es hier nicht.",
+     "stoff": 0,
+     "id": "valentin-mx1oq8qv-09"
+    },
+    {
+     "typ": "eingabe",
+     "art": "Lücke füllen",
+     "frage": "Setze das Verb ins Past Simple: Shuri ___ Spider-Man how to use the new gadget. (teach)",
+     "antwort": [
+      "taught"
+     ],
+     "erklaerung": "teach – taught (unterrichten).",
+     "sprache": "en-GB",
+     "stoff": 3,
+     "id": "valentin-mx1oq8qv-10"
+    },
+    {
+     "typ": "eingabe",
+     "art": "Lücke füllen",
+     "frage": "Setze das Verb ins Past Simple: Spider-Man ___ a strange noise. (hear)",
+     "antwort": [
+      "heard"
+     ],
+     "erklaerung": "hear – heard (hören).",
+     "sprache": "en-GB",
+     "stoff": 3,
+     "id": "valentin-mx1oq8qv-11"
+    },
+    {
+     "typ": "eingabe",
+     "art": "Lücke füllen",
+     "frage": "Setze das Verb ins Past Simple: Last night Spider-Man ___ for ten hours. (sleep)",
+     "antwort": [
+      "slept"
+     ],
+     "erklaerung": "sleep – slept (schlafen).",
+     "sprache": "en-GB",
+     "stoff": 3,
+     "id": "valentin-mx1oq8qv-12"
+    }
+   ]
   }
  ],
  "wissen": [
@@ -1399,6 +6254,37 @@
    "stichworte": [
     "\\bthe ___\\b",
     "\\bthe (most|best|worst|\\w+est)\\b"
+   ]
+  },
+  {
+   "titel": "1 · Unregelmäßige Verben im Past Simple",
+   "kurz": "Grundform – Past Simple – Deutsch, 64 Verben aus der Liste",
+   "problem": "Liste „Irregular Verbs“ (Base Form – Past Simple – Deutsch), von be bis write.",
+   "text": [
+    "Normale (regelmäßige) Verben bekommen im Past Simple einfach -ed. Die Verben auf dieser Liste sind unregelmäßig: Ihre Past-Simple-Form muss man auswendig lernen.",
+    "Die Liste hat drei Spalten: Base Form (Grundform), Past Simple und die deutsche Bedeutung, z. B. go – went – gehen.",
+    "Gruppen helfen beim Lernen: gleich bleibend (cost, cut, hit, let, put, read), auf -ought/-aught (brought, bought, thought, caught, taught), Vokal ändert sich (begin – began, drink – drank, sing – sang, swim – swam), auf -t (feel – felt, keep – kept, sleep – slept, lend – lent, send – sent, spend – spent, leave – left, lose – lost)."
+   ],
+   "schritte": [
+    "Grundform laut sagen",
+    "Past Simple dazusagen",
+    "Deutsche Bedeutung nennen",
+    "Zuerst die Gruppen lernen, dann die Einzelgänger (be – was/were, go – went)"
+   ],
+   "beispiel": "Yesterday Thor threw his hammer. (throw – threw – werfen)",
+   "fehler": [
+    "„buyed“, „goed“, „teached“ gibt es nicht – unregelmäßige Verben bekommen kein -ed.",
+    "bought (buy) und brought (bring) nicht verwechseln.",
+    "thought (think) und taught (teach) nicht verwechseln.",
+    "fell (fall) und felt (feel) nicht verwechseln."
+   ],
+   "merke": "be – was/were: I/he/she/it was, we/you/they were.",
+   "video": "irregular verbs past simple Englisch lernen",
+   "stichworte": [
+    "past simple",
+    "unregelmäßig",
+    "irregular",
+    "grundform"
    ]
   }
  ],
