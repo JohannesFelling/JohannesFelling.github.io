@@ -551,9 +551,10 @@ function teststoffKarte(s) {
       el("div", { class: "teststoff-liste" }, ...(t.punkte || []).map((p, i) => {
         const qs = fr.filter(q => q.stoff === i), gesehen = qs.filter(q => s.gesehen[q.id]).length, offen = qs.filter(q => s.offen.includes(q.id)).length;
         const sitzt = qs.length && gesehen === qs.length && !offen;
-        return el("div", { class: `ts-punkt ${sitzt ? "sitzt" : ""}` },
+        const mk = Array.isArray(t.markiert) ? t.markiert.includes(i) : undefined;
+        return el("div", { class: `ts-punkt ${sitzt ? "sitzt" : ""} ${mk ? "ts-markiert" : ""}` },
           el("span", { class: "ts-haken" }, sitzt ? "✓" : String(i + 1)),
-          el("span", { class: "ts-text" }, p, qs.length ? el("small", {}, ` · ${gesehen}/${qs.length} geübt${offen ? ` · ${offen} wiederholen` : ""}`) : null),
+          el("span", { class: "ts-text" }, mk ? el("mark", { class: "gelb" }, p) : p, mk ? markeUnterstrichen(true, true) : null, qs.length ? el("small", {}, ` · ${gesehen}/${qs.length} geübt${offen ? ` · ${offen} wiederholen` : ""}`) : null),
           qs.length ? el("button", { class: "ts-play", title: "Nur dieses Gebiet üben", "aria-label": `Nur „${p}“ üben`, onclick: () => rundeStarten(t.id, i) }, ic("play")) : null);
       })),
       t.quelle ? el("div", { class: "klein" }, `Quelle: ${t.quelle}`) : null);
@@ -753,10 +754,16 @@ function frageZeigen() {
     el("div", { class: "fortschritt" }, el("div", { style: `width:${(runde.i / runde.fragen.length) * 100}%` })),
     el("div", { class: "karte pop frage-karte" },
       el("div", { class: "frage-nr" }, el("span", { class: "label" }, `${test ? "Test" : "Frage"} ${runde.i + 1} / ${runde.fragen.length}`), el("span", { class: "label" }, q.art || "")),
+      markeUnterstrichen(q.markiert),
       SR && q.typ !== "karte" && !fertig ? modusWahl(() => { try { if (HOERT) HOERT.abort(); } catch (e) {} if (!fertig) frageZeigen(); }, true) : null,
       el("p", { class: "frage" }, q.frage), q.hoeren ? hoerKnopf(q.hoeren) : null, q.karte && q.typ !== "karte" ? kartePlatz(q.karte) : null, teil, feedback, weiter));
 }
 
+// Gelb unterstrichener Stoff (Johannes' Markierungen): an Frage, Teststoff-Punkt und Wissen-Karte zeigen
+function markeUnterstrichen(m, klein) {
+  if (m === undefined || m === null) return null;
+  return el("span", { class: `marke-u ${m ? "ja" : "nein"} ${klein ? "klein" : ""}` }, m ? "✏️ unterstrichen" : "nicht unterstrichen");
+}
 // Listening: der Text wird nur vorgelesen (englische Stimme), nicht angezeigt
 function hoerKnopf(text) {
   if (!window.speechSynthesis) return el("p", { class: "klein" }, "Text: „" + text + "“");
@@ -864,7 +871,7 @@ function wissenListe() {
   setzeKopf("Wissen", fachSeite);
   zeige(el("div", { class: "label" }, fach.name), el("h2", {}, "Wissen"),
     (daten.podcast || []).length ? el("button", { class: "test-knopf podcast-knopf", onclick: () => podcastSeite(0) }, el("span", {}, "🎧 Als Podcast anhören", el("small", {}, "Locker erklärt – einfach zuhören, z. B. am Weg zur Schule")), ic("play")) : null,
-    ...(daten.wissen || []).map((w, i) => el("button", { class: "test-knopf", onclick: () => wissenZeigen(i) }, el("span", {}, w.titel, el("small", {}, w.kurz || "")), ic("wissen"))));
+    ...(daten.wissen || []).map((w, i) => el("button", { class: "test-knopf", onclick: () => wissenZeigen(i) }, el("span", {}, w.markiert ? el("mark", { class: "gelb" }, w.titel) : w.titel, el("small", {}, w.kurz || "", w.markiert ? " · ✏️ unterstrichen" : "")), ic("wissen"))));
 }
 function wissenZeigen(i) {
   const w = daten.wissen[i];
@@ -873,7 +880,7 @@ function wissenZeigen(i) {
   const yt = w.video ? `https://www.youtube.com/results?search_query=${encodeURIComponent(w.video)}` : null;
   zeige(
     el("div", { class: "karte wissen-text pop" },
-      el("div", { class: "label" }, fach.name), el("h2", {}, w.titel),
+      el("div", { class: "label" }, fach.name), el("h2", {}, w.titel), markeUnterstrichen(w.markiert),
       w.karte ? karteErkunden() : null,
       vorleseKnopf(w),
       ...wissenInhalt(w),

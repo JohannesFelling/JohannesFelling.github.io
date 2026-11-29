@@ -1,0 +1,6607 @@
+{
+ "bereichstests": [
+  {
+   "titel": "Test: Animals (Unit 4)",
+   "stoff": [
+    0
+   ],
+   "n": 10
+  },
+  {
+   "titel": "Test: Adjectives & MORE Words (Unit 4)",
+   "stoff": [
+    1
+   ],
+   "n": 12
+  },
+  {
+   "titel": "Test: Comparatives / as … as / Superlatives",
+   "stoff": [
+    2
+   ],
+   "n": 12
+  },
+  {
+   "titel": "Test: Reading – Ricky's Blog",
+   "stoff": [
+    3
+   ],
+   "n": 8
+  },
+  {
+   "titel": "Test: Dialogue – Haustiere",
+   "stoff": [
+    4
+   ],
+   "n": 6
+  },
+  {
+   "titel": "Test: Writing about animals",
+   "stoff": [
+    5
+   ],
+   "n": 5
+  },
+  {
+   "titel": "Test: Buildings (Unit 5)",
+   "stoff": [
+    6
+   ],
+   "n": 10
+  },
+  {
+   "titel": "Test: MORE Words (Unit 5)",
+   "stoff": [
+    7
+   ],
+   "n": 10
+  },
+  {
+   "titel": "Test: Prepositions of place",
+   "stoff": [
+    8
+   ],
+   "n": 8
+  }
+ ],
+ "paket": "valentin-en-u4u5",
+ "kapitel": "MORE! 2 Unit 4 & 5 – Schularbeit 1.12.",
+ "datum": "2026-11-29",
+ "quelle": "MORE! 2 Workbook Unit 4 (S. 32–37) + Unit 5 (S. 38–45), Fotos vom 29.11.",
+ "teststoff": {
+  "termin": "2026-12-01",
+  "titel": "2. Englisch-Schularbeit am 1.12.",
+  "quelle": "MORE! 2 Workbook Unit 4 (S. 32–37) + Unit 5 (S. 38–45), Fotos vom 29.11.",
+  "punkte": [
+   "Unit 4 Vocabulary: Animals (Word File: Säugetiere, Vögel, Reptilien, Insekten)",
+   "Unit 4 Vocabulary: Adjectives to describe animals + MORE Words and Phrases (S. 36–37)",
+   "Unit 4 Grammar: Comparatives / as … as / Superlatives",
+   "Unit 4 Reading: Ricky's Blog – My safari trip",
+   "Unit 4 Listening & Dialogue: Haustiere beschreiben und vergleichen",
+   "Unit 4 Writing: Writing about animals and comparing them",
+   "Unit 5 Vocabulary: Buildings",
+   "Unit 5 MORE Words and Phrases (S. 44–45)",
+   "Unit 5 Grammar: Prepositions of place"
+  ],
+  "markiert": [
+   0,
+   1,
+   3,
+   5,
+   6
+  ]
+ },
+ "fragen": [
+  {
+   "typ": "auswahl",
+   "art": "Animals · EN → DE",
+   "frage": "Was heißt „giraffe“ auf Deutsch?",
+   "optionen": [
+    "Giraffe",
+    "Wal",
+    "Fledermaus",
+    "Delfin"
+   ],
+   "antwort": "Giraffe",
+   "erklaerung": "giraffe = Giraffe",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Animals · DE → EN",
+   "frage": "Wie heißt „Giraffe“ auf Englisch?",
+   "antwort": [
+    "giraffe"
+   ],
+   "erklaerung": "Giraffe = giraffe",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · Word File",
+   "frage": "Zu welcher Gruppe gehört „giraffe“ im Word File?",
+   "optionen": [
+    "MAMMALS (Säugetiere)",
+    "BIRDS (Vögel)",
+    "REPTILES (Reptilien)",
+    "INSECTS (Insekten)"
+   ],
+   "antwort": "MAMMALS (Säugetiere)",
+   "erklaerung": "giraffe steht im Word File bei MAMMALS (Säugetiere).",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · EN → DE",
+   "frage": "Was heißt „antelope“ auf Deutsch?",
+   "optionen": [
+    "Antilope",
+    "Strauß (Vogel)",
+    "Giraffe",
+    "Schimpanse"
+   ],
+   "antwort": "Antilope",
+   "erklaerung": "antelope = Antilope",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Animals · DE → EN",
+   "frage": "Wie heißt „Antilope“ auf Englisch?",
+   "antwort": [
+    "antelope"
+   ],
+   "erklaerung": "Antilope = antelope",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · Word File",
+   "frage": "Zu welcher Gruppe gehört „antelope“ im Word File?",
+   "optionen": [
+    "MAMMALS (Säugetiere)",
+    "BIRDS (Vögel)",
+    "REPTILES (Reptilien)",
+    "INSECTS (Insekten)"
+   ],
+   "antwort": "MAMMALS (Säugetiere)",
+   "erklaerung": "antelope steht im Word File bei MAMMALS (Säugetiere).",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · EN → DE",
+   "frage": "Was heißt „chimpanzee“ auf Deutsch?",
+   "optionen": [
+    "Schimpanse",
+    "Taube",
+    "Antilope",
+    "Wal"
+   ],
+   "antwort": "Schimpanse",
+   "erklaerung": "chimpanzee = Schimpanse",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Animals · DE → EN",
+   "frage": "Wie heißt „Schimpanse“ auf Englisch?",
+   "antwort": [
+    "chimpanzee"
+   ],
+   "erklaerung": "Schimpanse = chimpanzee",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · Word File",
+   "frage": "Zu welcher Gruppe gehört „chimpanzee“ im Word File?",
+   "optionen": [
+    "MAMMALS (Säugetiere)",
+    "BIRDS (Vögel)",
+    "REPTILES (Reptilien)",
+    "INSECTS (Insekten)"
+   ],
+   "antwort": "MAMMALS (Säugetiere)",
+   "erklaerung": "chimpanzee steht im Word File bei MAMMALS (Säugetiere).",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · EN → DE",
+   "frage": "Was heißt „bat“ auf Deutsch?",
+   "optionen": [
+    "Fledermaus",
+    "Papagei",
+    "Giraffe",
+    "Taube"
+   ],
+   "antwort": "Fledermaus",
+   "erklaerung": "bat = Fledermaus",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Animals · DE → EN",
+   "frage": "Wie heißt „Fledermaus“ auf Englisch?",
+   "antwort": [
+    "bat"
+   ],
+   "erklaerung": "Fledermaus = bat",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · Word File",
+   "frage": "Zu welcher Gruppe gehört „bat“ im Word File?",
+   "optionen": [
+    "MAMMALS (Säugetiere)",
+    "BIRDS (Vögel)",
+    "REPTILES (Reptilien)",
+    "INSECTS (Insekten)"
+   ],
+   "antwort": "MAMMALS (Säugetiere)",
+   "erklaerung": "bat steht im Word File bei MAMMALS (Säugetiere).",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · EN → DE",
+   "frage": "Was heißt „rhino“ auf Deutsch?",
+   "optionen": [
+    "Nashorn",
+    "Fledermaus",
+    "Giraffe",
+    "Antilope"
+   ],
+   "antwort": "Nashorn",
+   "erklaerung": "rhino = Nashorn",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Animals · DE → EN",
+   "frage": "Wie heißt „Nashorn“ auf Englisch?",
+   "antwort": [
+    "rhino"
+   ],
+   "erklaerung": "Nashorn = rhino",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · Word File",
+   "frage": "Zu welcher Gruppe gehört „rhino“ im Word File?",
+   "optionen": [
+    "MAMMALS (Säugetiere)",
+    "BIRDS (Vögel)",
+    "REPTILES (Reptilien)",
+    "INSECTS (Insekten)"
+   ],
+   "antwort": "MAMMALS (Säugetiere)",
+   "erklaerung": "rhino steht im Word File bei MAMMALS (Säugetiere).",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · EN → DE",
+   "frage": "Was heißt „cheetah“ auf Deutsch?",
+   "optionen": [
+    "Gepard",
+    "Delfin",
+    "Krokodil",
+    "Antilope"
+   ],
+   "antwort": "Gepard",
+   "erklaerung": "cheetah = Gepard",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Animals · DE → EN",
+   "frage": "Wie heißt „Gepard“ auf Englisch?",
+   "antwort": [
+    "cheetah"
+   ],
+   "erklaerung": "Gepard = cheetah",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · Word File",
+   "frage": "Zu welcher Gruppe gehört „cheetah“ im Word File?",
+   "optionen": [
+    "MAMMALS (Säugetiere)",
+    "BIRDS (Vögel)",
+    "REPTILES (Reptilien)",
+    "INSECTS (Insekten)"
+   ],
+   "antwort": "MAMMALS (Säugetiere)",
+   "erklaerung": "cheetah steht im Word File bei MAMMALS (Säugetiere).",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · EN → DE",
+   "frage": "Was heißt „whale“ auf Deutsch?",
+   "optionen": [
+    "Wal",
+    "Fledermaus",
+    "Antilope",
+    "Taube"
+   ],
+   "antwort": "Wal",
+   "erklaerung": "whale = Wal",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Animals · DE → EN",
+   "frage": "Wie heißt „Wal“ auf Englisch?",
+   "antwort": [
+    "whale"
+   ],
+   "erklaerung": "Wal = whale",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · Word File",
+   "frage": "Zu welcher Gruppe gehört „whale“ im Word File?",
+   "optionen": [
+    "MAMMALS (Säugetiere)",
+    "BIRDS (Vögel)",
+    "REPTILES (Reptilien)",
+    "INSECTS (Insekten)"
+   ],
+   "antwort": "MAMMALS (Säugetiere)",
+   "erklaerung": "whale steht im Word File bei MAMMALS (Säugetiere).",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · EN → DE",
+   "frage": "Was heißt „dolphin“ auf Deutsch?",
+   "optionen": [
+    "Delfin",
+    "Wal",
+    "Giraffe",
+    "Papagei"
+   ],
+   "antwort": "Delfin",
+   "erklaerung": "dolphin = Delfin",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Animals · DE → EN",
+   "frage": "Wie heißt „Delfin“ auf Englisch?",
+   "antwort": [
+    "dolphin"
+   ],
+   "erklaerung": "Delfin = dolphin",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · Word File",
+   "frage": "Zu welcher Gruppe gehört „dolphin“ im Word File?",
+   "optionen": [
+    "MAMMALS (Säugetiere)",
+    "BIRDS (Vögel)",
+    "REPTILES (Reptilien)",
+    "INSECTS (Insekten)"
+   ],
+   "antwort": "MAMMALS (Säugetiere)",
+   "erklaerung": "dolphin steht im Word File bei MAMMALS (Säugetiere).",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · EN → DE",
+   "frage": "Was heißt „mosquito“ auf Deutsch?",
+   "optionen": [
+    "Stechmücke, Gelse",
+    "Antilope",
+    "Fledermaus",
+    "Strauß (Vogel)"
+   ],
+   "antwort": "Stechmücke, Gelse",
+   "erklaerung": "mosquito = Stechmücke, Gelse",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Animals · DE → EN",
+   "frage": "Wie heißt „Stechmücke, Gelse“ auf Englisch?",
+   "antwort": [
+    "mosquito"
+   ],
+   "erklaerung": "Stechmücke, Gelse = mosquito",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · Word File",
+   "frage": "Zu welcher Gruppe gehört „mosquito“ im Word File?",
+   "optionen": [
+    "MAMMALS (Säugetiere)",
+    "BIRDS (Vögel)",
+    "REPTILES (Reptilien)",
+    "INSECTS (Insekten)"
+   ],
+   "antwort": "INSECTS (Insekten)",
+   "erklaerung": "mosquito steht im Word File bei INSECTS (Insekten).",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · EN → DE",
+   "frage": "Was heißt „pigeon“ auf Deutsch?",
+   "optionen": [
+    "Taube",
+    "Strauß (Vogel)",
+    "Papagei",
+    "Giraffe"
+   ],
+   "antwort": "Taube",
+   "erklaerung": "pigeon = Taube",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Animals · DE → EN",
+   "frage": "Wie heißt „Taube“ auf Englisch?",
+   "antwort": [
+    "pigeon"
+   ],
+   "erklaerung": "Taube = pigeon",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · Word File",
+   "frage": "Zu welcher Gruppe gehört „pigeon“ im Word File?",
+   "optionen": [
+    "MAMMALS (Säugetiere)",
+    "BIRDS (Vögel)",
+    "REPTILES (Reptilien)",
+    "INSECTS (Insekten)"
+   ],
+   "antwort": "BIRDS (Vögel)",
+   "erklaerung": "pigeon steht im Word File bei BIRDS (Vögel).",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · EN → DE",
+   "frage": "Was heißt „parrot“ auf Deutsch?",
+   "optionen": [
+    "Papagei",
+    "Taube",
+    "Krokodil",
+    "Wal"
+   ],
+   "antwort": "Papagei",
+   "erklaerung": "parrot = Papagei",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Animals · DE → EN",
+   "frage": "Wie heißt „Papagei“ auf Englisch?",
+   "antwort": [
+    "parrot"
+   ],
+   "erklaerung": "Papagei = parrot",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · Word File",
+   "frage": "Zu welcher Gruppe gehört „parrot“ im Word File?",
+   "optionen": [
+    "MAMMALS (Säugetiere)",
+    "BIRDS (Vögel)",
+    "REPTILES (Reptilien)",
+    "INSECTS (Insekten)"
+   ],
+   "antwort": "BIRDS (Vögel)",
+   "erklaerung": "parrot steht im Word File bei BIRDS (Vögel).",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · EN → DE",
+   "frage": "Was heißt „ostrich“ auf Deutsch?",
+   "optionen": [
+    "Strauß (Vogel)",
+    "Giraffe",
+    "Fledermaus",
+    "Krokodil"
+   ],
+   "antwort": "Strauß (Vogel)",
+   "erklaerung": "ostrich = Strauß (Vogel)",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Animals · DE → EN",
+   "frage": "Wie heißt „Strauß (Vogel)“ auf Englisch?",
+   "antwort": [
+    "ostrich"
+   ],
+   "erklaerung": "Strauß (Vogel) = ostrich",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · Word File",
+   "frage": "Zu welcher Gruppe gehört „ostrich“ im Word File?",
+   "optionen": [
+    "MAMMALS (Säugetiere)",
+    "BIRDS (Vögel)",
+    "REPTILES (Reptilien)",
+    "INSECTS (Insekten)"
+   ],
+   "antwort": "BIRDS (Vögel)",
+   "erklaerung": "ostrich steht im Word File bei BIRDS (Vögel).",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · EN → DE",
+   "frage": "Was heißt „anaconda“ auf Deutsch?",
+   "optionen": [
+    "Anakonda",
+    "Stechmücke, Gelse",
+    "Schimpanse",
+    "Nashorn"
+   ],
+   "antwort": "Anakonda",
+   "erklaerung": "anaconda = Anakonda",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Animals · DE → EN",
+   "frage": "Wie heißt „Anakonda“ auf Englisch?",
+   "antwort": [
+    "anaconda"
+   ],
+   "erklaerung": "Anakonda = anaconda",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · Word File",
+   "frage": "Zu welcher Gruppe gehört „anaconda“ im Word File?",
+   "optionen": [
+    "MAMMALS (Säugetiere)",
+    "BIRDS (Vögel)",
+    "REPTILES (Reptilien)",
+    "INSECTS (Insekten)"
+   ],
+   "antwort": "REPTILES (Reptilien)",
+   "erklaerung": "anaconda steht im Word File bei REPTILES (Reptilien).",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · EN → DE",
+   "frage": "Was heißt „crocodile“ auf Deutsch?",
+   "optionen": [
+    "Krokodil",
+    "Wal",
+    "Schimpanse",
+    "Stechmücke, Gelse"
+   ],
+   "antwort": "Krokodil",
+   "erklaerung": "crocodile = Krokodil",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Animals · DE → EN",
+   "frage": "Wie heißt „Krokodil“ auf Englisch?",
+   "antwort": [
+    "crocodile"
+   ],
+   "erklaerung": "Krokodil = crocodile",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Animals · Word File",
+   "frage": "Zu welcher Gruppe gehört „crocodile“ im Word File?",
+   "optionen": [
+    "MAMMALS (Säugetiere)",
+    "BIRDS (Vögel)",
+    "REPTILES (Reptilien)",
+    "INSECTS (Insekten)"
+   ],
+   "antwort": "REPTILES (Reptilien)",
+   "erklaerung": "crocodile steht im Word File bei REPTILES (Reptilien).",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Animals",
+   "frage": "Wie heißt „Pavian“ auf Englisch? (Ricky's Blog)",
+   "antwort": [
+    "baboon",
+    "a baboon"
+   ],
+   "erklaerung": "baboon = Pavian",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Animals",
+   "frage": "Wie heißt „Vogelspinne“ auf Englisch? (Ricky's Blog)",
+   "antwort": [
+    "tarantula",
+    "a tarantula"
+   ],
+   "erklaerung": "tarantula = Vogelspinne",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „(two days) ago“ auf Deutsch?",
+   "optionen": [
+    "vor (zwei Tagen)",
+    "Klimawandel",
+    "Säugetier",
+    "niemand"
+   ],
+   "antwort": "vor (zwei Tagen)",
+   "erklaerung": "(two days) ago = vor (zwei Tagen) – „Two days ago, I saw a crocodile.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „vor (zwei Tagen)“ auf Englisch?",
+   "optionen": [
+    "(two days) ago",
+    "strong",
+    "scientist",
+    "length"
+   ],
+   "antwort": "(two days) ago",
+   "erklaerung": "vor (zwei Tagen) = (two days) ago",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: ago · hairy · dangerous · strong\nSchreib das passende Wort in die Lücke:\n„Two days _____, I saw a crocodile.“",
+   "antwort": [
+    "ago"
+   ],
+   "erklaerung": "Two days ago, I saw a crocodile.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „farmer“ auf Deutsch?",
+   "optionen": [
+    "Bauer/Bäuerin",
+    "Tonne (1000 kg)",
+    "mächtig, kräftig",
+    "Länge"
+   ],
+   "antwort": "Bauer/Bäuerin",
+   "erklaerung": "farmer = Bauer/Bäuerin – „A farmer saw a huge crocodile.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Bauer/Bäuerin“ auf Englisch?",
+   "antwort": [
+    "farmer"
+   ],
+   "erklaerung": "Bauer/Bäuerin = farmer",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„A _____ saw a huge crocodile.“",
+   "optionen": [
+    "farmer",
+    "mammals",
+    "carry",
+    "Nobody"
+   ],
+   "antwort": "farmer",
+   "erklaerung": "A farmer saw a huge crocodile.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „human“ auf Deutsch?",
+   "optionen": [
+    "Mensch",
+    "tragen; hier: übertragen",
+    "schwer",
+    "Säugetier"
+   ],
+   "antwort": "Mensch",
+   "erklaerung": "human = Mensch – „I wanted to show the animal that not all humans are bad.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Mensch“ auf Englisch?",
+   "antwort": [
+    "human"
+   ],
+   "erklaerung": "Mensch = human",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: truck · humans · protect · venomous\nSchreib das passende Wort in die Lücke:\n„I wanted to show the animal that not all _____ are bad.“",
+   "antwort": [
+    "humans"
+   ],
+   "erklaerung": "I wanted to show the animal that not all humans are bad.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „incredible“ auf Deutsch?",
+   "optionen": [
+    "unglaublich",
+    "Klimawandel",
+    "für immer",
+    "Grund"
+   ],
+   "antwort": "unglaublich",
+   "erklaerung": "incredible = unglaublich – „That's an incredible but true story.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „unglaublich“ auf Englisch?",
+   "antwort": [
+    "incredible"
+   ],
+   "erklaerung": "unglaublich = incredible",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„That's an _____ but true story.“",
+   "optionen": [
+    "incredible",
+    "male",
+    "venomous",
+    "female"
+   ],
+   "antwort": "incredible",
+   "erklaerung": "That's an incredible but true story.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „dangerous“ auf Deutsch?",
+   "optionen": [
+    "gefährlich",
+    "Lastwagen",
+    "Grund",
+    "Mensch"
+   ],
+   "antwort": "gefährlich",
+   "erklaerung": "dangerous = gefährlich – „The taipan snake can be very dangerous.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „gefährlich“ auf Englisch?",
+   "antwort": [
+    "dangerous"
+   ],
+   "erklaerung": "gefährlich = dangerous",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: dangerous · hairy · venomous · ton\nSchreib das passende Wort in die Lücke:\n„The taipan snake can be very _____.“",
+   "antwort": [
+    "dangerous"
+   ],
+   "erklaerung": "The taipan snake can be very dangerous.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „hairy“ auf Deutsch?",
+   "optionen": [
+    "haarig, stark behaart",
+    "mächtig, kräftig",
+    "gefährlich",
+    "schwer"
+   ],
+   "antwort": "haarig, stark behaart",
+   "erklaerung": "hairy = haarig, stark behaart – „My pet rat has got lots of fur. It's very hairy.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „haarig, stark behaart“ auf Englisch?",
+   "antwort": [
+    "hairy"
+   ],
+   "erklaerung": "haarig, stark behaart = hairy",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„My pet rat has got lots of fur. It's very _____.“",
+   "optionen": [
+    "hairy",
+    "deserts",
+    "smart",
+    "dangerous"
+   ],
+   "antwort": "hairy",
+   "erklaerung": "My pet rat has got lots of fur. It's very hairy.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „heavy“ auf Deutsch?",
+   "optionen": [
+    "schwer",
+    "unglaublich",
+    "Säugetier",
+    "Glück"
+   ],
+   "antwort": "schwer",
+   "erklaerung": "heavy = schwer – „This bag is too heavy. I can't carry it.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „schwer“ auf Englisch?",
+   "antwort": [
+    "heavy"
+   ],
+   "erklaerung": "schwer = heavy",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: weigh · speed · die · heavy\nSchreib das passende Wort in die Lücke:\n„This bag is too _____. I can't carry it.“",
+   "antwort": [
+    "heavy"
+   ],
+   "erklaerung": "This bag is too heavy. I can't carry it.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „strong“ auf Deutsch?",
+   "optionen": [
+    "stark",
+    "männlich",
+    "Klimawandel",
+    "Lastwagen"
+   ],
+   "antwort": "stark",
+   "erklaerung": "strong = stark – „I'm not as strong as my best friend.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „stark“ auf Englisch?",
+   "antwort": [
+    "strong"
+   ],
+   "erklaerung": "stark = strong",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„I'm not as _____ as my best friend.“",
+   "optionen": [
+    "strong",
+    "incredible",
+    "dying",
+    "die"
+   ],
+   "antwort": "strong",
+   "erklaerung": "I'm not as strong as my best friend.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „climate change“ auf Deutsch?",
+   "optionen": [
+    "Klimawandel",
+    "schnell",
+    "tragen; hier: übertragen",
+    "intelligent"
+   ],
+   "antwort": "Klimawandel",
+   "erklaerung": "climate change = Klimawandel – „Many animals die because of climate change.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Klimawandel“ auf Englisch?",
+   "antwort": [
+    "climate change"
+   ],
+   "erklaerung": "Klimawandel = climate change",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: climate change · truck · hairy · intelligent\nSchreib das passende Wort in die Lücke:\n„Many animals die because of _____.“",
+   "antwort": [
+    "climate change"
+   ],
+   "erklaerung": "Many animals die because of climate change.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „fast“ auf Deutsch?",
+   "optionen": [
+    "schnell",
+    "Wüste",
+    "Klimawandel",
+    "teilen; zeigen"
+   ],
+   "antwort": "schnell",
+   "erklaerung": "fast = schnell – „Cheetahs can run very fast.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „schnell“ auf Englisch?",
+   "antwort": [
+    "fast"
+   ],
+   "erklaerung": "schnell = fast",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„Cheetahs can run very _____.“",
+   "optionen": [
+    "fast",
+    "deserts",
+    "reason",
+    "weigh"
+   ],
+   "antwort": "fast",
+   "erklaerung": "Cheetahs can run very fast.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „female“ auf Deutsch?",
+   "optionen": [
+    "weiblich; Weibchen (Tierwelt)",
+    "Geschwindigkeit, Tempo",
+    "weniger",
+    "schnell"
+   ],
+   "antwort": "weiblich; Weibchen (Tierwelt)",
+   "erklaerung": "female = weiblich; Weibchen (Tierwelt) – „The female is dark green.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „weiblich; Weibchen (Tierwelt)“ auf Englisch?",
+   "antwort": [
+    "female"
+   ],
+   "erklaerung": "weiblich; Weibchen (Tierwelt) = female",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: fast · female · Nobody · hairy\nSchreib das passende Wort in die Lücke:\n„The _____ is dark green.“",
+   "antwort": [
+    "female"
+   ],
+   "erklaerung": "The female is dark green.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „male“ auf Deutsch?",
+   "optionen": [
+    "männlich",
+    "vor (zwei Tagen)",
+    "Lastwagen",
+    "niemand"
+   ],
+   "antwort": "männlich",
+   "erklaerung": "male = männlich – „The male toad is golden red.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „männlich“ auf Englisch?",
+   "antwort": [
+    "male"
+   ],
+   "erklaerung": "männlich = male",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„The _____ toad is golden red.“",
+   "optionen": [
+    "male",
+    "centimetre",
+    "die",
+    "ago"
+   ],
+   "antwort": "male",
+   "erklaerung": "The male toad is golden red.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „nobody“ auf Deutsch?",
+   "optionen": [
+    "niemand",
+    "schnell",
+    "Grund",
+    "Länge"
+   ],
+   "antwort": "niemand",
+   "erklaerung": "nobody = niemand – „Nobody knows why the paradise parrot became extinct.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „niemand“ auf Englisch?",
+   "antwort": [
+    "nobody"
+   ],
+   "erklaerung": "niemand = nobody",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: forever · climate change · ton · Nobody\nSchreib das passende Wort in die Lücke:\n„_____ knows why the paradise parrot became extinct.“",
+   "antwort": [
+    "Nobody"
+   ],
+   "erklaerung": "Nobody knows why the paradise parrot became extinct.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „scientist“ auf Deutsch?",
+   "optionen": [
+    "Wissenschaftler/Wissenschaftlerin",
+    "intelligent",
+    "schwer",
+    "schlau"
+   ],
+   "antwort": "Wissenschaftler/Wissenschaftlerin",
+   "erklaerung": "scientist = Wissenschaftler/Wissenschaftlerin – „I want to become a scientist and study animals.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Wissenschaftler/Wissenschaftlerin“ auf Englisch?",
+   "antwort": [
+    "scientist"
+   ],
+   "erklaerung": "Wissenschaftler/Wissenschaftlerin = scientist",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„I want to become a _____ and study animals.“",
+   "optionen": [
+    "scientist",
+    "intelligent",
+    "incredible",
+    "Nobody"
+   ],
+   "antwort": "scientist",
+   "erklaerung": "I want to become a scientist and study animals.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „to die out“ auf Deutsch?",
+   "optionen": [
+    "aussterben",
+    "gefährlich",
+    "Wissenschaftler/Wissenschaftlerin",
+    "Glück"
+   ],
+   "antwort": "aussterben",
+   "erklaerung": "to die out = aussterben – „Many animals are dying out.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „aussterben“ auf Englisch?",
+   "antwort": [
+    "to die out",
+    "die out"
+   ],
+   "erklaerung": "aussterben = to die out",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: female · strong · venomous · dying\nSchreib das passende Wort in die Lücke:\n„Many animals are _____ out.“",
+   "antwort": [
+    "dying"
+   ],
+   "erklaerung": "Many animals are dying out.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „less“ auf Deutsch?",
+   "optionen": [
+    "weniger",
+    "schnell",
+    "schwer",
+    "Länge"
+   ],
+   "antwort": "weniger",
+   "erklaerung": "less = weniger – „The rhino was fast, but less than 60 km/h.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „weniger“ auf Englisch?",
+   "antwort": [
+    "less"
+   ],
+   "erklaerung": "weniger = less",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„The rhino was fast, but _____ than 60 km/h.“",
+   "optionen": [
+    "less",
+    "farmer",
+    "dangerous",
+    "scientist"
+   ],
+   "antwort": "less",
+   "erklaerung": "The rhino was fast, but less than 60 km/h.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „to carry“ auf Deutsch?",
+   "optionen": [
+    "tragen; hier: übertragen",
+    "Geschwindigkeit, Tempo",
+    "schnell",
+    "Zentimeter"
+   ],
+   "antwort": "tragen; hier: übertragen",
+   "erklaerung": "to carry = tragen; hier: übertragen – „Mosquitos can carry malaria.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „tragen; hier: übertragen“ auf Englisch?",
+   "antwort": [
+    "to carry",
+    "carry"
+   ],
+   "erklaerung": "tragen; hier: übertragen = to carry",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: length · weigh · smart · carry\nSchreib das passende Wort in die Lücke:\n„Mosquitos can _____ malaria.“",
+   "antwort": [
+    "carry"
+   ],
+   "erklaerung": "Mosquitos can carry malaria.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „centimetre“ auf Deutsch?",
+   "optionen": [
+    "Zentimeter",
+    "mächtig, kräftig",
+    "schlau",
+    "Säugetier"
+   ],
+   "antwort": "Zentimeter",
+   "erklaerung": "centimetre = Zentimeter – „One centimetre is 10 millimetres.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Zentimeter“ auf Englisch?",
+   "antwort": [
+    "centimetre"
+   ],
+   "erklaerung": "Zentimeter = centimetre",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„One _____ is 10 millimetres.“",
+   "optionen": [
+    "centimetre",
+    "hairy",
+    "fast",
+    "heavy"
+   ],
+   "antwort": "centimetre",
+   "erklaerung": "One centimetre is 10 millimetres.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „desert“ auf Deutsch?",
+   "optionen": [
+    "Wüste",
+    "giftig",
+    "tragen; hier: übertragen",
+    "schlau"
+   ],
+   "antwort": "Wüste",
+   "erklaerung": "desert = Wüste – „There are no deserts in England.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Wüste“ auf Englisch?",
+   "antwort": [
+    "desert"
+   ],
+   "erklaerung": "Wüste = desert",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: deserts · farmer · protect · female\nSchreib das passende Wort in die Lücke:\n„There are no _____ in England.“",
+   "antwort": [
+    "deserts"
+   ],
+   "erklaerung": "There are no deserts in England.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „to die“ auf Deutsch?",
+   "optionen": [
+    "sterben",
+    "schnell",
+    "Bauer/Bäuerin",
+    "(be)schützen"
+   ],
+   "antwort": "sterben",
+   "erklaerung": "to die = sterben – „Millions of people die from malaria.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „sterben“ auf Englisch?",
+   "antwort": [
+    "to die",
+    "die"
+   ],
+   "erklaerung": "sterben = to die",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„Millions of people _____ from malaria.“",
+   "optionen": [
+    "die",
+    "mammals",
+    "hairy",
+    "carry"
+   ],
+   "antwort": "die",
+   "erklaerung": "Millions of people die from malaria.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „mammal“ auf Deutsch?",
+   "optionen": [
+    "Säugetier",
+    "(be)schützen",
+    "Länge",
+    "weiblich; Weibchen (Tierwelt)"
+   ],
+   "antwort": "Säugetier",
+   "erklaerung": "mammal = Säugetier – „Elephants and lions are mammals.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Säugetier“ auf Englisch?",
+   "antwort": [
+    "mammal"
+   ],
+   "erklaerung": "Säugetier = mammal",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: weigh · mammals · forever · dying\nSchreib das passende Wort in die Lücke:\n„Elephants and lions are _____.“",
+   "antwort": [
+    "mammals"
+   ],
+   "erklaerung": "Elephants and lions are mammals.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „ton“ auf Deutsch?",
+   "optionen": [
+    "Tonne (1000 kg)",
+    "niemand",
+    "weniger",
+    "intelligent"
+   ],
+   "antwort": "Tonne (1000 kg)",
+   "erklaerung": "ton = Tonne (1000 kg) – „One ton is 1000 kg.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Tonne (1000 kg)“ auf Englisch?",
+   "antwort": [
+    "ton"
+   ],
+   "erklaerung": "Tonne (1000 kg) = ton",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„One _____ is 1000 kg.“",
+   "optionen": [
+    "ton",
+    "dying",
+    "Nobody",
+    "protect"
+   ],
+   "antwort": "ton",
+   "erklaerung": "One ton is 1000 kg.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „venomous“ auf Deutsch?",
+   "optionen": [
+    "giftig",
+    "Lastwagen",
+    "wiegen",
+    "Bauer/Bäuerin"
+   ],
+   "antwort": "giftig",
+   "erklaerung": "venomous = giftig – „A venomous animal produces poison to kill other animals.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „giftig“ auf Englisch?",
+   "antwort": [
+    "venomous"
+   ],
+   "erklaerung": "giftig = venomous",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: smart · farmer · venomous · centimetre\nSchreib das passende Wort in die Lücke:\n„A _____ animal produces poison to kill other animals.“",
+   "antwort": [
+    "venomous"
+   ],
+   "erklaerung": "A venomous animal produces poison to kill other animals.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „to weigh“ auf Deutsch?",
+   "optionen": [
+    "wiegen",
+    "Glück",
+    "giftig",
+    "Länge"
+   ],
+   "antwort": "wiegen",
+   "erklaerung": "to weigh = wiegen – „A python can weigh up to 100 kg.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „wiegen“ auf Englisch?",
+   "antwort": [
+    "to weigh",
+    "weigh"
+   ],
+   "erklaerung": "wiegen = to weigh",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„A python can _____ up to 100 kg.“",
+   "optionen": [
+    "weigh",
+    "hairy",
+    "dying",
+    "heavy"
+   ],
+   "antwort": "weigh",
+   "erklaerung": "A python can weigh up to 100 kg.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „length“ auf Deutsch?",
+   "optionen": [
+    "Länge",
+    "aussterben",
+    "schlau",
+    "niemand"
+   ],
+   "antwort": "Länge",
+   "erklaerung": "length = Länge – „The maximum length is 6 m.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Länge“ auf Englisch?",
+   "antwort": [
+    "length"
+   ],
+   "erklaerung": "Länge = length",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: smart · scientist · ton · length\nSchreib das passende Wort in die Lücke:\n„The maximum _____ is 6 m.“",
+   "antwort": [
+    "length"
+   ],
+   "erklaerung": "The maximum length is 6 m.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „speed“ auf Deutsch?",
+   "optionen": [
+    "Geschwindigkeit, Tempo",
+    "haarig, stark behaart",
+    "stark",
+    "Länge"
+   ],
+   "antwort": "Geschwindigkeit, Tempo",
+   "erklaerung": "speed = Geschwindigkeit, Tempo – „Their speed on land is 8 km/h.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Geschwindigkeit, Tempo“ auf Englisch?",
+   "antwort": [
+    "speed"
+   ],
+   "erklaerung": "Geschwindigkeit, Tempo = speed",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„Their _____ on land is 8 km/h.“",
+   "optionen": [
+    "speed",
+    "Nobody",
+    "smart",
+    "male"
+   ],
+   "antwort": "speed",
+   "erklaerung": "Their speed on land is 8 km/h.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „intelligent“ auf Deutsch?",
+   "optionen": [
+    "intelligent",
+    "teilen; zeigen",
+    "Tonne (1000 kg)",
+    "haarig, stark behaart"
+   ],
+   "antwort": "intelligent",
+   "erklaerung": "intelligent = intelligent – „Dolphins are very intelligent animals.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „intelligent“ auf Englisch?",
+   "antwort": [
+    "intelligent"
+   ],
+   "erklaerung": "intelligent = intelligent",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: hairy · powerful · intelligent · speed\nSchreib das passende Wort in die Lücke:\n„Dolphins are very _____ animals.“",
+   "antwort": [
+    "intelligent"
+   ],
+   "erklaerung": "Dolphins are very intelligent animals.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „reason“ auf Deutsch?",
+   "optionen": [
+    "Grund",
+    "Bauer/Bäuerin",
+    "schnell",
+    "mächtig, kräftig"
+   ],
+   "antwort": "Grund",
+   "erklaerung": "reason = Grund – „Is there a reason why you don't want to come over?“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Grund“ auf Englisch?",
+   "antwort": [
+    "reason"
+   ],
+   "erklaerung": "Grund = reason",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„Is there a _____ why you don't want to come over?“",
+   "optionen": [
+    "reason",
+    "fast",
+    "smart",
+    "venomous"
+   ],
+   "antwort": "reason",
+   "erklaerung": "Is there a reason why you don't want to come over?",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „to share“ auf Deutsch?",
+   "optionen": [
+    "teilen; zeigen",
+    "schnell",
+    "Klimawandel",
+    "Bauer/Bäuerin"
+   ],
+   "antwort": "teilen; zeigen",
+   "erklaerung": "to share = teilen; zeigen – „Share your notes with a partner.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „teilen; zeigen“ auf Englisch?",
+   "antwort": [
+    "to share",
+    "share"
+   ],
+   "erklaerung": "teilen; zeigen = to share",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: heavy · Share · protect · ago\nSchreib das passende Wort in die Lücke:\n„_____ your notes with a partner.“",
+   "antwort": [
+    "Share"
+   ],
+   "erklaerung": "Share your notes with a partner.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „luck“ auf Deutsch?",
+   "optionen": [
+    "Glück",
+    "Wissenschaftler/Wissenschaftlerin",
+    "Bauer/Bäuerin",
+    "tragen; hier: übertragen"
+   ],
+   "antwort": "Glück",
+   "erklaerung": "luck = Glück – „What animal can bring us luck?“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Glück“ auf Englisch?",
+   "antwort": [
+    "luck"
+   ],
+   "erklaerung": "Glück = luck",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„What animal can bring us _____?“",
+   "optionen": [
+    "luck",
+    "scientist",
+    "deserts",
+    "forever"
+   ],
+   "antwort": "luck",
+   "erklaerung": "What animal can bring us luck?",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „powerful“ auf Deutsch?",
+   "optionen": [
+    "mächtig, kräftig",
+    "weniger",
+    "Säugetier",
+    "tragen; hier: übertragen"
+   ],
+   "antwort": "mächtig, kräftig",
+   "erklaerung": "powerful = mächtig, kräftig – „Rhinos are very powerful animals.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „mächtig, kräftig“ auf Englisch?",
+   "antwort": [
+    "powerful"
+   ],
+   "erklaerung": "mächtig, kräftig = powerful",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: powerful · incredible · intelligent · climate change\nSchreib das passende Wort in die Lücke:\n„Rhinos are very _____ animals.“",
+   "antwort": [
+    "powerful"
+   ],
+   "erklaerung": "Rhinos are very powerful animals.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „smart“ auf Deutsch?",
+   "optionen": [
+    "schlau",
+    "für immer",
+    "Klimawandel",
+    "schnell"
+   ],
+   "antwort": "schlau",
+   "erklaerung": "smart = schlau – „Cats are very smart animals.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „schlau“ auf Englisch?",
+   "antwort": [
+    "smart"
+   ],
+   "erklaerung": "schlau = smart",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„Cats are very _____ animals.“",
+   "optionen": [
+    "smart",
+    "protect",
+    "forever",
+    "farmer"
+   ],
+   "antwort": "smart",
+   "erklaerung": "Cats are very smart animals.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „truck“ auf Deutsch?",
+   "optionen": [
+    "Lastwagen",
+    "teilen; zeigen",
+    "männlich",
+    "vor (zwei Tagen)"
+   ],
+   "antwort": "Lastwagen",
+   "erklaerung": "truck = Lastwagen – „A rhino can be bigger than a truck.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Lastwagen“ auf Englisch?",
+   "antwort": [
+    "truck"
+   ],
+   "erklaerung": "Lastwagen = truck",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: fast · powerful · male · truck\nSchreib das passende Wort in die Lücke:\n„A rhino can be bigger than a _____.“",
+   "antwort": [
+    "truck"
+   ],
+   "erklaerung": "A rhino can be bigger than a truck.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „forever“ auf Deutsch?",
+   "optionen": [
+    "für immer",
+    "Säugetier",
+    "(be)schützen",
+    "mächtig, kräftig"
+   ],
+   "antwort": "für immer",
+   "erklaerung": "forever = für immer – „We want to be best friends forever.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „für immer“ auf Englisch?",
+   "antwort": [
+    "forever"
+   ],
+   "erklaerung": "für immer = forever",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„We want to be best friends _____.“",
+   "optionen": [
+    "forever",
+    "heavy",
+    "incredible",
+    "less"
+   ],
+   "antwort": "forever",
+   "erklaerung": "We want to be best friends forever.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „to protect“ auf Deutsch?",
+   "optionen": [
+    "(be)schützen",
+    "niemand",
+    "Zentimeter",
+    "Mensch"
+   ],
+   "antwort": "(be)schützen",
+   "erklaerung": "to protect = (be)schützen – „Our stones can protect you.“",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „(be)schützen“ auf Englisch?",
+   "antwort": [
+    "to protect",
+    "protect"
+   ],
+   "erklaerung": "(be)schützen = to protect",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: truck · heavy · Share · protect\nSchreib das passende Wort in die Lücke:\n„Our stones can _____ you.“",
+   "antwort": [
+    "protect"
+   ],
+   "erklaerung": "Our stones can protect you.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Adjectives to describe animals",
+   "frage": "Ergänze das Adjektiv:\n„Tom: Dogs are too ___. They leave hair all over the house.“",
+   "antwort": [
+    "hairy"
+   ],
+   "erklaerung": "„Dogs are too hairy. They leave hair all over the house.“",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Adjectives to describe animals",
+   "frage": "Ergänze das Adjektiv:\n„Hamsters are so ___.“",
+   "antwort": [
+    "cute"
+   ],
+   "erklaerung": "„Hamsters are so cute.“",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Adjectives to describe animals",
+   "frage": "Ergänze das Adjektiv:\n„Ricky: My dad told me that rhinos normally aren't very ___ animals.“",
+   "antwort": [
+    "dangerous"
+   ],
+   "erklaerung": "„rhinos normally aren't very dangerous animals“",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Adjectives to describe animals",
+   "frage": "Ergänze das Adjektiv:\n„Ricky: Rhinos are almost ___ and so they can't see well.“",
+   "antwort": [
+    "blind"
+   ],
+   "erklaerung": "„Rhinos are almost blind“",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Adjectives to describe animals",
+   "frage": "Ergänze das Adjektiv:\n„Ricky: Male baboons are ___ and they aren't very friendly!“",
+   "antwort": [
+    "strong"
+   ],
+   "erklaerung": "„male baboons are strong“",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Adjectives to describe animals",
+   "frage": "Ergänze das Adjektiv:\n„Will: Because cats are very ___.“",
+   "antwort": [
+    "intelligent"
+   ],
+   "erklaerung": "„Because cats are very intelligent.“",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „good“?",
+   "antwort": [
+    "better"
+   ],
+   "erklaerung": "good → better → the best",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „good“? (mit „the“)",
+   "antwort": [
+    "the best",
+    "best"
+   ],
+   "erklaerung": "good → better → the best",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „interesting“?",
+   "antwort": [
+    "more interesting"
+   ],
+   "erklaerung": "interesting → more interesting → the most interesting",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „interesting“? (mit „the“)",
+   "antwort": [
+    "the most interesting",
+    "most interesting"
+   ],
+   "erklaerung": "interesting → more interesting → the most interesting",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „exciting“?",
+   "antwort": [
+    "more exciting"
+   ],
+   "erklaerung": "exciting → more exciting → the most exciting",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „exciting“? (mit „the“)",
+   "antwort": [
+    "the most exciting",
+    "most exciting"
+   ],
+   "erklaerung": "exciting → more exciting → the most exciting",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „long“?",
+   "antwort": [
+    "longer"
+   ],
+   "erklaerung": "long → longer → the longest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „long“? (mit „the“)",
+   "antwort": [
+    "the longest",
+    "longest"
+   ],
+   "erklaerung": "long → longer → the longest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „old“?",
+   "antwort": [
+    "older"
+   ],
+   "erklaerung": "old → older → the oldest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „old“? (mit „the“)",
+   "antwort": [
+    "the oldest",
+    "oldest"
+   ],
+   "erklaerung": "old → older → the oldest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „heavy“?",
+   "antwort": [
+    "heavier"
+   ],
+   "erklaerung": "heavy → heavier → the heaviest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „heavy“? (mit „the“)",
+   "antwort": [
+    "the heaviest",
+    "heaviest"
+   ],
+   "erklaerung": "heavy → heavier → the heaviest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „tall“?",
+   "antwort": [
+    "taller"
+   ],
+   "erklaerung": "tall → taller → the tallest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „tall“? (mit „the“)",
+   "antwort": [
+    "the tallest",
+    "tallest"
+   ],
+   "erklaerung": "tall → taller → the tallest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „clever“?",
+   "antwort": [
+    "cleverer",
+    "more clever"
+   ],
+   "erklaerung": "clever → cleverer → the cleverest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „clever“? (mit „the“)",
+   "antwort": [
+    "the cleverest",
+    "cleverest",
+    "the most clever"
+   ],
+   "erklaerung": "clever → cleverer → the cleverest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „fast“?",
+   "antwort": [
+    "faster"
+   ],
+   "erklaerung": "fast → faster → the fastest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „fast“? (mit „the“)",
+   "antwort": [
+    "the fastest",
+    "fastest"
+   ],
+   "erklaerung": "fast → faster → the fastest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „short“?",
+   "antwort": [
+    "shorter"
+   ],
+   "erklaerung": "short → shorter → the shortest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „short“? (mit „the“)",
+   "antwort": [
+    "the shortest",
+    "shortest"
+   ],
+   "erklaerung": "short → shorter → the shortest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „young“?",
+   "antwort": [
+    "younger"
+   ],
+   "erklaerung": "young → younger → the youngest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „young“? (mit „the“)",
+   "antwort": [
+    "the youngest",
+    "youngest"
+   ],
+   "erklaerung": "young → younger → the youngest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „slow“?",
+   "antwort": [
+    "slower"
+   ],
+   "erklaerung": "slow → slower → the slowest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „slow“? (mit „the“)",
+   "antwort": [
+    "the slowest",
+    "slowest"
+   ],
+   "erklaerung": "slow → slower → the slowest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „intelligent“?",
+   "antwort": [
+    "more intelligent"
+   ],
+   "erklaerung": "intelligent → more intelligent → the most intelligent",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „intelligent“? (mit „the“)",
+   "antwort": [
+    "the most intelligent",
+    "most intelligent"
+   ],
+   "erklaerung": "intelligent → more intelligent → the most intelligent",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „venomous“?",
+   "antwort": [
+    "more venomous"
+   ],
+   "erklaerung": "venomous → more venomous → the most venomous",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „venomous“? (mit „the“)",
+   "antwort": [
+    "the most venomous",
+    "most venomous"
+   ],
+   "erklaerung": "venomous → more venomous → the most venomous",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „popular“?",
+   "antwort": [
+    "more popular"
+   ],
+   "erklaerung": "popular → more popular → the most popular",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „popular“? (mit „the“)",
+   "antwort": [
+    "the most popular",
+    "most popular"
+   ],
+   "erklaerung": "popular → more popular → the most popular",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „ugly“?",
+   "antwort": [
+    "uglier"
+   ],
+   "erklaerung": "ugly → uglier → the ugliest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „ugly“? (mit „the“)",
+   "antwort": [
+    "the ugliest",
+    "ugliest"
+   ],
+   "erklaerung": "ugly → uglier → the ugliest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „big“?",
+   "antwort": [
+    "bigger"
+   ],
+   "erklaerung": "big → bigger → the biggest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „big“? (mit „the“)",
+   "antwort": [
+    "the biggest",
+    "biggest"
+   ],
+   "erklaerung": "big → bigger → the biggest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „friendly“?",
+   "antwort": [
+    "friendlier"
+   ],
+   "erklaerung": "friendly → friendlier → the friendliest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „friendly“? (mit „the“)",
+   "antwort": [
+    "the friendliest",
+    "friendliest"
+   ],
+   "erklaerung": "friendly → friendlier → the friendliest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „easy“?",
+   "antwort": [
+    "easier"
+   ],
+   "erklaerung": "easy → easier → the easiest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „easy“? (mit „the“)",
+   "antwort": [
+    "the easiest",
+    "easiest"
+   ],
+   "erklaerung": "easy → easier → the easiest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „dangerous“?",
+   "antwort": [
+    "more dangerous"
+   ],
+   "erklaerung": "dangerous → more dangerous → the most dangerous",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „dangerous“? (mit „the“)",
+   "antwort": [
+    "the most dangerous",
+    "most dangerous"
+   ],
+   "erklaerung": "dangerous → more dangerous → the most dangerous",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „strong“?",
+   "antwort": [
+    "stronger"
+   ],
+   "erklaerung": "strong → stronger → the strongest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „strong“? (mit „the“)",
+   "antwort": [
+    "the strongest",
+    "strongest"
+   ],
+   "erklaerung": "strong → stronger → the strongest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „expensive“?",
+   "antwort": [
+    "more expensive"
+   ],
+   "erklaerung": "expensive → more expensive → the most expensive",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „expensive“? (mit „the“)",
+   "antwort": [
+    "the most expensive",
+    "most expensive"
+   ],
+   "erklaerung": "expensive → more expensive → the most expensive",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „cute“?",
+   "antwort": [
+    "cuter"
+   ],
+   "erklaerung": "cute → cuter → the cutest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „cute“? (mit „the“)",
+   "antwort": [
+    "the cutest",
+    "cutest"
+   ],
+   "erklaerung": "cute → cuter → the cutest",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Comparative",
+   "frage": "Comparative von „powerful“?",
+   "antwort": [
+    "more powerful"
+   ],
+   "erklaerung": "powerful → more powerful → the most powerful",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlative",
+   "frage": "Superlative von „powerful“? (mit „the“)",
+   "antwort": [
+    "the most powerful",
+    "most powerful"
+   ],
+   "erklaerung": "powerful → more powerful → the most powerful",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · as … as / comparative",
+   "frage": "Ergänze (Workbook Ex. 9):\n„I think that The Chamber of Secrets is a ___ book than The Order of the Phoenix. (good)“",
+   "antwort": [
+    "better"
+   ],
+   "erklaerung": "better",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · as … as / comparative",
+   "frage": "Ergänze (Workbook Ex. 9):\n„The Chamber of Secrets is ___ (interesting) and more exciting than The Order of the Phoenix.“",
+   "antwort": [
+    "more interesting"
+   ],
+   "erklaerung": "more interesting",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · as … as / comparative",
+   "frage": "Ergänze (Workbook Ex. 9):\n„The Chamber of Secrets is more interesting and ___ (exciting) than The Order of the Phoenix.“",
+   "antwort": [
+    "more exciting"
+   ],
+   "erklaerung": "more exciting",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · as … as / comparative",
+   "frage": "Ergänze (Workbook Ex. 9):\n„And The Order of the Phoenix is much ___. (long)“",
+   "antwort": [
+    "longer"
+   ],
+   "erklaerung": "longer",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · as … as / comparative",
+   "frage": "Ergänze (Workbook Ex. 9):\n„Well, The Philosopher's Stone film isn't as ___ the book. (good)“",
+   "antwort": [
+    "good as"
+   ],
+   "erklaerung": "good as",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · as … as / comparative",
+   "frage": "Ergänze (Workbook Ex. 9):\n„I really like the books much ___ than the films. (good)“",
+   "antwort": [
+    "better"
+   ],
+   "erklaerung": "better",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · as … as / comparative",
+   "frage": "Ergänze (Workbook Ex. 9):\n„Well, The Goblet of Fire was ___ than The Chamber of Secrets. (good)“",
+   "antwort": [
+    "better"
+   ],
+   "erklaerung": "better",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · as … as / comparative",
+   "frage": "Ergänze (Workbook Ex. 9):\n„And The Chamber of Secrets was ___ than The Prisoner of Azkaban. (exciting)“",
+   "antwort": [
+    "more exciting"
+   ],
+   "erklaerung": "more exciting",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Superlatives",
+   "frage": "Circle the correct word:\n„Ostriches are ___ than people.“",
+   "optionen": [
+    "faster",
+    "fastest"
+   ],
+   "antwort": "faster",
+   "erklaerung": "Mit „than“ → Comparative. Mit „the“ → Superlative.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Superlatives",
+   "frage": "Circle the correct word:\n„The taipan is the ___ snake in the world.“",
+   "optionen": [
+    "most venomous",
+    "venomous"
+   ],
+   "antwort": "most venomous",
+   "erklaerung": "Mit „than“ → Comparative. Mit „the“ → Superlative.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Superlatives",
+   "frage": "Circle the correct word:\n„The anaconda is one of the ___ snakes in the world.“",
+   "optionen": [
+    "longest",
+    "longer"
+   ],
+   "antwort": "longest",
+   "erklaerung": "Mit „than“ → Comparative. Mit „the“ → Superlative.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Superlatives",
+   "frage": "Circle the correct word:\n„This book about animals is the ___.“",
+   "optionen": [
+    "best",
+    "better"
+   ],
+   "antwort": "best",
+   "erklaerung": "Mit „than“ → Comparative. Mit „the“ → Superlative.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Superlatives",
+   "frage": "Circle the correct word:\n„Gorillas are ___ than chimpanzees.“",
+   "optionen": [
+    "bigger",
+    "biggest"
+   ],
+   "antwort": "bigger",
+   "erklaerung": "Mit „than“ → Comparative. Mit „the“ → Superlative.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Superlatives",
+   "frage": "Circle the correct word:\n„Cheetahs are ___ than rhinos.“",
+   "optionen": [
+    "faster",
+    "fastest"
+   ],
+   "antwort": "faster",
+   "erklaerung": "Mit „than“ → Comparative. Mit „the“ → Superlative.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Superlatives",
+   "frage": "Circle the correct word:\n„Spike was the ___ dog in the dog show.“",
+   "optionen": [
+    "ugliest",
+    "uglier"
+   ],
+   "antwort": "ugliest",
+   "erklaerung": "Mit „than“ → Comparative. Mit „the“ → Superlative.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Superlatives",
+   "frage": "Circle the correct word:\n„The cat is the ___ pet in the UK.“",
+   "optionen": [
+    "most popular",
+    "popular"
+   ],
+   "antwort": "most popular",
+   "erklaerung": "Mit „than“ → Comparative. Mit „the“ → Superlative.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · as … as",
+   "frage": "Tabelle: Ronnie – 22.3.2012, 50 kg, 1.56 m, Zeugnis A+, 100 m in 18 s · Reggie – 22.3.2012, 52 kg, 1.56 m, Zeugnis C-, 100 m in 16 s.\nWelcher Satz stimmt? (old)",
+   "optionen": [
+    "Ronnie is as old as Reggie.",
+    "Ronnie is older than Reggie.",
+    "Reggie is older than Ronnie."
+   ],
+   "antwort": "Ronnie is as old as Reggie.",
+   "erklaerung": "Ronnie is as old as Reggie.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · as … as",
+   "frage": "Tabelle: Ronnie – 22.3.2012, 50 kg, 1.56 m, Zeugnis A+, 100 m in 18 s · Reggie – 22.3.2012, 52 kg, 1.56 m, Zeugnis C-, 100 m in 16 s.\nWelcher Satz stimmt? (heavy)",
+   "optionen": [
+    "Reggie is heavier than Ronnie.",
+    "Ronnie is heavier than Reggie.",
+    "Ronnie is as heavy as Reggie."
+   ],
+   "antwort": "Reggie is heavier than Ronnie.",
+   "erklaerung": "Reggie is heavier than Ronnie.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · as … as",
+   "frage": "Tabelle: Ronnie – 22.3.2012, 50 kg, 1.56 m, Zeugnis A+, 100 m in 18 s · Reggie – 22.3.2012, 52 kg, 1.56 m, Zeugnis C-, 100 m in 16 s.\nWelcher Satz stimmt? (tall)",
+   "optionen": [
+    "Ronnie is as tall as Reggie.",
+    "Ronnie is taller than Reggie.",
+    "Reggie is taller than Ronnie."
+   ],
+   "antwort": "Ronnie is as tall as Reggie.",
+   "erklaerung": "Ronnie is as tall as Reggie.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · as … as",
+   "frage": "Tabelle: Ronnie – 22.3.2012, 50 kg, 1.56 m, Zeugnis A+, 100 m in 18 s · Reggie – 22.3.2012, 52 kg, 1.56 m, Zeugnis C-, 100 m in 16 s.\nWelcher Satz stimmt? (clever)",
+   "optionen": [
+    "Ronnie is cleverer than Reggie.",
+    "Reggie is cleverer than Ronnie.",
+    "Reggie is as clever as Ronnie."
+   ],
+   "antwort": "Ronnie is cleverer than Reggie.",
+   "erklaerung": "Ronnie is cleverer than Reggie.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · as … as",
+   "frage": "Tabelle: Ronnie – 22.3.2012, 50 kg, 1.56 m, Zeugnis A+, 100 m in 18 s · Reggie – 22.3.2012, 52 kg, 1.56 m, Zeugnis C-, 100 m in 16 s.\nWelcher Satz stimmt? (fast)",
+   "optionen": [
+    "Reggie is faster than Ronnie.",
+    "Ronnie is faster than Reggie.",
+    "Ronnie is as fast as Reggie."
+   ],
+   "antwort": "Reggie is faster than Ronnie.",
+   "erklaerung": "Reggie is faster than Ronnie.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · as … as",
+   "frage": "Tabelle: Ronnie – 22.3.2012, 50 kg, 1.56 m, Zeugnis A+, 100 m in 18 s · Reggie – 22.3.2012, 52 kg, 1.56 m, Zeugnis C-, 100 m in 16 s.\nWelcher Satz stimmt? (fast)",
+   "optionen": [
+    "Ronnie isn't as fast as Reggie.",
+    "Ronnie is as fast as Reggie.",
+    "Reggie isn't as fast as Ronnie."
+   ],
+   "antwort": "Ronnie isn't as fast as Reggie.",
+   "erklaerung": "Ronnie isn't as fast as Reggie.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · as … as",
+   "frage": "Tabelle: Ronnie – 22.3.2012, 50 kg, 1.56 m, Zeugnis A+, 100 m in 18 s · Reggie – 22.3.2012, 52 kg, 1.56 m, Zeugnis C-, 100 m in 16 s.\nWelcher Satz stimmt? (clever)",
+   "optionen": [
+    "Reggie isn't as clever as Ronnie.",
+    "Reggie is as clever as Ronnie.",
+    "Ronnie isn't as clever as Reggie."
+   ],
+   "antwort": "Reggie isn't as clever as Ronnie.",
+   "erklaerung": "Reggie isn't as clever as Ronnie.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Superlatives",
+   "frage": "Tabelle: Harry – geboren 10.20 a.m., All C's, 47 kg, 100 m in 12.5 s · Barry – 10.50 a.m., All B's, 43 kg, 18 s · Larry – 11.40 a.m., All A's, 53 kg, 14.6 s. (Larry is the tallest.)\nWho is the oldest?",
+   "optionen": [
+    "Harry",
+    "Barry",
+    "Larry"
+   ],
+   "antwort": "Harry",
+   "erklaerung": "Harry is the oldest.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Superlatives",
+   "frage": "Tabelle: Harry – geboren 10.20 a.m., All C's, 47 kg, 100 m in 12.5 s · Barry – 10.50 a.m., All B's, 43 kg, 18 s · Larry – 11.40 a.m., All A's, 53 kg, 14.6 s. (Larry is the tallest.)\nWho is the youngest?",
+   "optionen": [
+    "Harry",
+    "Barry",
+    "Larry"
+   ],
+   "antwort": "Larry",
+   "erklaerung": "Larry is the youngest.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Superlatives",
+   "frage": "Tabelle: Harry – geboren 10.20 a.m., All C's, 47 kg, 100 m in 12.5 s · Barry – 10.50 a.m., All B's, 43 kg, 18 s · Larry – 11.40 a.m., All A's, 53 kg, 14.6 s. (Larry is the tallest.)\nWho is the most intelligent?",
+   "optionen": [
+    "Harry",
+    "Barry",
+    "Larry"
+   ],
+   "antwort": "Larry",
+   "erklaerung": "Larry is the most intelligent.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Superlatives",
+   "frage": "Tabelle: Harry – geboren 10.20 a.m., All C's, 47 kg, 100 m in 12.5 s · Barry – 10.50 a.m., All B's, 43 kg, 18 s · Larry – 11.40 a.m., All A's, 53 kg, 14.6 s. (Larry is the tallest.)\nWho is the heaviest?",
+   "optionen": [
+    "Harry",
+    "Barry",
+    "Larry"
+   ],
+   "antwort": "Larry",
+   "erklaerung": "Larry is the heaviest.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Superlatives",
+   "frage": "Tabelle: Harry – geboren 10.20 a.m., All C's, 47 kg, 100 m in 12.5 s · Barry – 10.50 a.m., All B's, 43 kg, 18 s · Larry – 11.40 a.m., All A's, 53 kg, 14.6 s. (Larry is the tallest.)\nWho is the fastest?",
+   "optionen": [
+    "Harry",
+    "Barry",
+    "Larry"
+   ],
+   "antwort": "Harry",
+   "erklaerung": "Harry is the fastest.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Superlatives",
+   "frage": "Tabelle: Harry – geboren 10.20 a.m., All C's, 47 kg, 100 m in 12.5 s · Barry – 10.50 a.m., All B's, 43 kg, 18 s · Larry – 11.40 a.m., All A's, 53 kg, 14.6 s. (Larry is the tallest.)\nWho is the slowest?",
+   "optionen": [
+    "Harry",
+    "Barry",
+    "Larry"
+   ],
+   "antwort": "Barry",
+   "erklaerung": "Barry is the slowest.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Superlatives",
+   "frage": "Tabelle: Harry – geboren 10.20 a.m., All C's, 47 kg, 100 m in 12.5 s · Barry – 10.50 a.m., All B's, 43 kg, 18 s · Larry – 11.40 a.m., All A's, 53 kg, 14.6 s. (Larry is the tallest.)\nWho is the lightest?",
+   "optionen": [
+    "Harry",
+    "Barry",
+    "Larry"
+   ],
+   "antwort": "Barry",
+   "erklaerung": "Barry is the lightest.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlatives",
+   "frage": "Tabelle: Harry – geboren 10.20 a.m., All C's, 47 kg, 100 m in 12.5 s · Barry – 10.50 a.m., All B's, 43 kg, 18 s · Larry – 11.40 a.m., All A's, 53 kg, 14.6 s. (Larry is the tallest.)\nErgänze: „Harry is ___.“ (old)",
+   "antwort": [
+    "the oldest"
+   ],
+   "erklaerung": "Harry is the oldest.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlatives",
+   "frage": "Tabelle: Harry – geboren 10.20 a.m., All C's, 47 kg, 100 m in 12.5 s · Barry – 10.50 a.m., All B's, 43 kg, 18 s · Larry – 11.40 a.m., All A's, 53 kg, 14.6 s. (Larry is the tallest.)\nErgänze: „Larry is ___.“ (young)",
+   "antwort": [
+    "the youngest"
+   ],
+   "erklaerung": "Larry is the youngest.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlatives",
+   "frage": "Tabelle: Harry – geboren 10.20 a.m., All C's, 47 kg, 100 m in 12.5 s · Barry – 10.50 a.m., All B's, 43 kg, 18 s · Larry – 11.40 a.m., All A's, 53 kg, 14.6 s. (Larry is the tallest.)\nErgänze: „Larry is ___.“ (heavy)",
+   "antwort": [
+    "the heaviest"
+   ],
+   "erklaerung": "Larry is the heaviest.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlatives",
+   "frage": "Tabelle: Harry – geboren 10.20 a.m., All C's, 47 kg, 100 m in 12.5 s · Barry – 10.50 a.m., All B's, 43 kg, 18 s · Larry – 11.40 a.m., All A's, 53 kg, 14.6 s. (Larry is the tallest.)\nErgänze: „Harry is ___.“ (fast)",
+   "antwort": [
+    "the fastest"
+   ],
+   "erklaerung": "Harry is the fastest.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlatives",
+   "frage": "Tabelle: Harry – geboren 10.20 a.m., All C's, 47 kg, 100 m in 12.5 s · Barry – 10.50 a.m., All B's, 43 kg, 18 s · Larry – 11.40 a.m., All A's, 53 kg, 14.6 s. (Larry is the tallest.)\nErgänze: „Barry is ___.“ (slow)",
+   "antwort": [
+    "the slowest"
+   ],
+   "erklaerung": "Barry is the slowest.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · Superlatives",
+   "frage": "Tabelle: Harry – geboren 10.20 a.m., All C's, 47 kg, 100 m in 12.5 s · Barry – 10.50 a.m., All B's, 43 kg, 18 s · Larry – 11.40 a.m., All A's, 53 kg, 14.6 s. (Larry is the tallest.)\nErgänze: „Larry is ___.“ (intelligent)",
+   "antwort": [
+    "the most intelligent"
+   ],
+   "erklaerung": "Larry is the most intelligent.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": false
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Answer the question for you (Workbook Ex. 13): Who is the tallest person in your family?\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "Satz mit Superlativ (the …est / the most …)",
+     "w": [
+      "the \\w+est",
+      "the most \\w+",
+      "the best"
+     ]
+    }
+   ],
+   "mindest": 1,
+   "muster": "My dad is the tallest person in my family.",
+   "antwort": "My dad is the tallest person in my family.",
+   "erklaerung": "",
+   "stoff": 2,
+   "markiert": false,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Answer the question for you (Workbook Ex. 13): What is the best thing in your bedroom?\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "Satz mit Superlativ (the …est / the most …)",
+     "w": [
+      "the \\w+est",
+      "the most \\w+",
+      "the best"
+     ]
+    }
+   ],
+   "mindest": 1,
+   "muster": "The best thing in my bedroom is my computer.",
+   "antwort": "The best thing in my bedroom is my computer.",
+   "erklaerung": "",
+   "stoff": 2,
+   "markiert": false,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Answer the question for you (Workbook Ex. 13): What is the most interesting animal in the world?\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "Satz mit Superlativ (the …est / the most …)",
+     "w": [
+      "the \\w+est",
+      "the most \\w+",
+      "the best"
+     ]
+    }
+   ],
+   "mindest": 1,
+   "muster": "I think the most interesting animal in the world is the dolphin.",
+   "antwort": "I think the most interesting animal in the world is the dolphin.",
+   "erklaerung": "",
+   "stoff": 2,
+   "markiert": false,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · True/False",
+   "frage": "Ricky's Blog: True or False?\n„Ricky really liked the birds.“",
+   "optionen": [
+    "True",
+    "False"
+   ],
+   "antwort": "True",
+   "erklaerung": "Steht so im Blog.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · True/False",
+   "frage": "Ricky's Blog: True or False?\n„The rhino was more than 2 metres tall.“",
+   "optionen": [
+    "True",
+    "False"
+   ],
+   "antwort": "False",
+   "erklaerung": "Der Rhino war about 1.5 metres high.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · True/False",
+   "frage": "Ricky's Blog: True or False?\n„Rhinos aren't usually very dangerous.“",
+   "optionen": [
+    "True",
+    "False"
+   ],
+   "antwort": "True",
+   "erklaerung": "Steht so im Blog.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Ricky's Blog",
+   "frage": "Ricky's Blog – My safari trip:\nWhat was not on the rhino's back?",
+   "optionen": [
+    "small mice",
+    "birds",
+    "insects"
+   ],
+   "antwort": "small mice",
+   "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Ricky's Blog",
+   "frage": "Ricky's Blog – My safari trip:\nWhat was the second animal Ricky saw?",
+   "optionen": [
+    "baboons",
+    "rhinos",
+    "spiders"
+   ],
+   "antwort": "baboons",
+   "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Ricky's Blog",
+   "frage": "Ricky's Blog – My safari trip:\nWhy is it not a good idea to go too close to baboons?",
+   "optionen": [
+    "they are dangerous",
+    "they take your food",
+    "they are shy"
+   ],
+   "antwort": "they are dangerous",
+   "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Ricky's Blog",
+   "frage": "Ricky's Blog – My safari trip:\nWho does Ricky believe to be more intelligent than rhinos?",
+   "optionen": [
+    "baboons",
+    "birds",
+    "the guide"
+   ],
+   "antwort": "baboons",
+   "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Ricky's Blog",
+   "frage": "Ricky's Blog – My safari trip:\nWhere was the spider?",
+   "optionen": [
+    "in his parents' room",
+    "in the car",
+    "on the rhino's back"
+   ],
+   "antwort": "in his parents' room",
+   "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Ricky's Blog",
+   "frage": "Ricky's Blog – My safari trip:\nWhat did Ricky's mum do with the spider?",
+   "optionen": [
+    "She picked it up and put it outside.",
+    "She screamed.",
+    "She killed it."
+   ],
+   "antwort": "She picked it up and put it outside.",
+   "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Ricky's Blog",
+   "frage": "Ricky's Blog – My safari trip:\nWhere did Ricky go on safari?",
+   "optionen": [
+    "Kenya",
+    "South Africa",
+    "England"
+   ],
+   "antwort": "Kenya",
+   "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Ricky's Blog",
+   "frage": "Ricky's Blog – My safari trip:\nWhen did they go on safari?",
+   "optionen": [
+    "last year",
+    "last week",
+    "two days ago"
+   ],
+   "antwort": "last year",
+   "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Ricky's Blog",
+   "frage": "Ricky's Blog – My safari trip:\nHow high was the rhino?",
+   "optionen": [
+    "about 1.5 metres",
+    "about 2.5 metres",
+    "about 1 metre"
+   ],
+   "antwort": "about 1.5 metres",
+   "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Ricky's Blog",
+   "frage": "Ricky's Blog – My safari trip:\nHow heavy can a rhino sometimes be?",
+   "optionen": [
+    "2,000 kilograms",
+    "200 kilograms",
+    "20,000 kilograms"
+   ],
+   "antwort": "2,000 kilograms",
+   "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Ricky's Blog",
+   "frage": "Ricky's Blog – My safari trip:\nWhy can't rhinos see well?",
+   "optionen": [
+    "They are almost blind.",
+    "They are too heavy.",
+    "They sleep in the day."
+   ],
+   "antwort": "They are almost blind.",
+   "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Ricky's Blog",
+   "frage": "Ricky's Blog – My safari trip:\nWhat do the birds eat?",
+   "optionen": [
+    "very small insects from the rhino's skin",
+    "grass",
+    "small mice"
+   ],
+   "antwort": "very small insects from the rhino's skin",
+   "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Ricky's Blog",
+   "frage": "Ricky's Blog – My safari trip:\nWhat was the spider like?",
+   "optionen": [
+    "big, black and hairy",
+    "small and green",
+    "small and white"
+   ],
+   "antwort": "big, black and hairy",
+   "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Ricky's Blog",
+   "frage": "Ricky's Blog – My safari trip:\nWho was really scared of the spider?",
+   "optionen": [
+    "Ricky's dad",
+    "Ricky's mum",
+    "the guide"
+   ],
+   "antwort": "Ricky's dad",
+   "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Ricky's Blog",
+   "frage": "Ricky's Blog – My safari trip:\nWhat kind of animal was the spider?",
+   "optionen": [
+    "a tarantula",
+    "a mosquito",
+    "a baboon"
+   ],
+   "antwort": "a tarantula",
+   "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": true
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Ricky's Blog: Write 2–3 sentences about the baboons. What did Ricky think and why do you have to be careful?\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "baboons looked nice / friendly",
+     "w": [
+      "nice",
+      "friendly"
+     ]
+    },
+    {
+     "t": "male baboons are strong / not friendly / dangerous",
+     "w": [
+      "strong",
+      "not (very )?friendly",
+      "dangerous"
+     ]
+    },
+    {
+     "t": "intelligent / more intelligent than rhinos",
+     "w": [
+      "intelligent"
+     ]
+    }
+   ],
+   "mindest": 2,
+   "muster": "Ricky thought the baboons looked nice and friendly. But you have to be careful, because male baboons are strong and they aren't very friendly. Ricky thinks baboons are more intelligent than rhinos.",
+   "antwort": "Ricky thought the baboons looked nice and friendly. But you have to be careful, because male baboons are strong and they aren't very friendly. Ricky thinks baboons are more intelligent than rhinos.",
+   "erklaerung": "",
+   "stoff": 3,
+   "markiert": true,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Jill & Will",
+   "frage": "Was kommt als Nächstes?\n„Jill: What animal do you think would make the best pet?“",
+   "optionen": [
+    "Will: I think a cat would be great.",
+    "Jill: Are you sure about that? I think dogs are more intelligent.",
+    "Will: No way. Cats are more intelligent than dogs."
+   ],
+   "antwort": "Will: I think a cat would be great.",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 17A.",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Jill & Will",
+   "frage": "Was kommt als Nächstes?\n„Will: I think a cat would be great.“",
+   "optionen": [
+    "Jill: Why do you think that?",
+    "Will: Because cats are very intelligent.",
+    "Jill: Are you sure about that? I think dogs are more intelligent."
+   ],
+   "antwort": "Jill: Why do you think that?",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 17A.",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Jill & Will",
+   "frage": "Was kommt als Nächstes?\n„Jill: Why do you think that?“",
+   "optionen": [
+    "Will: Because cats are very intelligent.",
+    "Jill: Are you sure about that? I think dogs are more intelligent.",
+    "Will: I think a cat would be great."
+   ],
+   "antwort": "Will: Because cats are very intelligent.",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 17A.",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Jill & Will",
+   "frage": "Was kommt als Nächstes?\n„Will: Because cats are very intelligent.“",
+   "optionen": [
+    "Jill: Are you sure about that? I think dogs are more intelligent.",
+    "Will: No way. Cats are more intelligent than dogs.",
+    "Jill: Why do you think that?"
+   ],
+   "antwort": "Jill: Are you sure about that? I think dogs are more intelligent.",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 17A.",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Jill & Will",
+   "frage": "Was kommt als Nächstes?\n„Jill: Are you sure about that? I think dogs are more intelligent.“",
+   "optionen": [
+    "Will: No way. Cats are more intelligent than dogs.",
+    "Will: I think a cat would be great.",
+    "Jill: Why do you think that?"
+   ],
+   "antwort": "Will: No way. Cats are more intelligent than dogs.",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 17A.",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Tom & Ruby",
+   "frage": "Was antwortet Ruby?\n„Tom: Let's choose a pet for our house.“",
+   "optionen": [
+    "Great idea. Let's get a dog.",
+    "Hamsters are so cute.",
+    "But they are hairy, too – and dogs are friendlier than cats.",
+    "Let's ask Mum and Dad."
+   ],
+   "antwort": "Great idea. Let's get a dog.",
+   "erklaerung": "Workbook Ex. 17B.",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Tom & Ruby",
+   "frage": "Was antwortet Ruby?\n„Tom: A dog? No way!“",
+   "optionen": [
+    "Why not?",
+    "But they are hairy, too – and dogs are friendlier than cats.",
+    "Hamsters are so cute.",
+    "Great idea. Let's get a dog."
+   ],
+   "antwort": "Why not?",
+   "erklaerung": "Workbook Ex. 17B.",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Tom & Ruby",
+   "frage": "Was antwortet Ruby?\n„Tom: Dogs are too hairy. They leave hair all over the house.“",
+   "optionen": [
+    "OK, so what do you want?",
+    "Hamsters are so cute.",
+    "Why not?",
+    "Great idea. Let's get a dog."
+   ],
+   "antwort": "OK, so what do you want?",
+   "erklaerung": "Workbook Ex. 17B.",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Tom & Ruby",
+   "frage": "Was antwortet Ruby?\n„Tom: A cat, of course, cats are really cool.“",
+   "optionen": [
+    "But they are hairy, too – and dogs are friendlier than cats.",
+    "Hamsters are so cute.",
+    "OK, so what do you want?",
+    "Why not?"
+   ],
+   "antwort": "But they are hairy, too – and dogs are friendlier than cats.",
+   "erklaerung": "Workbook Ex. 17B.",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Tom & Ruby",
+   "frage": "Was antwortet Ruby?\n„Tom: Yes, but dogs need a lot of time. Cats are easier to look after.“",
+   "optionen": [
+    "If you want an easy pet, let's get a fish.",
+    "Let's ask Mum and Dad.",
+    "I don't like animals.",
+    "OK, so what do you want?"
+   ],
+   "antwort": "If you want an easy pet, let's get a fish.",
+   "erklaerung": "Workbook Ex. 17B.",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Tom & Ruby",
+   "frage": "🎧 Hör zu: Welche Antwort von Ruby passt?",
+   "hoeren": "Let's choose a pet for our house.",
+   "optionen": [
+    "Great idea. Let's get a dog.",
+    "Why not?",
+    "I don't like animals.",
+    "But they are hairy, too – and dogs are friendlier than cats."
+   ],
+   "antwort": "Great idea. Let's get a dog.",
+   "erklaerung": "Workbook Ex. 17B.",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Tom & Ruby",
+   "frage": "🎧 Hör zu: Welche Antwort von Ruby passt?",
+   "hoeren": "A dog? No way!",
+   "optionen": [
+    "Why not?",
+    "Great idea. Let's get a dog.",
+    "I don't like animals.",
+    "But they are hairy, too – and dogs are friendlier than cats."
+   ],
+   "antwort": "Why not?",
+   "erklaerung": "Workbook Ex. 17B.",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Tom & Ruby",
+   "frage": "🎧 Hör zu: Welche Antwort von Ruby passt?",
+   "hoeren": "Dogs are too hairy. They leave hair all over the house.",
+   "optionen": [
+    "OK, so what do you want?",
+    "Let's ask Mum and Dad.",
+    "Great idea. Let's get a dog.",
+    "But they are hairy, too – and dogs are friendlier than cats."
+   ],
+   "antwort": "OK, so what do you want?",
+   "erklaerung": "Workbook Ex. 17B.",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Tom & Ruby",
+   "frage": "🎧 Hör zu: Welche Antwort von Ruby passt?",
+   "hoeren": "A cat, of course, cats are really cool.",
+   "optionen": [
+    "But they are hairy, too – and dogs are friendlier than cats.",
+    "I don't like animals.",
+    "OK, so what do you want?",
+    "Great idea. Let's get a dog."
+   ],
+   "antwort": "But they are hairy, too – and dogs are friendlier than cats.",
+   "erklaerung": "Workbook Ex. 17B.",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Tom & Ruby",
+   "frage": "🎧 Hör zu: Welche Antwort von Ruby passt?",
+   "hoeren": "Yes, but dogs need a lot of time. Cats are easier to look after.",
+   "optionen": [
+    "If you want an easy pet, let's get a fish.",
+    "OK, so what do you want?",
+    "I don't like animals.",
+    "Why not?"
+   ],
+   "antwort": "If you want an easy pet, let's get a fish.",
+   "erklaerung": "Workbook Ex. 17B.",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Tom & Ruby",
+   "frage": "Welches Haustier wählen Tom und Ruby am Ende?",
+   "optionen": [
+    "a fish",
+    "a dog",
+    "a cat",
+    "a hamster"
+   ],
+   "antwort": "a fish",
+   "erklaerung": "Tom: A fish. That's a good idea!",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Tom & Ruby",
+   "frage": "Warum will Tom keinen Hund?",
+   "optionen": [
+    "Dogs are too hairy.",
+    "Dogs are too slow.",
+    "Dogs are dangerous.",
+    "Dogs are too expensive."
+   ],
+   "antwort": "Dogs are too hairy.",
+   "erklaerung": "Dogs are too hairy. They leave hair all over the house.",
+   "sprache": "en-GB",
+   "stoff": 4,
+   "markiert": false
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Writing A: Write a short text (about 50 words) about an animal you like. Use at least one comparative and one superlative. Write about what the animal looks like (colour, size) and why you like it.\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "Comparative (…er than / more … than)",
+     "w": [
+      "\\w+er than",
+      "more \\w+ than",
+      "better than"
+     ]
+    },
+    {
+     "t": "Superlative (the …est / the most …)",
+     "w": [
+      "the \\w+est",
+      "the most \\w+",
+      "the best"
+     ]
+    },
+    {
+     "t": "Aussehen (colour / size)",
+     "w": [
+      "black|white|grey|gray|brown|green|red|yellow|orange|blue|colou?r",
+      "big|small|tall|long|size|heavy"
+     ]
+    },
+    {
+     "t": "why you like it (because …)",
+     "w": [
+      "because",
+      "like"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "I like cheetahs. They are yellow with black spots and they are not very big. Cheetahs are the fastest animals on land. They are faster than lions. I like them because they are beautiful and very fast.",
+   "antwort": "I like cheetahs. They are yellow with black spots and they are not very big. Cheetahs are the fastest animals on land. They are faster than lions. I like them because they are beautiful and very fast.",
+   "erklaerung": "",
+   "stoff": 5,
+   "markiert": true,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Writing B: Choose two animals and write which one you would like most as a pet (80–100 words). Think about what each animal is like and why one animal is better than the other.\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "zwei Tiere genannt",
+     "w": [
+      "(dog|cat|fish|hamster|rat|parrot|rabbit|horse|tortoise).*(dog|cat|fish|hamster|rat|parrot|rabbit|horse|tortoise)"
+     ]
+    },
+    {
+     "t": "Comparative (…er than / more … than)",
+     "w": [
+      "\\w+er than",
+      "more \\w+ than",
+      "better than"
+     ]
+    },
+    {
+     "t": "why one is better (because …)",
+     "w": [
+      "because",
+      "so "
+     ]
+    },
+    {
+     "t": "as … as",
+     "w": [
+      "as \\w+ as"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "I would like a dog or a cat as a pet. Cats are very smart and they are easier to look after than dogs. But dogs are friendlier than cats and you can play with them. A dog needs a lot of time, but I think a dog is the best pet. Dogs are not as hairy as some cats. I'd like a dog because it is more fun.",
+   "antwort": "I would like a dog or a cat as a pet. Cats are very smart and they are easier to look after than dogs. But dogs are friendlier than cats and you can play with them. A dog needs a lot of time, but I think a dog is the best pet. Dogs are not as hairy as some cats. I'd like a dog because it is more fun.",
+   "erklaerung": "",
+   "stoff": 5,
+   "markiert": true,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Write three sentences comparing two animals from the Word File (e.g. cheetah – rhino). Use a comparative, a superlative and as … as.\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "Comparative",
+     "w": [
+      "\\w+er than",
+      "more \\w+ than"
+     ]
+    },
+    {
+     "t": "Superlative",
+     "w": [
+      "the \\w+est",
+      "the most \\w+"
+     ]
+    },
+    {
+     "t": "as … as",
+     "w": [
+      "as \\w+ as"
+     ]
+    }
+   ],
+   "mindest": 2,
+   "muster": "A cheetah is faster than a rhino. A rhino is heavier than a cheetah. A whale is the biggest animal, and a dolphin isn't as big as a whale.",
+   "antwort": "A cheetah is faster than a rhino. A rhino is heavier than a cheetah. A whale is the biggest animal, and a dolphin isn't as big as a whale.",
+   "erklaerung": "",
+   "stoff": 5,
+   "markiert": true,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Writing · comparing",
+   "frage": "Vergleiche: „A cheetah is ___ than a rhino.“ (fast)",
+   "antwort": [
+    "faster"
+   ],
+   "erklaerung": "A cheetah is faster than a rhino.",
+   "sprache": "en-GB",
+   "stoff": 5,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Writing · comparing",
+   "frage": "Vergleiche: „A whale is ___ than a dolphin.“ (big)",
+   "antwort": [
+    "bigger"
+   ],
+   "erklaerung": "A whale is bigger than a dolphin.",
+   "sprache": "en-GB",
+   "stoff": 5,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Writing · comparing",
+   "frage": "Vergleiche: „A ostrich is ___ than a pigeon.“ (big)",
+   "antwort": [
+    "bigger"
+   ],
+   "erklaerung": "A ostrich is bigger than a pigeon.",
+   "sprache": "en-GB",
+   "stoff": 5,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Writing · comparing",
+   "frage": "Vergleiche: „A mosquito is ___ than a crocodile.“ (small)",
+   "antwort": [
+    "smaller"
+   ],
+   "erklaerung": "A mosquito is smaller than a crocodile.",
+   "sprache": "en-GB",
+   "stoff": 5,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · EN → DE",
+   "frage": "Was heißt „restaurant“ auf Deutsch?",
+   "optionen": [
+    "Restaurant",
+    "Polizeistation",
+    "Kino",
+    "Supermarkt"
+   ],
+   "antwort": "Restaurant",
+   "erklaerung": "restaurant = Restaurant",
+   "sprache": "de-AT",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · DE → EN",
+   "frage": "Wie heißt „Restaurant“ auf Englisch?",
+   "antwort": [
+    "restaurant"
+   ],
+   "erklaerung": "Restaurant = restaurant",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · EN → DE",
+   "frage": "Was heißt „music shop“ auf Deutsch?",
+   "optionen": [
+    "Musikgeschäft",
+    "Postamt",
+    "Bank",
+    "Supermarkt"
+   ],
+   "antwort": "Musikgeschäft",
+   "erklaerung": "music shop = Musikgeschäft",
+   "sprache": "de-AT",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · DE → EN",
+   "frage": "Wie heißt „Musikgeschäft“ auf Englisch?",
+   "antwort": [
+    "music shop"
+   ],
+   "erklaerung": "Musikgeschäft = music shop",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · EN → DE",
+   "frage": "Was heißt „hospital“ auf Deutsch?",
+   "optionen": [
+    "Krankenhaus",
+    "Polizeistation",
+    "Apotheke/Drogerie",
+    "Postamt"
+   ],
+   "antwort": "Krankenhaus",
+   "erklaerung": "hospital = Krankenhaus",
+   "sprache": "de-AT",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · DE → EN",
+   "frage": "Wie heißt „Krankenhaus“ auf Englisch?",
+   "antwort": [
+    "hospital"
+   ],
+   "erklaerung": "Krankenhaus = hospital",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · EN → DE",
+   "frage": "Was heißt „supermarket“ auf Deutsch?",
+   "optionen": [
+    "Supermarkt",
+    "Kirche",
+    "Polizeistation",
+    "Bank"
+   ],
+   "antwort": "Supermarkt",
+   "erklaerung": "supermarket = Supermarkt",
+   "sprache": "de-AT",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · DE → EN",
+   "frage": "Wie heißt „Supermarkt“ auf Englisch?",
+   "antwort": [
+    "supermarket"
+   ],
+   "erklaerung": "Supermarkt = supermarket",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · EN → DE",
+   "frage": "Was heißt „bank“ auf Deutsch?",
+   "optionen": [
+    "Bank",
+    "Kirche",
+    "Postamt",
+    "Musikgeschäft"
+   ],
+   "antwort": "Bank",
+   "erklaerung": "bank = Bank",
+   "sprache": "de-AT",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · DE → EN",
+   "frage": "Wie heißt „Bank“ auf Englisch?",
+   "antwort": [
+    "bank"
+   ],
+   "erklaerung": "Bank = bank",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · EN → DE",
+   "frage": "Was heißt „railway station“ auf Deutsch?",
+   "optionen": [
+    "Bahnhof",
+    "Kirche",
+    "Restaurant",
+    "Postamt"
+   ],
+   "antwort": "Bahnhof",
+   "erklaerung": "railway station = Bahnhof",
+   "sprache": "de-AT",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · DE → EN",
+   "frage": "Wie heißt „Bahnhof“ auf Englisch?",
+   "antwort": [
+    "railway station"
+   ],
+   "erklaerung": "Bahnhof = railway station",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · EN → DE",
+   "frage": "Was heißt „church“ auf Deutsch?",
+   "optionen": [
+    "Kirche",
+    "Apotheke/Drogerie",
+    "Kino",
+    "Tourismusbüro"
+   ],
+   "antwort": "Kirche",
+   "erklaerung": "church = Kirche",
+   "sprache": "de-AT",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · DE → EN",
+   "frage": "Wie heißt „Kirche“ auf Englisch?",
+   "antwort": [
+    "church"
+   ],
+   "erklaerung": "Kirche = church",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · EN → DE",
+   "frage": "Was heißt „police station“ auf Deutsch?",
+   "optionen": [
+    "Polizeistation",
+    "Restaurant",
+    "Kirche",
+    "Bahnhof"
+   ],
+   "antwort": "Polizeistation",
+   "erklaerung": "police station = Polizeistation",
+   "sprache": "de-AT",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · DE → EN",
+   "frage": "Wie heißt „Polizeistation“ auf Englisch?",
+   "antwort": [
+    "police station"
+   ],
+   "erklaerung": "Polizeistation = police station",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · EN → DE",
+   "frage": "Was heißt „cinema“ auf Deutsch?",
+   "optionen": [
+    "Kino",
+    "Apotheke/Drogerie",
+    "Tourismusbüro",
+    "Bank"
+   ],
+   "antwort": "Kino",
+   "erklaerung": "cinema = Kino",
+   "sprache": "de-AT",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · DE → EN",
+   "frage": "Wie heißt „Kino“ auf Englisch?",
+   "antwort": [
+    "cinema"
+   ],
+   "erklaerung": "Kino = cinema",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · EN → DE",
+   "frage": "Was heißt „chemist's“ auf Deutsch?",
+   "optionen": [
+    "Apotheke/Drogerie",
+    "Kino",
+    "Musikgeschäft",
+    "Tourismusbüro"
+   ],
+   "antwort": "Apotheke/Drogerie",
+   "erklaerung": "chemist's = Apotheke/Drogerie",
+   "sprache": "de-AT",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · DE → EN",
+   "frage": "Wie heißt „Apotheke/Drogerie“ auf Englisch?",
+   "antwort": [
+    "chemist's",
+    "chemist’s"
+   ],
+   "erklaerung": "Apotheke/Drogerie = chemist's",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · EN → DE",
+   "frage": "Was heißt „tourist office“ auf Deutsch?",
+   "optionen": [
+    "Tourismusbüro",
+    "Supermarkt",
+    "Musikgeschäft",
+    "Apotheke/Drogerie"
+   ],
+   "antwort": "Tourismusbüro",
+   "erklaerung": "tourist office = Tourismusbüro",
+   "sprache": "de-AT",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · DE → EN",
+   "frage": "Wie heißt „Tourismusbüro“ auf Englisch?",
+   "antwort": [
+    "tourist office"
+   ],
+   "erklaerung": "Tourismusbüro = tourist office",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · EN → DE",
+   "frage": "Was heißt „post office“ auf Deutsch?",
+   "optionen": [
+    "Postamt",
+    "Bank",
+    "Tourismusbüro",
+    "Restaurant"
+   ],
+   "antwort": "Postamt",
+   "erklaerung": "post office = Postamt",
+   "sprache": "de-AT",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · DE → EN",
+   "frage": "Wie heißt „Postamt“ auf Englisch?",
+   "antwort": [
+    "post office"
+   ],
+   "erklaerung": "Postamt = post office",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„I've got a cold. Can you go to the _____ for me?“",
+   "optionen": [
+    "chemist's",
+    "hospital",
+    "bank",
+    "post office"
+   ],
+   "antwort": "chemist's",
+   "erklaerung": "I've got a cold. Can you go to the chemist's for me?",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · Lückensatz",
+   "frage": "Word bank: supermarket · post office · railway station · police station\nSchreib das passende Wort in die Lücke:\n„We haven't got any food. Please go to the _____.“",
+   "antwort": [
+    "supermarket"
+   ],
+   "erklaerung": "We haven't got any food. Please go to the supermarket.",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„I want to see the latest Disney film. Let's go to the _____.“",
+   "optionen": [
+    "cinema",
+    "railway station",
+    "music shop",
+    "bank"
+   ],
+   "antwort": "cinema",
+   "erklaerung": "I want to see the latest Disney film. Let's go to the cinema.",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · Lückensatz",
+   "frage": "Word bank: hospital · police station · restaurant · bank\nSchreib das passende Wort in die Lücke:\n„I haven't got any money left. I need a _____.“",
+   "antwort": [
+    "bank"
+   ],
+   "erklaerung": "I haven't got any money left. I need a bank.",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„Somebody stole my passport. Where's the nearest _____?“",
+   "optionen": [
+    "police station",
+    "post office",
+    "music shop",
+    "bank"
+   ],
+   "antwort": "police station",
+   "erklaerung": "Somebody stole my passport. Where's the nearest police station?",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · Lückensatz",
+   "frage": "Word bank: chemist's · supermarket · music shop · post office\nSchreib das passende Wort in die Lücke:\n„I need some stamps. Is there a _____ around here?“",
+   "antwort": [
+    "post office"
+   ],
+   "erklaerung": "I need some stamps. Is there a post office around here?",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„I don't want to cook today. Let's go to the _____.“",
+   "optionen": [
+    "restaurant",
+    "cinema",
+    "music shop",
+    "church"
+   ],
+   "antwort": "restaurant",
+   "erklaerung": "I don't want to cook today. Let's go to the restaurant.",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · Lückensatz",
+   "frage": "Word bank: bank · church · tourist office · cinema\nSchreib das passende Wort in die Lücke:\n„We should make a tour with a river boat. Let's ask at the _____.“",
+   "antwort": [
+    "tourist office"
+   ],
+   "erklaerung": "We should make a tour with a river boat. Let's ask at the tourist office.",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Buildings · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„I don't have a car. Let's go to the _____ and take the train to York.“",
+   "optionen": [
+    "railway station",
+    "music shop",
+    "hospital",
+    "bank"
+   ],
+   "antwort": "railway station",
+   "erklaerung": "I don't have a car. Let's go to the railway station and take the train to York.",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Buildings · Lückensatz",
+   "frage": "Word bank: hospital · restaurant · bank · supermarket\nSchreib das passende Wort in die Lücke:\n„The ambulance drives to the _____.“",
+   "antwort": [
+    "hospital"
+   ],
+   "erklaerung": "The ambulance drives to the hospital.",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Buildings",
+   "frage": "🎧 Hör zu: Wohin geht die Person?",
+   "hoeren": "They're going to the restaurant.",
+   "optionen": [
+    "restaurant",
+    "chemist's",
+    "bank",
+    "railway station"
+   ],
+   "antwort": "restaurant",
+   "erklaerung": "„They're going to the restaurant.“ (Workbook Ex. 1)",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Buildings",
+   "frage": "🎧 Hör zu: Wohin geht die Person?",
+   "hoeren": "I'm going to the music shop.",
+   "optionen": [
+    "music shop",
+    "cinema",
+    "chemist's",
+    "supermarket"
+   ],
+   "antwort": "music shop",
+   "erklaerung": "„I'm going to the music shop.“ (Workbook Ex. 1)",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Buildings",
+   "frage": "🎧 Hör zu: Wohin geht die Person?",
+   "hoeren": "She's going to the hospital.",
+   "optionen": [
+    "hospital",
+    "railway station",
+    "church",
+    "restaurant"
+   ],
+   "antwort": "hospital",
+   "erklaerung": "„She's going to the hospital.“ (Workbook Ex. 1)",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Buildings",
+   "frage": "🎧 Hör zu: Wohin geht die Person?",
+   "hoeren": "They're going to the supermarket.",
+   "optionen": [
+    "supermarket",
+    "railway station",
+    "restaurant",
+    "tourist office"
+   ],
+   "antwort": "supermarket",
+   "erklaerung": "„They're going to the supermarket.“ (Workbook Ex. 1)",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Buildings",
+   "frage": "🎧 Hör zu: Wohin geht die Person?",
+   "hoeren": "They're going to the bank.",
+   "optionen": [
+    "bank",
+    "restaurant",
+    "chemist's",
+    "tourist office"
+   ],
+   "antwort": "bank",
+   "erklaerung": "„They're going to the bank.“ (Workbook Ex. 1)",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Buildings",
+   "frage": "🎧 Hör zu: Wohin geht die Person?",
+   "hoeren": "She's going to the railway station.",
+   "optionen": [
+    "railway station",
+    "supermarket",
+    "chemist's",
+    "cinema"
+   ],
+   "antwort": "railway station",
+   "erklaerung": "„She's going to the railway station.“ (Workbook Ex. 1)",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Buildings",
+   "frage": "🎧 Hör zu: Wohin geht die Person?",
+   "hoeren": "He's going to the church.",
+   "optionen": [
+    "church",
+    "supermarket",
+    "cinema",
+    "music shop"
+   ],
+   "antwort": "church",
+   "erklaerung": "„He's going to the church.“ (Workbook Ex. 1)",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Buildings",
+   "frage": "🎧 Hör zu: Wohin geht die Person?",
+   "hoeren": "They're going to the police station.",
+   "optionen": [
+    "police station",
+    "post office",
+    "church",
+    "cinema"
+   ],
+   "antwort": "police station",
+   "erklaerung": "„They're going to the police station.“ (Workbook Ex. 1)",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Buildings",
+   "frage": "🎧 Hör zu: Wohin geht die Person?",
+   "hoeren": "We're going to the cinema.",
+   "optionen": [
+    "cinema",
+    "chemist's",
+    "church",
+    "post office"
+   ],
+   "antwort": "cinema",
+   "erklaerung": "„We're going to the cinema.“ (Workbook Ex. 1)",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Buildings",
+   "frage": "🎧 Hör zu: Wohin geht die Person?",
+   "hoeren": "She's going to the chemist's.",
+   "optionen": [
+    "chemist's",
+    "bank",
+    "supermarket",
+    "tourist office"
+   ],
+   "antwort": "chemist's",
+   "erklaerung": "„She's going to the chemist's.“ (Workbook Ex. 1)",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Buildings",
+   "frage": "🎧 Hör zu: Wohin geht die Person?",
+   "hoeren": "They're going to the tourist office.",
+   "optionen": [
+    "tourist office",
+    "railway station",
+    "supermarket",
+    "hospital"
+   ],
+   "antwort": "tourist office",
+   "erklaerung": "„They're going to the tourist office.“ (Workbook Ex. 1)",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Buildings",
+   "frage": "🎧 Hör zu: Wohin geht die Person?",
+   "hoeren": "He's going to the post office.",
+   "optionen": [
+    "post office",
+    "church",
+    "railway station",
+    "restaurant"
+   ],
+   "antwort": "post office",
+   "erklaerung": "„He's going to the post office.“ (Workbook Ex. 1)",
+   "sprache": "en-GB",
+   "stoff": 6,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „to cross“ auf Deutsch?",
+   "optionen": [
+    "überqueren",
+    "umsteigen",
+    "(Land-)Karte",
+    "geradeaus weitergehen"
+   ],
+   "antwort": "überqueren",
+   "erklaerung": "to cross = überqueren – „We have to cross the street.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „überqueren“ auf Englisch?",
+   "antwort": [
+    "to cross",
+    "cross"
+   ],
+   "erklaerung": "überqueren = to cross",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„We have to _____ the street.“",
+   "optionen": [
+    "cross",
+    "somewhere",
+    "comment",
+    "on"
+   ],
+   "antwort": "cross",
+   "erklaerung": "We have to cross the street.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „map“ auf Deutsch?",
+   "optionen": [
+    "(Land-)Karte",
+    "zweiter/zweite/zweites; Sekunde",
+    "geradeaus weitergehen",
+    "Kommentar"
+   ],
+   "antwort": "(Land-)Karte",
+   "erklaerung": "map = (Land-)Karte – „You can see where you are on the map.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „(Land-)Karte“ auf Englisch?",
+   "antwort": [
+    "map"
+   ],
+   "erklaerung": "(Land-)Karte = map",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: map · guests · underground · opening\nSchreib das passende Wort in die Lücke:\n„You can see where you are on the _____.“",
+   "antwort": [
+    "map"
+   ],
+   "erklaerung": "You can see where you are on the map.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „second“ auf Deutsch?",
+   "optionen": [
+    "zweiter/zweite/zweites; Sekunde",
+    "(Land-)Karte",
+    "Feedback",
+    "meistens"
+   ],
+   "antwort": "zweiter/zweite/zweites; Sekunde",
+   "erklaerung": "second = zweiter/zweite/zweites; Sekunde – „Take the second right.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „zweiter/zweite/zweites; Sekunde“ auf Englisch?",
+   "antwort": [
+    "second"
+   ],
+   "erklaerung": "zweiter/zweite/zweites; Sekunde = second",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„Take the _____ right.“",
+   "optionen": [
+    "second",
+    "time",
+    "somewhere",
+    "slow"
+   ],
+   "antwort": "second",
+   "erklaerung": "Take the second right.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „to go straight on“ auf Deutsch?",
+   "optionen": [
+    "geradeaus weitergehen",
+    "überqueren",
+    "irgendwo",
+    "einfach"
+   ],
+   "antwort": "geradeaus weitergehen",
+   "erklaerung": "to go straight on = geradeaus weitergehen – „Go straight on, then turn left.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „geradeaus weitergehen“ auf Englisch?",
+   "antwort": [
+    "to go straight on",
+    "go straight on"
+   ],
+   "erklaerung": "geradeaus weitergehen = to go straight on",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: opening · airport · market square · on\nSchreib das passende Wort in die Lücke:\n„Go straight _____, then turn left.“",
+   "antwort": [
+    "on"
+   ],
+   "erklaerung": "Go straight on, then turn left.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „airport“ auf Deutsch?",
+   "optionen": [
+    "Flughafen",
+    "einfach",
+    "meistens",
+    "überqueren"
+   ],
+   "antwort": "Flughafen",
+   "erklaerung": "airport = Flughafen – „His son picked him up from the airport.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Flughafen“ auf Englisch?",
+   "antwort": [
+    "airport"
+   ],
+   "erklaerung": "Flughafen = airport",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„His son picked him up from the _____.“",
+   "optionen": [
+    "airport",
+    "market square",
+    "comment",
+    "map"
+   ],
+   "antwort": "airport",
+   "erklaerung": "His son picked him up from the airport.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „to change trains“ auf Deutsch?",
+   "optionen": [
+    "umsteigen",
+    "Gast",
+    "irgendwo",
+    "anbieten"
+   ],
+   "antwort": "umsteigen",
+   "erklaerung": "to change trains = umsteigen – „We have to change trains at Waterloo Station.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „umsteigen“ auf Englisch?",
+   "antwort": [
+    "to change trains",
+    "change trains"
+   ],
+   "erklaerung": "umsteigen = to change trains",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: slow · pocket · somewhere · change\nSchreib das passende Wort in die Lücke:\n„We have to _____ trains at Waterloo Station.“",
+   "antwort": [
+    "change"
+   ],
+   "erklaerung": "We have to change trains at Waterloo Station.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „most of the time“ auf Deutsch?",
+   "optionen": [
+    "meistens",
+    "zweiter/zweite/zweites; Sekunde",
+    "Flughafen",
+    "Kommentar"
+   ],
+   "antwort": "meistens",
+   "erklaerung": "most of the time = meistens – „In Ireland, it rains most of the time.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „meistens“ auf Englisch?",
+   "antwort": [
+    "most of the time"
+   ],
+   "erklaerung": "meistens = most of the time",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„In Ireland, it rains most of the _____.“",
+   "optionen": [
+    "time",
+    "map",
+    "comment",
+    "cross"
+   ],
+   "antwort": "time",
+   "erklaerung": "In Ireland, it rains most of the time.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „pocket“ auf Deutsch?",
+   "optionen": [
+    "Tasche (bei Kleidungsstücken)",
+    "U-Bahn",
+    "der/die/das schlechteste",
+    "langsam"
+   ],
+   "antwort": "Tasche (bei Kleidungsstücken)",
+   "erklaerung": "pocket = Tasche (bei Kleidungsstücken) – „He put his ticket into his coat pocket.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Tasche (bei Kleidungsstücken)“ auf Englisch?",
+   "antwort": [
+    "pocket"
+   ],
+   "erklaerung": "Tasche (bei Kleidungsstücken) = pocket",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: pocket · airport · second · market square\nSchreib das passende Wort in die Lücke:\n„He put his ticket into his coat _____.“",
+   "antwort": [
+    "pocket"
+   ],
+   "erklaerung": "He put his ticket into his coat pocket.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „slow“ auf Deutsch?",
+   "optionen": [
+    "langsam",
+    "Flughafen",
+    "U-Bahn",
+    "der/die/das schlechteste"
+   ],
+   "antwort": "langsam",
+   "erklaerung": "slow = langsam – „Tortoises are slow animals.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „langsam“ auf Englisch?",
+   "antwort": [
+    "slow"
+   ],
+   "erklaerung": "langsam = slow",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„Tortoises are _____ animals.“",
+   "optionen": [
+    "slow",
+    "map",
+    "comment",
+    "simply"
+   ],
+   "antwort": "slow",
+   "erklaerung": "Tortoises are slow animals.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „somewhere“ auf Deutsch?",
+   "optionen": [
+    "irgendwo",
+    "anbieten",
+    "Flughafen",
+    "der/die/das schlechteste"
+   ],
+   "antwort": "irgendwo",
+   "erklaerung": "somewhere = irgendwo – „He hoped to see his son somewhere.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „irgendwo“ auf Englisch?",
+   "antwort": [
+    "somewhere"
+   ],
+   "erklaerung": "irgendwo = somewhere",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: comment · cross · somewhere · opening\nSchreib das passende Wort in die Lücke:\n„He hoped to see his son _____.“",
+   "antwort": [
+    "somewhere"
+   ],
+   "erklaerung": "He hoped to see his son somewhere.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „underground“ auf Deutsch?",
+   "optionen": [
+    "U-Bahn",
+    "(Land-)Karte",
+    "Flughafen",
+    "einfach"
+   ],
+   "antwort": "U-Bahn",
+   "erklaerung": "underground = U-Bahn – „They went into London by underground.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „U-Bahn“ auf Englisch?",
+   "antwort": [
+    "underground"
+   ],
+   "erklaerung": "U-Bahn = underground",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„They went into London by _____.“",
+   "optionen": [
+    "underground",
+    "on",
+    "comment",
+    "comment"
+   ],
+   "antwort": "underground",
+   "erklaerung": "They went into London by underground.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „market square“ auf Deutsch?",
+   "optionen": [
+    "Marktplatz",
+    "Feedback",
+    "Eröffnung",
+    "(Land-)Karte"
+   ],
+   "antwort": "Marktplatz",
+   "erklaerung": "market square = Marktplatz – „We can meet on market square.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Marktplatz“ auf Englisch?",
+   "antwort": [
+    "market square"
+   ],
+   "erklaerung": "Marktplatz = market square",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: guests · cross · market square · pocket\nSchreib das passende Wort in die Lücke:\n„We can meet on _____.“",
+   "antwort": [
+    "market square"
+   ],
+   "erklaerung": "We can meet on market square.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „simply“ auf Deutsch?",
+   "optionen": [
+    "einfach",
+    "zweiter/zweite/zweites; Sekunde",
+    "anbieten",
+    "Eröffnung"
+   ],
+   "antwort": "einfach",
+   "erklaerung": "simply = einfach – „Then simply go ahead.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „einfach“ auf Englisch?",
+   "antwort": [
+    "simply"
+   ],
+   "erklaerung": "einfach = simply",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„Then _____ go ahead.“",
+   "optionen": [
+    "simply",
+    "second",
+    "opening",
+    "market square"
+   ],
+   "antwort": "simply",
+   "erklaerung": "Then simply go ahead.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „comment“ auf Deutsch?",
+   "optionen": [
+    "Kommentar",
+    "Gast",
+    "langsam",
+    "zweiter/zweite/zweites; Sekunde"
+   ],
+   "antwort": "Kommentar",
+   "erklaerung": "comment = Kommentar – „Who wrote the positive comment?“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Kommentar“ auf Englisch?",
+   "antwort": [
+    "comment"
+   ],
+   "erklaerung": "Kommentar = comment",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: on · market square · comment · slow\nSchreib das passende Wort in die Lücke:\n„Who wrote the positive _____?“",
+   "antwort": [
+    "comment"
+   ],
+   "erklaerung": "Who wrote the positive comment?",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „to comment“ auf Deutsch?",
+   "optionen": [
+    "kommentieren",
+    "Gast",
+    "einfach",
+    "zweiter/zweite/zweites; Sekunde"
+   ],
+   "antwort": "kommentieren",
+   "erklaerung": "to comment = kommentieren – „You can comment on the postings.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „kommentieren“ auf Englisch?",
+   "antwort": [
+    "to comment",
+    "comment"
+   ],
+   "erklaerung": "kommentieren = to comment",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„You can _____ on the postings.“",
+   "optionen": [
+    "comment",
+    "opening",
+    "guests",
+    "underground"
+   ],
+   "antwort": "comment",
+   "erklaerung": "You can comment on the postings.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „feedback“ auf Deutsch?",
+   "optionen": [
+    "Feedback",
+    "irgendwo",
+    "(Land-)Karte",
+    "meistens"
+   ],
+   "antwort": "Feedback",
+   "erklaerung": "feedback = Feedback – „You can give positive and negative feedback.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Feedback“ auf Englisch?",
+   "optionen": [
+    "feedback",
+    "second",
+    "review",
+    "airport"
+   ],
+   "antwort": "feedback",
+   "erklaerung": "Feedback = feedback",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: underground · feedback · opening · slow\nSchreib das passende Wort in die Lücke:\n„You can give positive and negative _____.“",
+   "antwort": [
+    "feedback"
+   ],
+   "erklaerung": "You can give positive and negative feedback.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „guest“ auf Deutsch?",
+   "optionen": [
+    "Gast",
+    "überqueren",
+    "Feedback",
+    "(Land-)Karte"
+   ],
+   "antwort": "Gast",
+   "erklaerung": "guest = Gast – „She invited ten guests to dinner.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Gast“ auf Englisch?",
+   "antwort": [
+    "guest"
+   ],
+   "erklaerung": "Gast = guest",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Welches Wort passt in die Lücke?\n„She invited ten _____ to dinner.“",
+   "optionen": [
+    "guests",
+    "feedback",
+    "slow",
+    "underground"
+   ],
+   "antwort": "guests",
+   "erklaerung": "She invited ten guests to dinner.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „to offer“ auf Deutsch?",
+   "optionen": [
+    "anbieten",
+    "geradeaus weitergehen",
+    "meistens",
+    "Feedback"
+   ],
+   "antwort": "anbieten",
+   "erklaerung": "to offer = anbieten",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „anbieten“ auf Englisch?",
+   "antwort": [
+    "to offer",
+    "offer"
+   ],
+   "erklaerung": "anbieten = to offer",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „opening“ auf Deutsch?",
+   "optionen": [
+    "Eröffnung",
+    "irgendwo",
+    "Gast",
+    "der/die/das schlechteste"
+   ],
+   "antwort": "Eröffnung",
+   "erklaerung": "opening = Eröffnung – „There is a new shopping centre opening.“",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Eröffnung“ auf Englisch?",
+   "antwort": [
+    "opening"
+   ],
+   "erklaerung": "Eröffnung = opening",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · Lückensatz",
+   "frage": "Word bank: comment · pocket · guests · opening\nSchreib das passende Wort in die Lücke:\n„There is a new shopping centre _____.“",
+   "antwort": [
+    "opening"
+   ],
+   "erklaerung": "There is a new shopping centre opening.",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „positive“ auf Deutsch?",
+   "optionen": [
+    "positiv",
+    "irgendwo",
+    "zweiter/zweite/zweites; Sekunde",
+    "Feedback"
+   ],
+   "antwort": "positiv",
+   "erklaerung": "positive = positiv",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „positiv“ auf Englisch?",
+   "optionen": [
+    "positive",
+    "to cross",
+    "somewhere",
+    "to comment"
+   ],
+   "antwort": "positive",
+   "erklaerung": "positiv = positive",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „review“ auf Deutsch?",
+   "optionen": [
+    "Rezension",
+    "zweiter/zweite/zweites; Sekunde",
+    "Gast",
+    "kommentieren"
+   ],
+   "antwort": "Rezension",
+   "erklaerung": "review = Rezension",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „Rezension“ auf Englisch?",
+   "antwort": [
+    "review"
+   ],
+   "erklaerung": "Rezension = review",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "MORE Words · EN → DE",
+   "frage": "Was heißt „the worst“ auf Deutsch?",
+   "optionen": [
+    "der/die/das schlechteste",
+    "langsam",
+    "einfach",
+    "meistens"
+   ],
+   "antwort": "der/die/das schlechteste",
+   "erklaerung": "the worst = der/die/das schlechteste",
+   "sprache": "de-AT",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "MORE Words · DE → EN",
+   "frage": "Wie heißt „der/die/das schlechteste“ auf Englisch?",
+   "antwort": [
+    "the worst"
+   ],
+   "erklaerung": "der/die/das schlechteste = the worst",
+   "sprache": "en-GB",
+   "stoff": 7,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Prepositions of place · EN → DE",
+   "frage": "Was heißt „opposite“ auf Deutsch?",
+   "optionen": [
+    "gegenüber",
+    "neben",
+    "hinter",
+    "um die Ecke"
+   ],
+   "antwort": "gegenüber",
+   "erklaerung": "opposite = gegenüber",
+   "sprache": "de-AT",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Prepositions of place · DE → EN",
+   "frage": "Wie heißt „gegenüber“ auf Englisch?",
+   "antwort": [
+    "opposite"
+   ],
+   "erklaerung": "gegenüber = opposite",
+   "sprache": "en-GB",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Prepositions of place · EN → DE",
+   "frage": "Was heißt „behind“ auf Deutsch?",
+   "optionen": [
+    "hinter",
+    "neben",
+    "um die Ecke",
+    "vor"
+   ],
+   "antwort": "hinter",
+   "erklaerung": "behind = hinter",
+   "sprache": "de-AT",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Prepositions of place · DE → EN",
+   "frage": "Wie heißt „hinter“ auf Englisch?",
+   "antwort": [
+    "behind"
+   ],
+   "erklaerung": "hinter = behind",
+   "sprache": "en-GB",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Prepositions of place · EN → DE",
+   "frage": "Was heißt „next to“ auf Deutsch?",
+   "optionen": [
+    "neben",
+    "vor",
+    "hinter",
+    "dort drüben"
+   ],
+   "antwort": "neben",
+   "erklaerung": "next to = neben",
+   "sprache": "de-AT",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Prepositions of place · DE → EN",
+   "frage": "Wie heißt „neben“ auf Englisch?",
+   "antwort": [
+    "next to"
+   ],
+   "erklaerung": "neben = next to",
+   "sprache": "en-GB",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Prepositions of place · EN → DE",
+   "frage": "Was heißt „in front of“ auf Deutsch?",
+   "optionen": [
+    "vor",
+    "gegenüber",
+    "neben",
+    "hinter"
+   ],
+   "antwort": "vor",
+   "erklaerung": "in front of = vor",
+   "sprache": "de-AT",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Prepositions of place · DE → EN",
+   "frage": "Wie heißt „vor“ auf Englisch?",
+   "antwort": [
+    "in front of"
+   ],
+   "erklaerung": "vor = in front of",
+   "sprache": "en-GB",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Prepositions of place · EN → DE",
+   "frage": "Was heißt „on the corner of“ auf Deutsch?",
+   "optionen": [
+    "an der Ecke von",
+    "vor",
+    "dort drüben",
+    "um die Ecke"
+   ],
+   "antwort": "an der Ecke von",
+   "erklaerung": "on the corner of = an der Ecke von",
+   "sprache": "de-AT",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Prepositions of place · DE → EN",
+   "frage": "Wie heißt „an der Ecke von“ auf Englisch?",
+   "antwort": [
+    "on the corner of"
+   ],
+   "erklaerung": "an der Ecke von = on the corner of",
+   "sprache": "en-GB",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Prepositions of place",
+   "frage": "Welches Wort passt in die Lücke?\n„The bookshop is _____ the music shop.“",
+   "optionen": [
+    "next to",
+    "opposite",
+    "behind",
+    "door"
+   ],
+   "antwort": "next to",
+   "erklaerung": "The bookshop is next to the music shop.",
+   "sprache": "en-GB",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Prepositions of place",
+   "frage": "Word bank: on the corner of · opposite · round · door\nSchreib das passende Wort in die Lücke:\n„It's right over there _____ the church.“",
+   "antwort": [
+    "opposite"
+   ],
+   "erklaerung": "It's right over there opposite the church.",
+   "sprache": "en-GB",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Prepositions of place",
+   "frage": "Welches Wort passt in die Lücke?\n„The church is _____ the bank.“",
+   "optionen": [
+    "behind",
+    "on the corner of",
+    "in front of",
+    "door"
+   ],
+   "antwort": "behind",
+   "erklaerung": "The church is behind the bank.",
+   "sprache": "en-GB",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Prepositions of place",
+   "frage": "Word bank: door · opposite · next to · in front of\nSchreib das passende Wort in die Lücke:\n„The post office is right _____ you.“",
+   "antwort": [
+    "in front of"
+   ],
+   "erklaerung": "The post office is right in front of you.",
+   "sprache": "en-GB",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Prepositions of place",
+   "frage": "Welches Wort passt in die Lücke?\n„The café is _____ High Street and Hill Street.“",
+   "optionen": [
+    "on the corner of",
+    "in front of",
+    "opposite",
+    "behind"
+   ],
+   "antwort": "on the corner of",
+   "erklaerung": "The café is on the corner of High Street and Hill Street.",
+   "sprache": "en-GB",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Prepositions of place",
+   "frage": "Word bank: next to · on the corner of · door · opposite\nSchreib das passende Wort in die Lücke:\n„Central Park is _____ Oak Lane and High Street.“",
+   "antwort": [
+    "on the corner of"
+   ],
+   "erklaerung": "Central Park is on the corner of Oak Lane and High Street.",
+   "sprache": "en-GB",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Prepositions of place",
+   "frage": "Welches Wort passt in die Lücke?\n„Oak Lane Park is _____ the bookshop.“",
+   "optionen": [
+    "behind",
+    "on the corner of",
+    "door",
+    "opposite"
+   ],
+   "antwort": "behind",
+   "erklaerung": "Oak Lane Park is behind the bookshop.",
+   "sprache": "en-GB",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Prepositions of place",
+   "frage": "Word bank: in front of · round · next to · door\nSchreib das passende Wort in die Lücke:\n„Cross the street and go as far as the cinema. The bank is next _____.“",
+   "antwort": [
+    "door"
+   ],
+   "erklaerung": "Cross the street and go as far as the cinema. The bank is next door.",
+   "sprache": "en-GB",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Prepositions of place",
+   "frage": "Welches Wort passt in die Lücke?\n„The bank's just _____ the corner from there.“",
+   "optionen": [
+    "round",
+    "opposite",
+    "next to",
+    "behind"
+   ],
+   "antwort": "round",
+   "erklaerung": "The bank's just round the corner from there.",
+   "sprache": "en-GB",
+   "stoff": 8,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Prepositions of place",
+   "frage": "Word bank: on the corner of · behind · in front of · next to\nSchreib das passende Wort in die Lücke:\n„Go past the post office, turn right at the Station Hotel and there, _____ you, is the railway station.“",
+   "antwort": [
+    "in front of"
+   ],
+   "erklaerung": "Go past the post office, turn right at the Station Hotel and there, in front of you, is the railway station.",
+   "sprache": "en-GB",
+   "stoff": 8,
+   "markiert": false
+  }
+ ],
+ "test": {
+  "titel": "Probe-Schularbeit 1.12. – Unit 4 & 5",
+  "fragen": [
+   {
+    "typ": "auswahl",
+    "art": "Animals · EN → DE",
+    "frage": "Was heißt „chimpanzee“ auf Deutsch?",
+    "optionen": [
+     "Schimpanse",
+     "Taube",
+     "Antilope",
+     "Wal"
+    ],
+    "antwort": "Schimpanse",
+    "erklaerung": "chimpanzee = Schimpanse",
+    "sprache": "de-AT",
+    "stoff": 0,
+    "markiert": true
+   },
+   {
+    "typ": "auswahl",
+    "art": "Animals · EN → DE",
+    "frage": "Was heißt „parrot“ auf Deutsch?",
+    "optionen": [
+     "Papagei",
+     "Taube",
+     "Krokodil",
+     "Wal"
+    ],
+    "antwort": "Papagei",
+    "erklaerung": "parrot = Papagei",
+    "sprache": "de-AT",
+    "stoff": 0,
+    "markiert": true
+   },
+   {
+    "typ": "auswahl",
+    "art": "Animals · Word File",
+    "frage": "Zu welcher Gruppe gehört „pigeon“ im Word File?",
+    "optionen": [
+     "MAMMALS (Säugetiere)",
+     "BIRDS (Vögel)",
+     "REPTILES (Reptilien)",
+     "INSECTS (Insekten)"
+    ],
+    "antwort": "BIRDS (Vögel)",
+    "erklaerung": "pigeon steht im Word File bei BIRDS (Vögel).",
+    "sprache": "de-AT",
+    "stoff": 0,
+    "markiert": true
+   },
+   {
+    "typ": "auswahl",
+    "art": "MORE Words · EN → DE",
+    "frage": "Was heißt „forever“ auf Deutsch?",
+    "optionen": [
+     "für immer",
+     "Säugetier",
+     "(be)schützen",
+     "mächtig, kräftig"
+    ],
+    "antwort": "für immer",
+    "erklaerung": "forever = für immer – „We want to be best friends forever.“",
+    "sprache": "de-AT",
+    "stoff": 1,
+    "markiert": true
+   },
+   {
+    "typ": "eingabe",
+    "art": "MORE Words · DE → EN",
+    "frage": "Wie heißt „tragen; hier: übertragen“ auf Englisch?",
+    "antwort": [
+     "to carry",
+     "carry"
+    ],
+    "erklaerung": "tragen; hier: übertragen = to carry",
+    "sprache": "en-GB",
+    "stoff": 1,
+    "markiert": true
+   },
+   {
+    "typ": "auswahl",
+    "art": "MORE Words · Lückensatz",
+    "frage": "Welches Wort passt in die Lücke?\n„We want to be best friends _____.“",
+    "optionen": [
+     "forever",
+     "heavy",
+     "incredible",
+     "less"
+    ],
+    "antwort": "forever",
+    "erklaerung": "We want to be best friends forever.",
+    "sprache": "en-GB",
+    "stoff": 1,
+    "markiert": true
+   },
+   {
+    "typ": "eingabe",
+    "art": "Grammar · Comparative",
+    "frage": "Comparative von „big“?",
+    "antwort": [
+     "bigger"
+    ],
+    "erklaerung": "big → bigger → the biggest",
+    "sprache": "en-GB",
+    "stoff": 2,
+    "markiert": false
+   },
+   {
+    "typ": "eingabe",
+    "art": "Grammar · as … as / comparative",
+    "frage": "Ergänze (Workbook Ex. 9):\n„And The Chamber of Secrets was ___ than The Prisoner of Azkaban. (exciting)“",
+    "antwort": [
+     "more exciting"
+    ],
+    "erklaerung": "more exciting",
+    "sprache": "en-GB",
+    "stoff": 2,
+    "markiert": false
+   },
+   {
+    "typ": "auswahl",
+    "art": "Grammar · Superlatives",
+    "frage": "Circle the correct word:\n„The cat is the ___ pet in the UK.“",
+    "optionen": [
+     "most popular",
+     "popular"
+    ],
+    "antwort": "most popular",
+    "erklaerung": "Mit „than“ → Comparative. Mit „the“ → Superlative.",
+    "sprache": "en-GB",
+    "stoff": 2,
+    "markiert": false
+   },
+   {
+    "typ": "eingabe",
+    "art": "Grammar · Comparative",
+    "frage": "Comparative von „fast“?",
+    "antwort": [
+     "faster"
+    ],
+    "erklaerung": "fast → faster → the fastest",
+    "sprache": "en-GB",
+    "stoff": 2,
+    "markiert": false
+   },
+   {
+    "typ": "auswahl",
+    "art": "Reading · Ricky's Blog",
+    "frage": "Ricky's Blog – My safari trip:\nWhat was the spider like?",
+    "optionen": [
+     "big, black and hairy",
+     "small and green",
+     "small and white"
+    ],
+    "antwort": "big, black and hairy",
+    "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+    "sprache": "en-GB",
+    "stoff": 3,
+    "markiert": true
+   },
+   {
+    "typ": "auswahl",
+    "art": "Reading · Ricky's Blog",
+    "frage": "Ricky's Blog – My safari trip:\nWhy is it not a good idea to go too close to baboons?",
+    "optionen": [
+     "they are dangerous",
+     "they take your food",
+     "they are shy"
+    ],
+    "antwort": "they are dangerous",
+    "erklaerung": "Steht in Ricky's Blog (Workbook S. 34).",
+    "sprache": "en-GB",
+    "stoff": 3,
+    "markiert": true
+   },
+   {
+    "typ": "auswahl",
+    "art": "Dialogue · Jill & Will",
+    "frage": "Was kommt als Nächstes?\n„Jill: What animal do you think would make the best pet?“",
+    "optionen": [
+     "Will: I think a cat would be great.",
+     "Jill: Are you sure about that? I think dogs are more intelligent.",
+     "Will: No way. Cats are more intelligent than dogs."
+    ],
+    "antwort": "Will: I think a cat would be great.",
+    "erklaerung": "Reihenfolge laut Workbook Ex. 17A.",
+    "sprache": "en-GB",
+    "stoff": 4,
+    "markiert": false
+   },
+   {
+    "typ": "offen",
+    "art": "Writing",
+    "frage": "Write three sentences comparing two animals from the Word File (e.g. cheetah – rhino). Use a comparative, a superlative and as … as.\n(Schreib auf Englisch.)",
+    "kern": [
+     {
+      "t": "Comparative",
+      "w": [
+       "\\w+er than",
+       "more \\w+ than"
+      ]
+     },
+     {
+      "t": "Superlative",
+      "w": [
+       "the \\w+est",
+       "the most \\w+"
+      ]
+     },
+     {
+      "t": "as … as",
+      "w": [
+       "as \\w+ as"
+      ]
+     }
+    ],
+    "mindest": 2,
+    "muster": "A cheetah is faster than a rhino. A rhino is heavier than a cheetah. A whale is the biggest animal, and a dolphin isn't as big as a whale.",
+    "antwort": "A cheetah is faster than a rhino. A rhino is heavier than a cheetah. A whale is the biggest animal, and a dolphin isn't as big as a whale.",
+    "erklaerung": "",
+    "stoff": 5,
+    "markiert": true,
+    "sprache": "en-GB"
+   },
+   {
+    "typ": "eingabe",
+    "art": "Buildings · DE → EN",
+    "frage": "Wie heißt „Apotheke/Drogerie“ auf Englisch?",
+    "antwort": [
+     "chemist's",
+     "chemist’s"
+    ],
+    "erklaerung": "Apotheke/Drogerie = chemist's",
+    "sprache": "en-GB",
+    "stoff": 6,
+    "markiert": true
+   },
+   {
+    "typ": "auswahl",
+    "art": "Listening · Buildings",
+    "frage": "🎧 Hör zu: Wohin geht die Person?",
+    "hoeren": "They're going to the tourist office.",
+    "optionen": [
+     "tourist office",
+     "railway station",
+     "supermarket",
+     "hospital"
+    ],
+    "antwort": "tourist office",
+    "erklaerung": "„They're going to the tourist office.“ (Workbook Ex. 1)",
+    "sprache": "en-GB",
+    "stoff": 6,
+    "markiert": true
+   },
+   {
+    "typ": "eingabe",
+    "art": "MORE Words · DE → EN",
+    "frage": "Wie heißt „Gast“ auf Englisch?",
+    "antwort": [
+     "guest"
+    ],
+    "erklaerung": "Gast = guest",
+    "sprache": "en-GB",
+    "stoff": 7,
+    "markiert": false
+   },
+   {
+    "typ": "auswahl",
+    "art": "MORE Words · EN → DE",
+    "frage": "Was heißt „to go straight on“ auf Deutsch?",
+    "optionen": [
+     "geradeaus weitergehen",
+     "überqueren",
+     "irgendwo",
+     "einfach"
+    ],
+    "antwort": "geradeaus weitergehen",
+    "erklaerung": "to go straight on = geradeaus weitergehen – „Go straight on, then turn left.“",
+    "sprache": "de-AT",
+    "stoff": 7,
+    "markiert": false
+   },
+   {
+    "typ": "eingabe",
+    "art": "Prepositions of place",
+    "frage": "Word bank: on the corner of · behind · in front of · next to\nSchreib das passende Wort in die Lücke:\n„Go past the post office, turn right at the Station Hotel and there, _____ you, is the railway station.“",
+    "antwort": [
+     "in front of"
+    ],
+    "erklaerung": "Go past the post office, turn right at the Station Hotel and there, in front of you, is the railway station.",
+    "sprache": "en-GB",
+    "stoff": 8,
+    "markiert": false
+   },
+   {
+    "typ": "eingabe",
+    "art": "Prepositions of place · DE → EN",
+    "frage": "Wie heißt „vor“ auf Englisch?",
+    "antwort": [
+     "in front of"
+    ],
+    "erklaerung": "vor = in front of",
+    "sprache": "en-GB",
+    "stoff": 8,
+    "markiert": false
+   }
+  ]
+ },
+ "wissen": [
+  {
+   "titel": "1 · Animals (Word File)",
+   "kurz": "Tiernamen und ihre Gruppen",
+   "problem": "Unit-Übersicht: „Vocabulary: Animals“ (gelb unterstrichen).",
+   "text": [
+    "MAMMALS (Säugetiere): giraffe, antelope, chimpanzee, bat (Fledermaus), rhino (Nashorn), cheetah (Gepard), whale (Wal), dolphin (Delfin).",
+    "BIRDS (Vögel): pigeon (Taube), parrot (Papagei), ostrich (Strauß).",
+    "REPTILES (Reptilien): anaconda, crocodile.",
+    "INSECTS (Insekten): mosquito (Stechmücke).",
+    "Aus Ricky's Blog: baboon = Pavian, tarantula = Vogelspinne."
+   ],
+   "schritte": [
+    "Tiere nach Gruppen lernen.",
+    "Schwierige Schreibweisen merken: chimpanzee, cheetah, ostrich, mosquito."
+   ],
+   "fehler": [
+    "bat ist eine Fledermaus, kein Vogel – sie ist ein mammal."
+   ],
+   "merke": "Mammals – birds – reptiles – insects.",
+   "stichworte": [
+    "Animals"
+   ],
+   "markiert": true
+  },
+  {
+   "titel": "2 · Adjectives & MORE Words (S. 36–37)",
+   "kurz": "Tiere beschreiben",
+   "problem": "Unit-Übersicht: „Vocabulary: Adjectives to describe animals“ (gelb unterstrichen).",
+   "text": [
+    "(two days) ago – vor (zwei Tagen)",
+    "farmer – Bauer/Bäuerin",
+    "human – Mensch",
+    "incredible – unglaublich",
+    "dangerous – gefährlich",
+    "hairy – haarig, stark behaart",
+    "heavy – schwer",
+    "strong – stark",
+    "climate change – Klimawandel",
+    "fast – schnell",
+    "female – weiblich; Weibchen (Tierwelt)",
+    "male – männlich",
+    "nobody – niemand · scientist – Wissenschaftler/Wissenschaftlerin · to die out – aussterben · less – weniger · to carry – tragen; hier: übertragen · centimetre – Zentimeter · desert – Wüste · to die – sterben · mammal – Säugetier · ton – Tonne (1000 kg) · venomous – giftig · to weigh – wiegen",
+    "length – Länge · speed – Geschwindigkeit, Tempo · intelligent – intelligent · reason – Grund · to share – teilen; zeigen · luck – Glück · powerful – mächtig, kräftig · smart – schlau · truck – Lastwagen · forever – für immer · to protect – (be)schützen"
+   ],
+   "schritte": [
+    "Adjektive zu Tieren: dangerous, hairy, heavy, strong, fast, intelligent, powerful, smart, venomous, incredible.",
+    "Die Beispielsätze laut lesen – sie kommen als Lückensätze."
+   ],
+   "fehler": [
+    "venomous = giftig (nicht „wütend“).",
+    "to die out = aussterben, to die = sterben."
+   ],
+   "merke": "Tiere beschreiben: size, colour, fast/slow, dangerous, intelligent.",
+   "stichworte": [
+    "MORE Words",
+    "Adjectives"
+   ],
+   "markiert": true
+  },
+  {
+   "titel": "3 · Comparatives / as … as / Superlatives",
+   "kurz": "Vergleichen",
+   "problem": "Unit-Übersicht: „Grammar: Comparatives / as … as / Superlatives“ (nicht unterstrichen).",
+   "text": [
+    "Kurze Adjektive: + -er / the + -est: fast – faster – the fastest, old – older – the oldest.",
+    "Auf -y: heavy – heavier – the heaviest, ugly, easy, friendly, hairy.",
+    "Doppelter Mitlaut: big – bigger – the biggest.",
+    "Lange Adjektive: more / the most: interesting, exciting, intelligent, venomous, popular, dangerous, expensive.",
+    "Unregelmäßig: good – better – the best.",
+    "Gleich: as … as (Ronnie is as tall as Reggie). Nicht gleich: not as … as (Ronnie isn't as fast as Reggie)."
+   ],
+   "schritte": [
+    "Mit „than“ → Comparative.",
+    "Mit „the“ → Superlative.",
+    "Gleich groß/alt → as … as."
+   ],
+   "fehler": [
+    "more faster ✗ → faster ✓",
+    "the most best ✗ → the best ✓"
+   ],
+   "merke": "than → -er/more · the → -est/most · gleich → as … as",
+   "stichworte": [
+    "Grammar",
+    "Comparative",
+    "Superlative",
+    "as … as"
+   ],
+   "markiert": false
+  },
+  {
+   "titel": "4 · Reading: Ricky's Blog",
+   "kurz": "My safari trip (Workbook S. 34)",
+   "problem": "Unit-Übersicht: „Reading“ (gelb unterstrichen).",
+   "text": [
+    "Last year Ricky went on safari to Kenya. He saw lots of brilliant birds and really liked them.",
+    "The rhino was about 1.5 metres high; sometimes a rhino can weigh 2,000 kg. Rhinos normally aren't very dangerous. They are almost blind.",
+    "Small grey and white birds sat on the rhino's back and ate very small insects from its skin.",
+    "Later they saw baboons. Male baboons are strong and not very friendly – be careful! Ricky thinks baboons are more intelligent than rhinos.",
+    "In his parents' room at the hotel there was a big, black, hairy tarantula. Dad was scared, Mum picked it up and put it outside."
+   ],
+   "schritte": [
+    "Frage lesen, Schlüsselwort suchen.",
+    "Im Text die Stelle finden.",
+    "True/False: genau auf Zahlen achten (1.5 m, nicht 2 m)."
+   ],
+   "fehler": [
+    "Small mice waren NICHT auf dem Rücken des Nashorns."
+   ],
+   "merke": "Zahlen und Namen genau lesen.",
+   "stichworte": [
+    "Ricky's Blog",
+    "Reading"
+   ],
+   "markiert": true
+  },
+  {
+   "titel": "5 · Listening & Dialogue: Haustiere",
+   "kurz": "Tiere beschreiben und vergleichen",
+   "problem": "Unit-Übersicht: Listening/Speaking (nicht unterstrichen).",
+   "text": [
+    "Jill & Will: What animal do you think would make the best pet? – I think a cat would be great. – Why do you think that? – Because cats are very intelligent.",
+    "Tom & Ruby: Let's choose a pet. – Great idea. Let's get a dog. – A dog? No way! – Why not? – Dogs are too hairy. – OK, so what do you want? – A cat … – But they are hairy, too – and dogs are friendlier than cats. – … Cats are easier to look after. – If you want an easy pet, let's get a fish. – A fish. That's a good idea!"
+   ],
+   "schritte": [
+    "Auf Fragewörter achten: Why …? → Because …"
+   ],
+   "fehler": [
+    "„No way!“ heißt „Auf keinen Fall!“"
+   ],
+   "merke": "Meinung + Grund: I think … because …",
+   "stichworte": [
+    "Dialogue",
+    "Tom & Ruby",
+    "Jill & Will"
+   ],
+   "markiert": false
+  },
+  {
+   "titel": "6 · Writing about animals",
+   "kurz": "Tiere beschreiben und vergleichen",
+   "problem": "Unit-Übersicht: „Writing about animals and comparing them“ (gelb unterstrichen).",
+   "text": [
+    "A: ca. 50 Wörter über ein Tier, das du magst – mindestens ein Comparative und ein Superlative. Schreib, wie es aussieht (colour, size) und warum du es magst.",
+    "B: Zwei Tiere vergleichen – welches wäre das bessere Haustier (80–100 Wörter)? Wie ist jedes Tier, warum ist eines besser?"
+   ],
+   "schritte": [
+    "Tier nennen.",
+    "Aussehen: colour, size.",
+    "Vergleich: faster than …, the biggest …, as … as …",
+    "Grund: because …"
+   ],
+   "fehler": [
+    "Kein Comparative oder Superlative verwendet."
+   ],
+   "merke": "Aussehen – Vergleich – Grund.",
+   "stichworte": [
+    "Writing"
+   ],
+   "markiert": true
+  },
+  {
+   "titel": "7 · Buildings",
+   "kurz": "Gebäude in der Stadt",
+   "problem": "Unit-Übersicht: „Vocabulary: Phrases for giving directions / Buildings“ (gelb unterstrichen).",
+   "text": [
+    "restaurant – Restaurant · music shop – Musikgeschäft · hospital – Krankenhaus · supermarket – Supermarkt · bank – Bank · railway station – Bahnhof · church – Kirche · police station – Polizeistation · cinema – Kino · chemist's – Apotheke/Drogerie · tourist office – Tourismusbüro · post office – Postamt",
+    "Workbook Ex. 3: chemist's (cold), supermarket (food), cinema (film), bank (money), police station (passport), post office (stamps), restaurant (don't cook), tourist office (river boat tour), railway station (train), hospital (ambulance)."
+   ],
+   "schritte": [
+    "Zu jedem Gebäude merken, was man dort macht."
+   ],
+   "fehler": [
+    "chemist's mit Apostroph."
+   ],
+   "merke": "Wo bekomme ich was? stamps → post office, money → bank.",
+   "stichworte": [
+    "Buildings"
+   ],
+   "markiert": true
+  },
+  {
+   "titel": "8 · MORE Words and Phrases (S. 44–45)",
+   "kurz": "Weitere Wörter aus Unit 5",
+   "problem": "Liste „MORE Words and Phrases“ (die unteren Zeilen auf dem Foto sind unscharf und fehlen hier).",
+   "text": [
+    "to cross – überqueren · map – (Land-)Karte · second – zweiter/zweite/zweites; Sekunde · to go straight on – geradeaus weitergehen · airport – Flughafen · to change trains – umsteigen · most of the time – meistens · pocket – Tasche (bei Kleidungsstücken) · slow – langsam · somewhere – irgendwo · underground – U-Bahn",
+    "market square – Marktplatz · simply – einfach · comment – Kommentar · to comment – kommentieren · feedback – Feedback · guest – Gast · to offer – anbieten · opening – Eröffnung · positive – positiv · review – Rezension · the worst – der/die/das schlechteste"
+   ],
+   "schritte": [
+    "Beispielsätze laut lesen."
+   ],
+   "fehler": [
+    "second = zweiter, aber auch Sekunde."
+   ],
+   "merke": "to change trains = umsteigen.",
+   "stichworte": [
+    "MORE Words"
+   ],
+   "markiert": false
+  },
+  {
+   "titel": "9 · Prepositions of place",
+   "kurz": "Wo ist etwas?",
+   "problem": "Unit-Übersicht: „Grammar: Directions (prepositions of place)“ (nicht unterstrichen).",
+   "text": [
+    "opposite – gegenüber",
+    "behind – hinter",
+    "next to – neben",
+    "in front of – vor",
+    "on the corner of – an der Ecke von",
+    "Beispiele: The bookshop is next to the music shop. The café is on the corner of High Street and Hill Street. It's right over there opposite the church."
+   ],
+   "schritte": [
+    "Bild genau anschauen.",
+    "Präposition wählen."
+   ],
+   "fehler": [
+    "in front of ≠ opposite (vor ≠ gegenüber)."
+   ],
+   "merke": "next to · opposite · behind · in front of · on the corner of",
+   "stichworte": [
+    "Prepositions"
+   ],
+   "markiert": false
+  }
+ ],
+ "podcast": {
+  "titel": "2. Englisch-Schularbeit 1.12. – Podcast",
+  "kurz": "Neun kurze Folgen zu Unit 4 und 5.",
+  "kapitel": [
+   {
+    "titel": "Folge 1 · Animals",
+    "text": "Hallo Valentin! Willkommen zum Englisch-Podcast für die Schularbeit am Dienstag, 1. Dezember.\nDie gelb unterstrichenen Teile sind besonders wichtig. Das sind die Vokabeln, das Reading und das Writing.\nWir starten mit den Tieren aus dem Word File.\nMammals, also Säugetiere: giraffe, antelope, chimpanzee, bat – die Fledermaus, rhino – das Nashorn, cheetah – der Gepard, whale – der Wal, und dolphin – der Delfin.\nBirds, also Vögel: pigeon – die Taube, parrot – der Papagei, und ostrich – der Strauß.\nReptiles: anaconda und crocodile.\nUnd ein insect: mosquito, die Stechmücke."
+   },
+   {
+    "titel": "Folge 2 · Adjektive und MORE Words",
+    "text": "Folge zwei: Wörter, mit denen du Tiere beschreibst. Auch das ist unterstrichen.\ndangerous heißt gefährlich. hairy heißt haarig. heavy heißt schwer. strong heißt stark. fast heißt schnell.\nintelligent ist intelligent, smart heißt schlau, powerful heißt kräftig, und venomous heißt giftig.\nincredible heißt unglaublich.\nUnd noch ein paar Wörter: to die out heißt aussterben, climate change ist der Klimawandel, mammal ist ein Säugetier, scientist ein Wissenschaftler, to weigh heißt wiegen, length ist die Länge, und speed die Geschwindigkeit."
+   },
+   {
+    "titel": "Folge 3 · Vergleichen",
+    "text": "Folge drei: Grammatik. Vergleichen.\nBei kurzen Adjektiven hängst du e r an: fast, faster. Und für das Allerbeste: the fastest.\nWörter auf y: heavy, heavier, the heaviest.\nBei big verdoppelst du das g: bigger, the biggest.\nLange Wörter bekommen more und the most: more interesting, the most interesting.\nGood ist besonders: better, the best.\nUnd wenn zwei gleich sind: as tall as. Ronnie is as tall as Reggie.\nMerke: Steht than dabei, brauchst du den Comparative. Steht the davor, den Superlative."
+   },
+   {
+    "titel": "Folge 4 · Ricky's Blog",
+    "text": "Folge vier: das Reading, Ricky's Blog. Unterstrichen!\nRicky war letztes Jahr auf Safari in Kenia. Er mochte die Vögel sehr.\nDas Nashorn war ungefähr eineinhalb Meter hoch, und ein Nashorn kann manchmal zweitausend Kilo wiegen. Nashörner sind normalerweise nicht sehr gefährlich, und sie sind fast blind.\nAuf dem Rücken saßen kleine graue und weiße Vögel, die winzige Insekten fressen.\nDann sah Ricky Paviane, auf Englisch baboons. Die Männchen sind stark und nicht freundlich. Ricky glaubt, Paviane sind intelligenter als Nashörner.\nUnd im Hotelzimmer der Eltern war eine große, schwarze, haarige Vogelspinne. Papa hatte Angst, Mama hat sie einfach hinausgetragen."
+   },
+   {
+    "titel": "Folge 5 · Haustier-Dialoge",
+    "text": "Folge fünf: die Dialoge.\nJill fragt: What animal do you think would make the best pet? Will sagt: a cat, because cats are very intelligent.\nTom und Ruby suchen ein Haustier. Ruby will einen Hund, aber Tom sagt: No way! Dogs are too hairy.\nTom will eine Katze. Ruby sagt: But they are hairy, too, and dogs are friendlier than cats.\nAm Ende sagt Ruby: If you want an easy pet, let's get a fish. Und Tom findet das eine gute Idee."
+   },
+   {
+    "titel": "Folge 6 · Writing über Tiere",
+    "text": "Folge sechs: Writing. Unterstrichen!\nAufgabe A: Schreib ungefähr fünfzig Wörter über ein Tier, das du magst. Verwende mindestens einen Comparative und einen Superlative. Beschreib Farbe und Größe und sag, warum du das Tier magst.\nAufgabe B: Vergleiche zwei Tiere und schreib, welches das bessere Haustier wäre.\nDas Rezept: Aussehen, Vergleich, Grund. Zum Beispiel: Cheetahs are the fastest animals. They are faster than lions. I like them because they are beautiful."
+   },
+   {
+    "titel": "Folge 7 · Buildings",
+    "text": "Folge sieben: Gebäude, Unit 5. Unterstrichen!\nrestaurant, music shop, hospital ist das Krankenhaus, supermarket, bank, railway station ist der Bahnhof, church die Kirche, police station die Polizei, cinema das Kino, chemist's die Apotheke, tourist office das Tourismusbüro, und post office das Postamt.\nMerke dir, wofür man hingeht: Briefmarken, stamps, gibt es im post office. Geld in der bank. Und wenn du erkältet bist, gehst du zum chemist's."
+   },
+   {
+    "titel": "Folge 8 · MORE Words Unit 5",
+    "text": "Folge acht: weitere Wörter aus Unit 5.\nto cross heißt überqueren. map ist die Karte. second heißt zweiter, aber auch Sekunde. to go straight on heißt geradeaus weitergehen.\nairport ist der Flughafen, to change trains heißt umsteigen, most of the time heißt meistens, pocket ist die Tasche an der Kleidung, slow heißt langsam, somewhere irgendwo, underground die U-Bahn, und market square der Marktplatz."
+   },
+   {
+    "titel": "Folge 9 · Prepositions of place",
+    "text": "Letzte Folge: Wo ist etwas?\nopposite heißt gegenüber. behind heißt hinter. next to heißt neben. in front of heißt vor. on the corner of heißt an der Ecke von.\nZum Beispiel: The bookshop is next to the music shop. Und: It's right over there, opposite the church.\nViel Erfolg bei der Schularbeit, Valentin!"
+   }
+  ]
+ }
+}

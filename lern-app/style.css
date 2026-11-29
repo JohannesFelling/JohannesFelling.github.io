@@ -343,3 +343,9 @@ textarea.offen-feld:focus{border-color:var(--akzent);box-shadow:0 0 0 3px var(--
 .db-knoepfe{display:flex;gap:8px}
 .db-knoepfe .mini-knopf{flex:1;padding:11px}
 .hoer-knopf{margin:0 8px 14px 0}
+.marke-u{display:inline-block;font-size:.78rem;font-weight:800;padding:3px 9px;border-radius:999px;margin:8px 0 0;letter-spacing:.02em}
+.marke-u.ja{background:#ffe14d;color:#1a1400}
+.marke-u.nein{background:rgba(255,255,255,.08);color:inherit;opacity:.7;font-weight:600}
+.marke-u.klein{margin:0 0 0 6px;font-size:.7rem;padding:2px 7px;vertical-align:middle}
+mark.gelb{background:linear-gradient(transparent 55%,rgba(255,225,77,.55) 55%);color:inherit;padding:0 1px}
+.ts-punkt.ts-markiert{border-left:4px solid #ffe14d;padding-left:8px}

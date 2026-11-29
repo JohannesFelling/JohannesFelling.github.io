@@ -21,9 +21,10 @@ def material_laden(person, fach):
         with open(f, encoding="utf-8") as fh: pakete.append(json.load(fh))
     return pakete
 
-def schreiben(person, fach, titel, fragen, platzhalter, untertitel="", thema=None, prefix=None, tests=None, wissen=None, sprechen=None):
+def schreiben(person, fach, titel, fragen, platzhalter, untertitel="", thema=None, prefix=None, tests=None, wissen=None, sprechen=None, weg=()):
     fragen = json.loads(json.dumps(fragen))
     for i, q in enumerate(fragen): q["id"] = f"{prefix or fach[:2]}{i+1:03d}"
+    fragen = [q for q in fragen if q["id"] not in weg]  # entfernte Fragen: IDs der übrigen bleiben gleich (Fortschritt)
     pakete = material_laden(person, fach)
     if pakete:
         if platzhalter:  # echtes Material ersetzt die Beispiel-Fragen
@@ -45,6 +46,11 @@ def schreiben(person, fach, titel, fragen, platzhalter, untertitel="", thema=Non
             if p.get("karte_laender"): karte_laender = p["karte_laender"]
             if p.get("test", {}).get("fragen"):
                 tests.append({"id": p["paket"], "titel": p["test"].get("titel") or f"Test {p.get('kapitel') or ''}".strip(), "fragen": p["test"]["fragen"]})
+            # eigene Tests je Stoffbereich: {"titel", "stoff": [Punkt-Indizes], "n": Fragenzahl}
+            for k, bt in enumerate(p.get("bereichstests", [])):
+                ids = [f"{p['paket']}-{i+1:02d}" for i, q in enumerate(p.get("fragen", [])) if q.get("stoff") in bt["stoff"]]
+                qs = [q for q in p.get("fragen", []) if q.get("stoff") in bt["stoff"]]
+                if ids: tests.append({"id": f"{p['paket']}~t{k+1}", "titel": bt["titel"], "pool": ids, "fragen": json.loads(json.dumps(qs[:bt.get("n", 10)]))})
     d = {"titel": titel, "untertitel": untertitel, "platzhalter": platzhalter}
     if pakete and teststoff: d["teststoff"] = teststoff
     if pakete and podcast: d["podcast"] = podcast
@@ -308,9 +314,12 @@ val_sprechen = [
   ("Great! What's your favourite animal, and why?", [["because"], ["favourite"]], "My favourite animal is the cheetah because it's fast."),
  ]),
 ]
+# Unit 3 (Halloween, should, a/an) ist laut Johannes (29.11.) nicht mehr Schulstoff → herausgenommen
+VAL_U3 = set(val_tests[0]["pool"])
 schreiben("valentin", "englisch", "Englisch-Helden", val_en, False,
-          "Workbook Unit 3 (Halloween) & Unit 4 (What an animal!)", "helden", "ve",
-          tests=val_tests, wissen=englisch_wissen(True), sprechen=val_sprechen)
+          "Workbook Unit 4 (What an animal!) & Unit 5 (Where's the supermarket?)", "helden", "ve",
+          tests=val_tests[1:], wissen=[w for w in englisch_wissen(True) if w["titel"] not in ("should / shouldn't", "a oder an?")],
+          sprechen=val_sprechen[1:], weg=VAL_U3)
 
 # ---------- Elias Englisch: Fußball / Premier League (Platzhalter) ----------
 eli_en = [

@@ -1,0 +1,2909 @@
+{
+ "bereichstests": [
+  {
+   "titel": "Test: Nach dem Weg fragen",
+   "stoff": [
+    0
+   ],
+   "n": 8
+  },
+  {
+   "titel": "Test: Richtungen (Directions)",
+   "stoff": [
+    1
+   ],
+   "n": 12
+  },
+  {
+   "titel": "Test: Wo ist es? (opposite, next to …)",
+   "stoff": [
+    2
+   ],
+   "n": 10
+  },
+  {
+   "titel": "Test: Wegbeschreibungen verstehen",
+   "stoff": [
+    3
+   ],
+   "n": 10
+  },
+  {
+   "titel": "Test: Text message mit Wegbeschreibung",
+   "stoff": [
+    4
+   ],
+   "n": 3
+  }
+ ],
+ "paket": "valentin-en-wege",
+ "kapitel": "Phrases für Wegbeschreibungen",
+ "datum": "2026-11-29",
+ "quelle": "MORE! 2 Workbook Unit 5 (S. 38–45)",
+ "teststoff": {
+  "termin": "2026-12-01",
+  "titel": "Phrases für Wegbeschreibungen",
+  "quelle": "MORE! 2 Workbook Unit 5 (S. 38–45)",
+  "punkte": [
+   "Nach dem Weg fragen und danken (Excuse me, how do I get to …?)",
+   "Richtungen: go straight ahead, turn left/right, take the second right, go past, cross, as far as …",
+   "Wo ist es? opposite, next to, round the corner, on your left, in front of you …",
+   "Wegbeschreibungen verstehen (Dialoge, Edinburgh-Karte)",
+   "Writing: a text message with directions"
+  ],
+  "markiert": [
+   1,
+   2,
+   4
+  ]
+ },
+ "fragen": [
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · EN → DE",
+   "frage": "Was heißt „Excuse me, how do I get to the railway station?“ auf Deutsch?",
+   "optionen": [
+    "Entschuldigung, wie komme ich zum Bahnhof?",
+    "Danke.",
+    "Entschuldigung, ich versuche das Krankenhaus zu finden.",
+    "Es sind 20 Minuten zu Fuß."
+   ],
+   "antwort": "Entschuldigung, wie komme ich zum Bahnhof?",
+   "erklaerung": "Excuse me, how do I get to the railway station? = Entschuldigung, wie komme ich zum Bahnhof?",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · DE → EN",
+   "frage": "Wie heißt „Entschuldigung, wie komme ich zum Bahnhof?“ auf Englisch?",
+   "optionen": [
+    "Excuse me, how do I get to the railway station?",
+    "No problem.",
+    "It's a 20-minute walk.",
+    "Excuse me, where's the nearest bank?"
+   ],
+   "antwort": "Excuse me, how do I get to the railway station?",
+   "erklaerung": "Entschuldigung, wie komme ich zum Bahnhof? = Excuse me, how do I get to the railway station?",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · EN → DE",
+   "frage": "Was heißt „Excuse me, I'm trying to find the hospital.“ auf Deutsch?",
+   "optionen": [
+    "Entschuldigung, ich versuche das Krankenhaus zu finden.",
+    "Entschuldigung, ich suche eine Bank.",
+    "Entschuldigung, wie komme ich zum Bahnhof?",
+    "Danke."
+   ],
+   "antwort": "Entschuldigung, ich versuche das Krankenhaus zu finden.",
+   "erklaerung": "Excuse me, I'm trying to find the hospital. = Entschuldigung, ich versuche das Krankenhaus zu finden.",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · DE → EN",
+   "frage": "Wie heißt „Entschuldigung, ich versuche das Krankenhaus zu finden.“ auf Englisch?",
+   "optionen": [
+    "Excuse me, I'm trying to find the hospital.",
+    "You're welcome.",
+    "That's easy.",
+    "Excuse me, can you tell me the way to the post office?"
+   ],
+   "antwort": "Excuse me, I'm trying to find the hospital.",
+   "erklaerung": "Entschuldigung, ich versuche das Krankenhaus zu finden. = Excuse me, I'm trying to find the hospital.",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · EN → DE",
+   "frage": "Was heißt „Excuse me, I'm looking for a bank.“ auf Deutsch?",
+   "optionen": [
+    "Entschuldigung, ich suche eine Bank.",
+    "Es sind 20 Minuten zu Fuß.",
+    "Maple Road? Wie komme ich dorthin?",
+    "Gern geschehen."
+   ],
+   "antwort": "Entschuldigung, ich suche eine Bank.",
+   "erklaerung": "Excuse me, I'm looking for a bank. = Entschuldigung, ich suche eine Bank.",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · DE → EN",
+   "frage": "Wie heißt „Entschuldigung, ich suche eine Bank.“ auf Englisch?",
+   "optionen": [
+    "Excuse me, I'm looking for a bank.",
+    "Excuse me, how do I get to the railway station?",
+    "No problem.",
+    "Excuse me, can you tell me the way to the post office?"
+   ],
+   "antwort": "Excuse me, I'm looking for a bank.",
+   "erklaerung": "Entschuldigung, ich suche eine Bank. = Excuse me, I'm looking for a bank.",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · EN → DE",
+   "frage": "Was heißt „Excuse me, can you tell me the way to the post office?“ auf Deutsch?",
+   "optionen": [
+    "Entschuldigung, können Sie mir den Weg zum Postamt sagen?",
+    "Entschuldigung, ich suche eine Bank.",
+    "Gern geschehen.",
+    "Danke."
+   ],
+   "antwort": "Entschuldigung, können Sie mir den Weg zum Postamt sagen?",
+   "erklaerung": "Excuse me, can you tell me the way to the post office? = Entschuldigung, können Sie mir den Weg zum Postamt sagen?",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · DE → EN",
+   "frage": "Wie heißt „Entschuldigung, können Sie mir den Weg zum Postamt sagen?“ auf Englisch?",
+   "optionen": [
+    "Excuse me, can you tell me the way to the post office?",
+    "Where's that?",
+    "Maple Road? How do I get there?",
+    "That's easy."
+   ],
+   "antwort": "Excuse me, can you tell me the way to the post office?",
+   "erklaerung": "Entschuldigung, können Sie mir den Weg zum Postamt sagen? = Excuse me, can you tell me the way to the post office?",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · EN → DE",
+   "frage": "Was heißt „Excuse me, where's the nearest bank?“ auf Deutsch?",
+   "optionen": [
+    "Entschuldigung, wo ist die nächste Bank?",
+    "Maple Road? Wie komme ich dorthin?",
+    "Es sind 20 Minuten zu Fuß.",
+    "Danke."
+   ],
+   "antwort": "Entschuldigung, wo ist die nächste Bank?",
+   "erklaerung": "Excuse me, where's the nearest bank? = Entschuldigung, wo ist die nächste Bank?",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · DE → EN",
+   "frage": "Wie heißt „Entschuldigung, wo ist die nächste Bank?“ auf Englisch?",
+   "optionen": [
+    "Excuse me, where's the nearest bank?",
+    "It's a 20-minute walk.",
+    "Excuse me, can you tell me the way to the post office?",
+    "Maple Road? How do I get there?"
+   ],
+   "antwort": "Excuse me, where's the nearest bank?",
+   "erklaerung": "Entschuldigung, wo ist die nächste Bank? = Excuse me, where's the nearest bank?",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · EN → DE",
+   "frage": "Was heißt „Maple Road? How do I get there?“ auf Deutsch?",
+   "optionen": [
+    "Maple Road? Wie komme ich dorthin?",
+    "Gern geschehen.",
+    "Kein Problem.",
+    "Danke."
+   ],
+   "antwort": "Maple Road? Wie komme ich dorthin?",
+   "erklaerung": "Maple Road? How do I get there? = Maple Road? Wie komme ich dorthin?",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · DE → EN",
+   "frage": "Wie heißt „Maple Road? Wie komme ich dorthin?“ auf Englisch?",
+   "optionen": [
+    "Maple Road? How do I get there?",
+    "Excuse me, I'm trying to find the hospital.",
+    "Excuse me, I'm looking for a bank.",
+    "That's easy."
+   ],
+   "antwort": "Maple Road? How do I get there?",
+   "erklaerung": "Maple Road? Wie komme ich dorthin? = Maple Road? How do I get there?",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · EN → DE",
+   "frage": "Was heißt „Where's that?“ auf Deutsch?",
+   "optionen": [
+    "Wo ist das?",
+    "Entschuldigung, ich versuche das Krankenhaus zu finden.",
+    "Entschuldigung, können Sie mir den Weg zum Postamt sagen?",
+    "Kein Problem."
+   ],
+   "antwort": "Wo ist das?",
+   "erklaerung": "Where's that? = Wo ist das?",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · DE → EN",
+   "frage": "Wie heißt „Wo ist das?“ auf Englisch?",
+   "optionen": [
+    "Where's that?",
+    "You're welcome.",
+    "No problem.",
+    "Excuse me, can you tell me the way to the post office?"
+   ],
+   "antwort": "Where's that?",
+   "erklaerung": "Wo ist das? = Where's that?",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · EN → DE",
+   "frage": "Was heißt „Thank you.“ auf Deutsch?",
+   "optionen": [
+    "Danke.",
+    "Gern geschehen.",
+    "Maple Road? Wie komme ich dorthin?",
+    "Es sind 20 Minuten zu Fuß."
+   ],
+   "antwort": "Danke.",
+   "erklaerung": "Thank you. = Danke.",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · DE → EN",
+   "frage": "Wie heißt „Danke.“ auf Englisch?",
+   "optionen": [
+    "Thank you.",
+    "Where's that?",
+    "Excuse me, I'm looking for a bank.",
+    "No problem."
+   ],
+   "antwort": "Thank you.",
+   "erklaerung": "Danke. = Thank you.",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · EN → DE",
+   "frage": "Was heißt „You're welcome.“ auf Deutsch?",
+   "optionen": [
+    "Gern geschehen.",
+    "Entschuldigung, können Sie mir den Weg zum Postamt sagen?",
+    "Es sind 20 Minuten zu Fuß.",
+    "Entschuldigung, ich versuche das Krankenhaus zu finden."
+   ],
+   "antwort": "Gern geschehen.",
+   "erklaerung": "You're welcome. = Gern geschehen.",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · DE → EN",
+   "frage": "Wie heißt „Gern geschehen.“ auf Englisch?",
+   "optionen": [
+    "You're welcome.",
+    "Excuse me, I'm looking for a bank.",
+    "Maple Road? How do I get there?",
+    "No problem."
+   ],
+   "antwort": "You're welcome.",
+   "erklaerung": "Gern geschehen. = You're welcome.",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · EN → DE",
+   "frage": "Was heißt „No problem.“ auf Deutsch?",
+   "optionen": [
+    "Kein Problem.",
+    "Entschuldigung, ich versuche das Krankenhaus zu finden.",
+    "Maple Road? Wie komme ich dorthin?",
+    "Entschuldigung, können Sie mir den Weg zum Postamt sagen?"
+   ],
+   "antwort": "Kein Problem.",
+   "erklaerung": "No problem. = Kein Problem.",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · DE → EN",
+   "frage": "Wie heißt „Kein Problem.“ auf Englisch?",
+   "optionen": [
+    "No problem.",
+    "Maple Road? How do I get there?",
+    "Excuse me, where's the nearest bank?",
+    "Excuse me, can you tell me the way to the post office?"
+   ],
+   "antwort": "No problem.",
+   "erklaerung": "Kein Problem. = No problem.",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · EN → DE",
+   "frage": "Was heißt „That's easy.“ auf Deutsch?",
+   "optionen": [
+    "Das ist einfach.",
+    "Entschuldigung, wie komme ich zum Bahnhof?",
+    "Wo ist das?",
+    "Kein Problem."
+   ],
+   "antwort": "Das ist einfach.",
+   "erklaerung": "That's easy. = Das ist einfach.",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · DE → EN",
+   "frage": "Wie heißt „Das ist einfach.“ auf Englisch?",
+   "optionen": [
+    "That's easy.",
+    "Where's that?",
+    "You're welcome.",
+    "Excuse me, can you tell me the way to the post office?"
+   ],
+   "antwort": "That's easy.",
+   "erklaerung": "Das ist einfach. = That's easy.",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · EN → DE",
+   "frage": "Was heißt „It's a 20-minute walk.“ auf Deutsch?",
+   "optionen": [
+    "Es sind 20 Minuten zu Fuß.",
+    "Wo ist das?",
+    "Entschuldigung, wo ist die nächste Bank?",
+    "Maple Road? Wie komme ich dorthin?"
+   ],
+   "antwort": "Es sind 20 Minuten zu Fuß.",
+   "erklaerung": "It's a 20-minute walk. = Es sind 20 Minuten zu Fuß.",
+   "sprache": "de-AT",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · DE → EN",
+   "frage": "Wie heißt „Es sind 20 Minuten zu Fuß.“ auf Englisch?",
+   "optionen": [
+    "It's a 20-minute walk.",
+    "Excuse me, how do I get to the railway station?",
+    "Thank you.",
+    "Excuse me, where's the nearest bank?"
+   ],
+   "antwort": "It's a 20-minute walk.",
+   "erklaerung": "Es sind 20 Minuten zu Fuß. = It's a 20-minute walk.",
+   "sprache": "en-GB",
+   "stoff": 0,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „go straight ahead“ auf Deutsch?",
+   "optionen": [
+    "geradeaus gehen",
+    "bis zum Kino gehen",
+    "rechts abbiegen",
+    "durch den Park gehen"
+   ],
+   "antwort": "geradeaus gehen",
+   "erklaerung": "go straight ahead = geradeaus gehen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „geradeaus gehen“ auf Englisch?",
+   "antwort": [
+    "go straight ahead"
+   ],
+   "erklaerung": "geradeaus gehen = go straight ahead",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „go straight on“ auf Deutsch?",
+   "optionen": [
+    "geradeaus weitergehen",
+    "an der Ampel vorbeigehen",
+    "links abbiegen",
+    "die zweite Straße links nehmen"
+   ],
+   "antwort": "geradeaus weitergehen",
+   "erklaerung": "go straight on = geradeaus weitergehen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „geradeaus weitergehen“ auf Englisch?",
+   "antwort": [
+    "go straight on"
+   ],
+   "erklaerung": "geradeaus weitergehen = go straight on",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „turn left“ auf Deutsch?",
+   "optionen": [
+    "links abbiegen",
+    "vorbeigehen",
+    "an der Ampel vorbeigehen",
+    "bis zur Ampel gehen"
+   ],
+   "antwort": "links abbiegen",
+   "erklaerung": "turn left = links abbiegen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „links abbiegen“ auf Englisch?",
+   "antwort": [
+    "turn left"
+   ],
+   "erklaerung": "links abbiegen = turn left",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „turn right“ auf Deutsch?",
+   "optionen": [
+    "rechts abbiegen",
+    "bis zur Ampel gehen",
+    "an der Ampel vorbeigehen",
+    "die zweite Straße links nehmen"
+   ],
+   "antwort": "rechts abbiegen",
+   "erklaerung": "turn right = rechts abbiegen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „rechts abbiegen“ auf Englisch?",
+   "antwort": [
+    "turn right"
+   ],
+   "erklaerung": "rechts abbiegen = turn right",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „take the second right“ auf Deutsch?",
+   "optionen": [
+    "die zweite Straße rechts nehmen",
+    "geradeaus gehen",
+    "links abbiegen",
+    "aus dem Parkplatz hinausgehen"
+   ],
+   "antwort": "die zweite Straße rechts nehmen",
+   "erklaerung": "take the second right = die zweite Straße rechts nehmen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „die zweite Straße rechts nehmen“ auf Englisch?",
+   "antwort": [
+    "take the second right"
+   ],
+   "erklaerung": "die zweite Straße rechts nehmen = take the second right",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „take the second left“ auf Deutsch?",
+   "optionen": [
+    "die zweite Straße links nehmen",
+    "den Lauriston Place entlanggehen",
+    "bis zum Kino gehen",
+    "dieser Straße folgen"
+   ],
+   "antwort": "die zweite Straße links nehmen",
+   "erklaerung": "take the second left = die zweite Straße links nehmen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „die zweite Straße links nehmen“ auf Englisch?",
+   "antwort": [
+    "take the second left"
+   ],
+   "erklaerung": "die zweite Straße links nehmen = take the second left",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „take the first right“ auf Deutsch?",
+   "optionen": [
+    "die erste Straße rechts nehmen",
+    "aus dem Parkplatz hinausgehen",
+    "die Brücke überqueren",
+    "vorbeigehen"
+   ],
+   "antwort": "die erste Straße rechts nehmen",
+   "erklaerung": "take the first right = die erste Straße rechts nehmen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „die erste Straße rechts nehmen“ auf Englisch?",
+   "antwort": [
+    "take the first right"
+   ],
+   "erklaerung": "die erste Straße rechts nehmen = take the first right",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „go past the traffic lights“ auf Deutsch?",
+   "optionen": [
+    "an der Ampel vorbeigehen",
+    "geradeaus gehen",
+    "geradeaus weitergehen",
+    "die erste Straße rechts nehmen"
+   ],
+   "antwort": "an der Ampel vorbeigehen",
+   "erklaerung": "go past the traffic lights = an der Ampel vorbeigehen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „an der Ampel vorbeigehen“ auf Englisch?",
+   "antwort": [
+    "go past the traffic lights"
+   ],
+   "erklaerung": "an der Ampel vorbeigehen = go past the traffic lights",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „go past“ auf Deutsch?",
+   "optionen": [
+    "vorbeigehen",
+    "bis zur Ampel gehen",
+    "an der Ampel vorbeigehen",
+    "rechts abbiegen"
+   ],
+   "antwort": "vorbeigehen",
+   "erklaerung": "go past = vorbeigehen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „vorbeigehen“ auf Englisch?",
+   "antwort": [
+    "go past"
+   ],
+   "erklaerung": "vorbeigehen = go past",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „cross the street“ auf Deutsch?",
+   "optionen": [
+    "die Straße überqueren",
+    "rechts abbiegen",
+    "aus dem Parkplatz hinausgehen",
+    "links abbiegen"
+   ],
+   "antwort": "die Straße überqueren",
+   "erklaerung": "cross the street = die Straße überqueren",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „die Straße überqueren“ auf Englisch?",
+   "antwort": [
+    "cross the street"
+   ],
+   "erklaerung": "die Straße überqueren = cross the street",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „cross the bridge“ auf Deutsch?",
+   "optionen": [
+    "die Brücke überqueren",
+    "die zweite Straße rechts nehmen",
+    "vorbeigehen",
+    "durch den Park gehen"
+   ],
+   "antwort": "die Brücke überqueren",
+   "erklaerung": "cross the bridge = die Brücke überqueren",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „die Brücke überqueren“ auf Englisch?",
+   "antwort": [
+    "cross the bridge"
+   ],
+   "erklaerung": "die Brücke überqueren = cross the bridge",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „go through the park“ auf Deutsch?",
+   "optionen": [
+    "durch den Park gehen",
+    "rechts abbiegen",
+    "den Lauriston Place entlanggehen",
+    "bis zum Kino gehen"
+   ],
+   "antwort": "durch den Park gehen",
+   "erklaerung": "go through the park = durch den Park gehen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „durch den Park gehen“ auf Englisch?",
+   "antwort": [
+    "go through the park"
+   ],
+   "erklaerung": "durch den Park gehen = go through the park",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „go as far as the cinema“ auf Deutsch?",
+   "optionen": [
+    "bis zum Kino gehen",
+    "bis zur Ampel gehen",
+    "geradeaus weitergehen",
+    "vorbeigehen"
+   ],
+   "antwort": "bis zum Kino gehen",
+   "erklaerung": "go as far as the cinema = bis zum Kino gehen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „bis zum Kino gehen“ auf Englisch?",
+   "antwort": [
+    "go as far as the cinema"
+   ],
+   "erklaerung": "bis zum Kino gehen = go as far as the cinema",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „follow this road“ auf Deutsch?",
+   "optionen": [
+    "dieser Straße folgen",
+    "geradeaus weitergehen",
+    "geradeaus gehen",
+    "bis zum Kino gehen"
+   ],
+   "antwort": "dieser Straße folgen",
+   "erklaerung": "follow this road = dieser Straße folgen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „dieser Straße folgen“ auf Englisch?",
+   "antwort": [
+    "follow this road"
+   ],
+   "erklaerung": "dieser Straße folgen = follow this road",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „walk along Lauriston Place“ auf Deutsch?",
+   "optionen": [
+    "den Lauriston Place entlanggehen",
+    "die zweite Straße rechts nehmen",
+    "rechts abbiegen",
+    "die Straße überqueren"
+   ],
+   "antwort": "den Lauriston Place entlanggehen",
+   "erklaerung": "walk along Lauriston Place = den Lauriston Place entlanggehen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „den Lauriston Place entlanggehen“ auf Englisch?",
+   "antwort": [
+    "walk along Lauriston Place"
+   ],
+   "erklaerung": "den Lauriston Place entlanggehen = walk along Lauriston Place",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „go to the traffic lights“ auf Deutsch?",
+   "optionen": [
+    "bis zur Ampel gehen",
+    "geradeaus weitergehen",
+    "die Brücke überqueren",
+    "durch den Park gehen"
+   ],
+   "antwort": "bis zur Ampel gehen",
+   "erklaerung": "go to the traffic lights = bis zur Ampel gehen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „bis zur Ampel gehen“ auf Englisch?",
+   "antwort": [
+    "go to the traffic lights"
+   ],
+   "erklaerung": "bis zur Ampel gehen = go to the traffic lights",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · EN → DE",
+   "frage": "Was heißt „go out of the car park“ auf Deutsch?",
+   "optionen": [
+    "aus dem Parkplatz hinausgehen",
+    "die Straße überqueren",
+    "links abbiegen",
+    "die Brücke überqueren"
+   ],
+   "antwort": "aus dem Parkplatz hinausgehen",
+   "erklaerung": "go out of the car park = aus dem Parkplatz hinausgehen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · DE → EN",
+   "frage": "Wie heißt „aus dem Parkplatz hinausgehen“ auf Englisch?",
+   "antwort": [
+    "go out of the car park"
+   ],
+   "erklaerung": "aus dem Parkplatz hinausgehen = go out of the car park",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · Wo? · EN → DE",
+   "frage": "Was heißt „opposite“ auf Deutsch?",
+   "optionen": [
+    "gegenüber",
+    "auf der rechten Seite",
+    "am Ende der Straße",
+    "dort drüben"
+   ],
+   "antwort": "gegenüber",
+   "erklaerung": "opposite = gegenüber",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Wo? · DE → EN",
+   "frage": "Wie heißt „gegenüber“ auf Englisch?",
+   "antwort": [
+    "opposite"
+   ],
+   "erklaerung": "gegenüber = opposite",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · Wo? · EN → DE",
+   "frage": "Was heißt „next to“ auf Deutsch?",
+   "optionen": [
+    "neben",
+    "um die Ecke",
+    "an der Ecke von",
+    "hinter"
+   ],
+   "antwort": "neben",
+   "erklaerung": "next to = neben",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Wo? · DE → EN",
+   "frage": "Wie heißt „neben“ auf Englisch?",
+   "antwort": [
+    "next to"
+   ],
+   "erklaerung": "neben = next to",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · Wo? · EN → DE",
+   "frage": "Was heißt „round the corner“ auf Deutsch?",
+   "optionen": [
+    "um die Ecke",
+    "auf der rechten Seite",
+    "am Ende der Straße",
+    "auf der linken Seite"
+   ],
+   "antwort": "um die Ecke",
+   "erklaerung": "round the corner = um die Ecke",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Wo? · DE → EN",
+   "frage": "Wie heißt „um die Ecke“ auf Englisch?",
+   "antwort": [
+    "round the corner"
+   ],
+   "erklaerung": "um die Ecke = round the corner",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · Wo? · EN → DE",
+   "frage": "Was heißt „as far as“ auf Deutsch?",
+   "optionen": [
+    "bis (zu)",
+    "dort drüben",
+    "auf der rechten Seite",
+    "auf der linken Seite"
+   ],
+   "antwort": "bis (zu)",
+   "erklaerung": "as far as = bis (zu)",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Wo? · DE → EN",
+   "frage": "Wie heißt „bis (zu)“ auf Englisch?",
+   "antwort": [
+    "as far as"
+   ],
+   "erklaerung": "bis (zu) = as far as",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · Wo? · EN → DE",
+   "frage": "Was heißt „on your left“ auf Deutsch?",
+   "optionen": [
+    "auf der linken Seite",
+    "hinter",
+    "gegenüber",
+    "an der Ecke von"
+   ],
+   "antwort": "auf der linken Seite",
+   "erklaerung": "on your left = auf der linken Seite",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Wo? · DE → EN",
+   "frage": "Wie heißt „auf der linken Seite“ auf Englisch?",
+   "antwort": [
+    "on your left"
+   ],
+   "erklaerung": "auf der linken Seite = on your left",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · Wo? · EN → DE",
+   "frage": "Was heißt „on your right“ auf Deutsch?",
+   "optionen": [
+    "auf der rechten Seite",
+    "am Ende der Straße",
+    "auf der linken Seite",
+    "nebenan"
+   ],
+   "antwort": "auf der rechten Seite",
+   "erklaerung": "on your right = auf der rechten Seite",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Wo? · DE → EN",
+   "frage": "Wie heißt „auf der rechten Seite“ auf Englisch?",
+   "antwort": [
+    "on your right"
+   ],
+   "erklaerung": "auf der rechten Seite = on your right",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · Wo? · EN → DE",
+   "frage": "Was heißt „in front of you“ auf Deutsch?",
+   "optionen": [
+    "vor dir",
+    "auf der linken Seite",
+    "auf der rechten Seite",
+    "bis (zu)"
+   ],
+   "antwort": "vor dir",
+   "erklaerung": "in front of you = vor dir",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Wo? · DE → EN",
+   "frage": "Wie heißt „vor dir“ auf Englisch?",
+   "antwort": [
+    "in front of you"
+   ],
+   "erklaerung": "vor dir = in front of you",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · Wo? · EN → DE",
+   "frage": "Was heißt „over there“ auf Deutsch?",
+   "optionen": [
+    "dort drüben",
+    "nebenan",
+    "am Ende der Straße",
+    "bis (zu)"
+   ],
+   "antwort": "dort drüben",
+   "erklaerung": "over there = dort drüben",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Wo? · DE → EN",
+   "frage": "Wie heißt „dort drüben“ auf Englisch?",
+   "antwort": [
+    "over there"
+   ],
+   "erklaerung": "dort drüben = over there",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · Wo? · EN → DE",
+   "frage": "Was heißt „next door“ auf Deutsch?",
+   "optionen": [
+    "nebenan",
+    "am Ende der Straße",
+    "bis (zu)",
+    "gegenüber"
+   ],
+   "antwort": "nebenan",
+   "erklaerung": "next door = nebenan",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Wo? · DE → EN",
+   "frage": "Wie heißt „nebenan“ auf Englisch?",
+   "antwort": [
+    "next door"
+   ],
+   "erklaerung": "nebenan = next door",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · Wo? · EN → DE",
+   "frage": "Was heißt „at the end of the street“ auf Deutsch?",
+   "optionen": [
+    "am Ende der Straße",
+    "vor dir",
+    "auf der linken Seite",
+    "gegenüber"
+   ],
+   "antwort": "am Ende der Straße",
+   "erklaerung": "at the end of the street = am Ende der Straße",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Wo? · DE → EN",
+   "frage": "Wie heißt „am Ende der Straße“ auf Englisch?",
+   "antwort": [
+    "at the end of the street"
+   ],
+   "erklaerung": "am Ende der Straße = at the end of the street",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · Wo? · EN → DE",
+   "frage": "Was heißt „behind“ auf Deutsch?",
+   "optionen": [
+    "hinter",
+    "gegenüber",
+    "bis (zu)",
+    "dort drüben"
+   ],
+   "antwort": "hinter",
+   "erklaerung": "behind = hinter",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Wo? · DE → EN",
+   "frage": "Wie heißt „hinter“ auf Englisch?",
+   "antwort": [
+    "behind"
+   ],
+   "erklaerung": "hinter = behind",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · Wo? · EN → DE",
+   "frage": "Was heißt „on the corner of“ auf Deutsch?",
+   "optionen": [
+    "an der Ecke von",
+    "hinter",
+    "vor dir",
+    "neben"
+   ],
+   "antwort": "an der Ecke von",
+   "erklaerung": "on the corner of = an der Ecke von",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Wo? · DE → EN",
+   "frage": "Wie heißt „an der Ecke von“ auf Englisch?",
+   "antwort": [
+    "on the corner of"
+   ],
+   "erklaerung": "an der Ecke von = on the corner of",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Directions",
+   "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+   "hoeren": "Go straight ahead.",
+   "optionen": [
+    "geradeaus gehen",
+    "die Straße überqueren",
+    "die zweite Straße rechts nehmen",
+    "durch den Park gehen"
+   ],
+   "antwort": "geradeaus gehen",
+   "erklaerung": "go straight ahead = geradeaus gehen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Directions",
+   "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+   "hoeren": "Go straight on.",
+   "optionen": [
+    "geradeaus weitergehen",
+    "den Lauriston Place entlanggehen",
+    "bis zur Ampel gehen",
+    "die erste Straße rechts nehmen"
+   ],
+   "antwort": "geradeaus weitergehen",
+   "erklaerung": "go straight on = geradeaus weitergehen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Directions",
+   "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+   "hoeren": "Turn left.",
+   "optionen": [
+    "links abbiegen",
+    "vorbeigehen",
+    "aus dem Parkplatz hinausgehen",
+    "geradeaus gehen"
+   ],
+   "antwort": "links abbiegen",
+   "erklaerung": "turn left = links abbiegen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Directions",
+   "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+   "hoeren": "Turn right.",
+   "optionen": [
+    "rechts abbiegen",
+    "durch den Park gehen",
+    "bis zum Kino gehen",
+    "an der Ampel vorbeigehen"
+   ],
+   "antwort": "rechts abbiegen",
+   "erklaerung": "turn right = rechts abbiegen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Directions",
+   "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+   "hoeren": "Take the second right.",
+   "optionen": [
+    "die zweite Straße rechts nehmen",
+    "bis zum Kino gehen",
+    "durch den Park gehen",
+    "an der Ampel vorbeigehen"
+   ],
+   "antwort": "die zweite Straße rechts nehmen",
+   "erklaerung": "take the second right = die zweite Straße rechts nehmen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Directions",
+   "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+   "hoeren": "Take the second left.",
+   "optionen": [
+    "die zweite Straße links nehmen",
+    "an der Ampel vorbeigehen",
+    "geradeaus gehen",
+    "dieser Straße folgen"
+   ],
+   "antwort": "die zweite Straße links nehmen",
+   "erklaerung": "take the second left = die zweite Straße links nehmen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Directions",
+   "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+   "hoeren": "Take the first right.",
+   "optionen": [
+    "die erste Straße rechts nehmen",
+    "die Brücke überqueren",
+    "bis zum Kino gehen",
+    "den Lauriston Place entlanggehen"
+   ],
+   "antwort": "die erste Straße rechts nehmen",
+   "erklaerung": "take the first right = die erste Straße rechts nehmen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Directions",
+   "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+   "hoeren": "Go past the traffic lights.",
+   "optionen": [
+    "an der Ampel vorbeigehen",
+    "links abbiegen",
+    "rechts abbiegen",
+    "vorbeigehen"
+   ],
+   "antwort": "an der Ampel vorbeigehen",
+   "erklaerung": "go past the traffic lights = an der Ampel vorbeigehen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Directions",
+   "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+   "hoeren": "Go past.",
+   "optionen": [
+    "vorbeigehen",
+    "die erste Straße rechts nehmen",
+    "die zweite Straße rechts nehmen",
+    "dieser Straße folgen"
+   ],
+   "antwort": "vorbeigehen",
+   "erklaerung": "go past = vorbeigehen",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Directions",
+   "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+   "hoeren": "Cross the street.",
+   "optionen": [
+    "die Straße überqueren",
+    "die erste Straße rechts nehmen",
+    "rechts abbiegen",
+    "an der Ampel vorbeigehen"
+   ],
+   "antwort": "die Straße überqueren",
+   "erklaerung": "cross the street = die Straße überqueren",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Directions",
+   "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+   "hoeren": "Cross the bridge.",
+   "optionen": [
+    "die Brücke überqueren",
+    "an der Ampel vorbeigehen",
+    "die zweite Straße rechts nehmen",
+    "dieser Straße folgen"
+   ],
+   "antwort": "die Brücke überqueren",
+   "erklaerung": "cross the bridge = die Brücke überqueren",
+   "sprache": "de-AT",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Directions",
+   "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+   "hoeren": "Opposite.",
+   "optionen": [
+    "gegenüber",
+    "auf der rechten Seite",
+    "um die Ecke",
+    "nebenan"
+   ],
+   "antwort": "gegenüber",
+   "erklaerung": "opposite = gegenüber",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Directions",
+   "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+   "hoeren": "Next to.",
+   "optionen": [
+    "neben",
+    "hinter",
+    "bis (zu)",
+    "auf der linken Seite"
+   ],
+   "antwort": "neben",
+   "erklaerung": "next to = neben",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Directions",
+   "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+   "hoeren": "Round the corner.",
+   "optionen": [
+    "um die Ecke",
+    "nebenan",
+    "dort drüben",
+    "gegenüber"
+   ],
+   "antwort": "um die Ecke",
+   "erklaerung": "round the corner = um die Ecke",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Directions",
+   "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+   "hoeren": "As far as.",
+   "optionen": [
+    "bis (zu)",
+    "hinter",
+    "um die Ecke",
+    "dort drüben"
+   ],
+   "antwort": "bis (zu)",
+   "erklaerung": "as far as = bis (zu)",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Listening · Directions",
+   "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+   "hoeren": "On your left.",
+   "optionen": [
+    "auf der linken Seite",
+    "gegenüber",
+    "bis (zu)",
+    "an der Ecke von"
+   ],
+   "antwort": "auf der linken Seite",
+   "erklaerung": "on your left = auf der linken Seite",
+   "sprache": "de-AT",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 5",
+   "frage": "„Excuse me? How do I get to the railway station?“\nCircle the correct answer:\n„The railway station? OK. Go ___ this road.“",
+   "optionen": [
+    "straight ahead",
+    "left"
+   ],
+   "antwort": "straight ahead",
+   "erklaerung": "Workbook Ex. 5.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 5",
+   "frage": "„Excuse me? How do I get to the railway station?“\nCircle the correct answer:\n„Go ___ the large supermarket on your left.“",
+   "optionen": [
+    "as far as",
+    "until"
+   ],
+   "antwort": "as far as",
+   "erklaerung": "Workbook Ex. 5.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 5",
+   "frage": "„Excuse me? How do I get to the railway station?“\nCircle the correct answer:\n„After the supermarket, ___ the second right.“",
+   "optionen": [
+    "take",
+    "go"
+   ],
+   "antwort": "take",
+   "erklaerung": "Workbook Ex. 5.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 5",
+   "frage": "„Excuse me? How do I get to the railway station?“\nCircle the correct answer:\n„After about 20 metres, turn ___ again.“",
+   "optionen": [
+    "right",
+    "ahead"
+   ],
+   "antwort": "right",
+   "erklaerung": "Workbook Ex. 5.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 5",
+   "frage": "„Excuse me? How do I get to the railway station?“\nCircle the correct answer:\n„Go ___ the post office.“",
+   "optionen": [
+    "past",
+    "down"
+   ],
+   "antwort": "past",
+   "erklaerung": "Workbook Ex. 5.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 5",
+   "frage": "„Excuse me? How do I get to the railway station?“\nCircle the correct answer:\n„Turn ___ at the Station Hotel and there, in front of you, is the railway station.“",
+   "optionen": [
+    "right",
+    "on"
+   ],
+   "antwort": "right",
+   "erklaerung": "Workbook Ex. 5.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Ex. 6",
+   "frage": "Word bank: right · straight · ahead · Cross\nSchreib das passende Wort in die Lücke:\n„Excuse me, where's the nearest bank? – _____ the street and go as far as the cinema.“",
+   "antwort": [
+    "Cross"
+   ],
+   "erklaerung": "Excuse me, where's the nearest bank? – Cross the street and go as far as the cinema.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · Ex. 6",
+   "frage": "Welches Wort passt in die Lücke?\n„Excuse me, where's the nearest bank? – Cross the street and go as _____ as the cinema. The bank is next door.“",
+   "optionen": [
+    "far",
+    "take",
+    "second",
+    "opposite"
+   ],
+   "antwort": "far",
+   "erklaerung": "Excuse me, where's the nearest bank? – Cross the street and go as far as the cinema. The bank is next door.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Ex. 6",
+   "frage": "Word bank: ahead · far · straight · cross\nSchreib das passende Wort in die Lücke:\n„Excuse me, where's the railway station? – Go _____ ahead and take the second right.“",
+   "antwort": [
+    "straight"
+   ],
+   "erklaerung": "Excuse me, where's the railway station? – Go straight ahead and take the second right.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · Ex. 6",
+   "frage": "Welches Wort passt in die Lücke?\n„Excuse me, where's the railway station? – Go straight ahead and take the _____ right.“",
+   "optionen": [
+    "second",
+    "far",
+    "cross",
+    "opposite"
+   ],
+   "antwort": "second",
+   "erklaerung": "Excuse me, where's the railway station? – Go straight ahead and take the second right.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Ex. 6",
+   "frage": "Word bank: opposite · Turn · take · far\nSchreib das passende Wort in die Lücke:\n„Excuse me, where's the nearest post office? – _____ left, go as far as the cinema and turn right.“",
+   "antwort": [
+    "Turn"
+   ],
+   "erklaerung": "Excuse me, where's the nearest post office? – Turn left, go as far as the cinema and turn right.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · Ex. 6",
+   "frage": "Welches Wort passt in die Lücke?\n„Excuse me, where's the nearest post office? – Turn left, go as far as the cinema and turn _____.“",
+   "optionen": [
+    "right",
+    "ahead",
+    "cross",
+    "take"
+   ],
+   "antwort": "right",
+   "erklaerung": "Excuse me, where's the nearest post office? – Turn left, go as far as the cinema and turn right.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Ex. 6",
+   "frage": "Word bank: second · cross · ahead · straight\nSchreib das passende Wort in die Lücke:\n„Excuse me, where's the Chelsea Hotel? – Go straight _____. Go past the shopping centre and take the first right.“",
+   "antwort": [
+    "ahead"
+   ],
+   "erklaerung": "Excuse me, where's the Chelsea Hotel? – Go straight ahead. Go past the shopping centre and take the first right.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Directions · Ex. 6",
+   "frage": "Welches Wort passt in die Lücke?\n„Excuse me, where's the Chelsea Hotel? – Go straight ahead. Go past the shopping centre and _____ the first right.“",
+   "optionen": [
+    "take",
+    "turn",
+    "opposite",
+    "far"
+   ],
+   "antwort": "take",
+   "erklaerung": "Excuse me, where's the Chelsea Hotel? – Go straight ahead. Go past the shopping centre and take the first right.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Ex. 6",
+   "frage": "Word bank: cross · take · opposite · far\nSchreib das passende Wort in die Lücke:\n„Excuse me, where's the tourist office? – It's right over there _____ the church.“",
+   "antwort": [
+    "opposite"
+   ],
+   "erklaerung": "Excuse me, where's the tourist office? – It's right over there opposite the church.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Satzbau",
+   "frage": "Put the words in the correct order:\nstraight / go / ahead.",
+   "antwort": [
+    "Go straight ahead."
+   ],
+   "erklaerung": "Go straight ahead.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Satzbau",
+   "frage": "Put the words in the correct order:\nthe / left. / take / second",
+   "antwort": [
+    "Take the second left."
+   ],
+   "erklaerung": "Take the second left.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Satzbau",
+   "frage": "Put the words in the correct order:\npast / right. / the / go / turn / park / and",
+   "antwort": [
+    "Go past the park and turn right."
+   ],
+   "erklaerung": "Go past the park and turn right.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Satzbau",
+   "frage": "Put the words in the correct order:\nthe / left. / cinema / on / the / is",
+   "antwort": [
+    "The cinema is on the left."
+   ],
+   "erklaerung": "The cinema is on the left.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Satzbau",
+   "frage": "Put the words in the correct order:\nthere. / bank / the / is / over",
+   "antwort": [
+    "The bank is over there."
+   ],
+   "erklaerung": "The bank is over there.",
+   "sprache": "en-GB",
+   "stoff": 2,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Satzbau",
+   "frage": "Put the words in the correct order:\nthe / as / as / post / go / office. / far",
+   "antwort": [
+    "Go as far as the post office."
+   ],
+   "erklaerung": "Go as far as the post office.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Satzbau",
+   "frage": "Put the words in the correct order:\ntourist / right / the / office. / turn / at",
+   "antwort": [
+    "Turn right at the tourist office."
+   ],
+   "erklaerung": "Turn right at the tourist office.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Directions · Satzbau",
+   "frage": "Put the words in the correct order:\nbridge / river. / cross / the / over / the",
+   "antwort": [
+    "Cross the bridge over the river."
+   ],
+   "erklaerung": "Cross the bridge over the river.",
+   "sprache": "en-GB",
+   "stoff": 1,
+   "markiert": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14A",
+   "frage": "Was kommt als Nächstes?\n„Man: Excuse me, I'm looking for a bank.“",
+   "optionen": [
+    "Woman: A bank? OK, so go to the shopping centre …",
+    "Man: Thank you.",
+    "Woman: Yes, and the bank's just round the corner from there."
+   ],
+   "antwort": "Woman: A bank? OK, so go to the shopping centre …",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 14A.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14A",
+   "frage": "Was kommt als Nächstes?\n„Woman: A bank? OK, so go to the shopping centre …“",
+   "optionen": [
+    "Man: Where's that?",
+    "Woman: Just follow this road. It's on your left. At the shopping centre turn right …",
+    "Man: OK, so right at the shopping centre."
+   ],
+   "antwort": "Man: Where's that?",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 14A.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14A",
+   "frage": "Was kommt als Nächstes?\n„Man: Where's that?“",
+   "optionen": [
+    "Woman: Just follow this road. It's on your left. At the shopping centre turn right …",
+    "Man: OK, so right at the shopping centre.",
+    "Woman: Yes, and the bank's just round the corner from there."
+   ],
+   "antwort": "Woman: Just follow this road. It's on your left. At the shopping centre turn right …",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 14A.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14A",
+   "frage": "Was kommt als Nächstes?\n„Woman: Just follow this road. It's on your left. At the shopping centre turn right …“",
+   "optionen": [
+    "Man: OK, so right at the shopping centre.",
+    "Man: Excuse me, I'm looking for a bank.",
+    "Woman: Yes, and the bank's just round the corner from there."
+   ],
+   "antwort": "Man: OK, so right at the shopping centre.",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 14A.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14A",
+   "frage": "Was kommt als Nächstes?\n„Man: OK, so right at the shopping centre.“",
+   "optionen": [
+    "Woman: Yes, and the bank's just round the corner from there.",
+    "Woman: A bank? OK, so go to the shopping centre …",
+    "Woman: Just follow this road. It's on your left. At the shopping centre turn right …"
+   ],
+   "antwort": "Woman: Yes, and the bank's just round the corner from there.",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 14A.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14A",
+   "frage": "Was kommt als Nächstes?\n„Woman: Yes, and the bank's just round the corner from there.“",
+   "optionen": [
+    "Man: Thank you.",
+    "Man: Excuse me, I'm looking for a bank.",
+    "Woman: Just follow this road. It's on your left. At the shopping centre turn right …"
+   ],
+   "antwort": "Man: Thank you.",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 14A.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14A",
+   "frage": "Was kommt als Nächstes?\n„Man: Thank you.“",
+   "optionen": [
+    "Woman: You're welcome.",
+    "Man: Excuse me, I'm looking for a bank.",
+    "Woman: Just follow this road. It's on your left. At the shopping centre turn right …"
+   ],
+   "antwort": "Woman: You're welcome.",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 14A.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14B",
+   "frage": "Was kommt als Nächstes?\n„Man: Excuse me, can you tell me the way to the post office?“",
+   "optionen": [
+    "Woman: The post office? There's one in Maple Road.",
+    "Man: Maple Road? How do I get there?",
+    "Man: Thank you."
+   ],
+   "antwort": "Woman: The post office? There's one in Maple Road.",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 14B.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14B",
+   "frage": "Was kommt als Nächstes?\n„Woman: The post office? There's one in Maple Road.“",
+   "optionen": [
+    "Man: Maple Road? How do I get there?",
+    "Man: Yes …",
+    "Woman: Do you see the traffic lights up there?"
+   ],
+   "antwort": "Man: Maple Road? How do I get there?",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 14B.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14B",
+   "frage": "Was kommt als Nächstes?\n„Man: Maple Road? How do I get there?“",
+   "optionen": [
+    "Woman: Do you see the traffic lights up there?",
+    "Woman: Yes, and then you're in Maple Road. The post office is right in front of you.",
+    "Man: Excuse me, can you tell me the way to the post office?"
+   ],
+   "antwort": "Woman: Do you see the traffic lights up there?",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 14B.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14B",
+   "frage": "Was kommt als Nächstes?\n„Woman: Do you see the traffic lights up there?“",
+   "optionen": [
+    "Man: Yes …",
+    "Man: So that's right, straight ahead, then left.",
+    "Man: Maple Road? How do I get there?"
+   ],
+   "antwort": "Man: Yes …",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 14B.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14B",
+   "frage": "Was kommt als Nächstes?\n„Man: Yes …“",
+   "optionen": [
+    "Woman: Go to the traffic lights, turn right, go straight ahead and then turn left.",
+    "Man: Maple Road? How do I get there?",
+    "Man: Thank you."
+   ],
+   "antwort": "Woman: Go to the traffic lights, turn right, go straight ahead and then turn left.",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 14B.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14B",
+   "frage": "Was kommt als Nächstes?\n„Woman: Go to the traffic lights, turn right, go straight ahead and then turn left.“",
+   "optionen": [
+    "Man: So that's right, straight ahead, then left.",
+    "Man: Maple Road? How do I get there?",
+    "Man: Yes …"
+   ],
+   "antwort": "Man: So that's right, straight ahead, then left.",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 14B.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14B",
+   "frage": "Was kommt als Nächstes?\n„Man: So that's right, straight ahead, then left.“",
+   "optionen": [
+    "Woman: Yes, and then you're in Maple Road. The post office is right in front of you.",
+    "Man: Excuse me, can you tell me the way to the post office?",
+    "Man: Maple Road? How do I get there?"
+   ],
+   "antwort": "Woman: Yes, and then you're in Maple Road. The post office is right in front of you.",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 14B.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14B",
+   "frage": "Was kommt als Nächstes?\n„Woman: Yes, and then you're in Maple Road. The post office is right in front of you.“",
+   "optionen": [
+    "Man: Thank you.",
+    "Woman: Go to the traffic lights, turn right, go straight ahead and then turn left.",
+    "Man: So that's right, straight ahead, then left."
+   ],
+   "antwort": "Man: Thank you.",
+   "erklaerung": "Reihenfolge laut Workbook Ex. 14B.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14B",
+   "frage": "Dialog 14B: Wo ist das Postamt?",
+   "optionen": [
+    "in Maple Road",
+    "next to the church",
+    "behind the bank",
+    "at the traffic lights"
+   ],
+   "antwort": "in Maple Road",
+   "erklaerung": "There's one in Maple Road.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Dialogue · Ex. 14A",
+   "frage": "Dialog 14A: Wo ist die Bank?",
+   "optionen": [
+    "just round the corner from the shopping centre",
+    "opposite the church",
+    "next to the cinema",
+    "in Maple Road"
+   ],
+   "antwort": "just round the corner from the shopping centre",
+   "erklaerung": "The bank's just round the corner from there.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Edinburgh A",
+   "frage": "Edinburgh, Text A: Was kommt nach\n„Go out of the car park and turn right into Lauriston Place.“?",
+   "optionen": [
+    "Walk along Lauriston Place.",
+    "Go straight ahead.",
+    "At the end of Chambers Street, turn left into South Bridge."
+   ],
+   "antwort": "Walk along Lauriston Place.",
+   "erklaerung": "Reihenfolge laut Text A.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Edinburgh A",
+   "frage": "Edinburgh, Text A: Was kommt nach\n„Walk along Lauriston Place.“?",
+   "optionen": [
+    "Turn left into Forrest Road and then take the second right.",
+    "At the end of Chambers Street, turn left into South Bridge.",
+    "Go straight ahead."
+   ],
+   "antwort": "Turn left into Forrest Road and then take the second right.",
+   "erklaerung": "Reihenfolge laut Text A.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Edinburgh A",
+   "frage": "Edinburgh, Text A: Was kommt nach\n„Turn left into Forrest Road and then take the second right.“?",
+   "optionen": [
+    "At the end of Chambers Street, turn left into South Bridge.",
+    "Go out of the car park and turn right into Lauriston Place.",
+    "Go straight ahead."
+   ],
+   "antwort": "At the end of Chambers Street, turn left into South Bridge.",
+   "erklaerung": "Reihenfolge laut Text A.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Edinburgh A",
+   "frage": "Edinburgh, Text A: Was kommt nach\n„At the end of Chambers Street, turn left into South Bridge.“?",
+   "optionen": [
+    "Go straight ahead.",
+    "Go out of the car park and turn right into Lauriston Place.",
+    "Turn left into Forrest Road and then take the second right."
+   ],
+   "antwort": "Go straight ahead.",
+   "erklaerung": "Reihenfolge laut Text A.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Edinburgh B",
+   "frage": "Edinburgh, Text B: Where do you turn right at the end of Lauriston Place?",
+   "optionen": [
+    "into Potterow",
+    "into Forrest Road",
+    "into High Street"
+   ],
+   "antwort": "into Potterow",
+   "erklaerung": "Steht in Text B (Workbook S. 40).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Edinburgh B",
+   "frage": "Edinburgh, Text B: What do you cross in text B?",
+   "optionen": [
+    "Nicolson Street",
+    "the bridge",
+    "Princes Street"
+   ],
+   "antwort": "Nicolson Street",
+   "erklaerung": "Steht in Text B (Workbook S. 40).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Edinburgh B",
+   "frage": "Edinburgh, Text B: When you get to Pleasance, you …",
+   "optionen": [
+    "turn left",
+    "turn right",
+    "go back"
+   ],
+   "antwort": "turn left",
+   "erklaerung": "Steht in Text B (Workbook S. 40).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Edinburgh B",
+   "frage": "Edinburgh, Text B: What does High Street become?",
+   "optionen": [
+    "Canongate",
+    "Lauriston Place",
+    "Chambers Street"
+   ],
+   "antwort": "Canongate",
+   "erklaerung": "Steht in Text B (Workbook S. 40).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Edinburgh B",
+   "frage": "Edinburgh, Text B: What is on your left on Canongate?",
+   "optionen": [
+    "Canongate Kirk",
+    "the Scottish Parliament Building",
+    "the post office"
+   ],
+   "antwort": "Canongate Kirk",
+   "erklaerung": "Steht in Text B (Workbook S. 40).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "auswahl",
+   "art": "Reading · Edinburgh B",
+   "frage": "Edinburgh, Text B: What is on your right on Canongate?",
+   "optionen": [
+    "the Scottish Parliament Building",
+    "Canongate Kirk",
+    "the castle"
+   ],
+   "antwort": "the Scottish Parliament Building",
+   "erklaerung": "Steht in Text B (Workbook S. 40).",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Write a text message to a friend explaining the way from your home to the nearest supermarket.\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "Richtung (go straight ahead / turn left / turn right)",
+     "w": [
+      "straight (ahead|on)",
+      "turn (left|right)"
+     ]
+    },
+    {
+     "t": "take the first/second …",
+     "w": [
+      "take the (first|second|third)",
+      "go past",
+      "cross"
+     ]
+    },
+    {
+     "t": "Ort (opposite / next to / on your left/right / round the corner / in front of)",
+     "w": [
+      "opposite",
+      "next to",
+      "on (your|the) (left|right)",
+      "round the corner",
+      "in front of",
+      "as far as"
+     ]
+    },
+    {
+     "t": "Gruß / Freund ansprechen (Hi … / See you)",
+     "w": [
+      "\\bhi\\b",
+      "hello",
+      "see you",
+      "bye",
+      "love"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Hi Tom! To get to the nearest supermarket, go out of my house and turn left. Go straight ahead and take the second right. Go past the church and cross the street. It's opposite the bank. See you!",
+   "antwort": "Hi Tom! To get to the nearest supermarket, go out of my house and turn left. Go straight ahead and take the second right. Go past the church and cross the street. It's opposite the bank. See you!",
+   "erklaerung": "",
+   "stoff": 4,
+   "markiert": true,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Write a text message to a friend explaining the way from your home to your school.\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "Richtung (go straight ahead / turn left / turn right)",
+     "w": [
+      "straight (ahead|on)",
+      "turn (left|right)"
+     ]
+    },
+    {
+     "t": "take the first/second …",
+     "w": [
+      "take the (first|second|third)",
+      "go past",
+      "cross"
+     ]
+    },
+    {
+     "t": "Ort (opposite / next to / on your left/right / round the corner / in front of)",
+     "w": [
+      "opposite",
+      "next to",
+      "on (your|the) (left|right)",
+      "round the corner",
+      "in front of",
+      "as far as"
+     ]
+    },
+    {
+     "t": "Gruß / Freund ansprechen (Hi … / See you)",
+     "w": [
+      "\\bhi\\b",
+      "hello",
+      "see you",
+      "bye",
+      "love"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Hi Tom! To get to my school, go out of my house and turn left. Go straight ahead and take the second right. Go past the church and cross the street. It's opposite the bank. See you!",
+   "antwort": "Hi Tom! To get to my school, go out of my house and turn left. Go straight ahead and take the second right. Go past the church and cross the street. It's opposite the bank. See you!",
+   "erklaerung": "",
+   "stoff": 4,
+   "markiert": true,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Write a text message to a friend explaining the way from your home to the nearest bus stop.\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "Richtung (go straight ahead / turn left / turn right)",
+     "w": [
+      "straight (ahead|on)",
+      "turn (left|right)"
+     ]
+    },
+    {
+     "t": "take the first/second …",
+     "w": [
+      "take the (first|second|third)",
+      "go past",
+      "cross"
+     ]
+    },
+    {
+     "t": "Ort (opposite / next to / on your left/right / round the corner / in front of)",
+     "w": [
+      "opposite",
+      "next to",
+      "on (your|the) (left|right)",
+      "round the corner",
+      "in front of",
+      "as far as"
+     ]
+    },
+    {
+     "t": "Gruß / Freund ansprechen (Hi … / See you)",
+     "w": [
+      "\\bhi\\b",
+      "hello",
+      "see you",
+      "bye",
+      "love"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Hi Tom! To get to the nearest bus stop, go out of my house and turn left. Go straight ahead and take the second right. Go past the church and cross the street. It's opposite the bank. See you!",
+   "antwort": "Hi Tom! To get to the nearest bus stop, go out of my house and turn left. Go straight ahead and take the second right. Go past the church and cross the street. It's opposite the bank. See you!",
+   "erklaerung": "",
+   "stoff": 4,
+   "markiert": true,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Write a text message to a friend explaining the way from your home to the post office.\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "Richtung (go straight ahead / turn left / turn right)",
+     "w": [
+      "straight (ahead|on)",
+      "turn (left|right)"
+     ]
+    },
+    {
+     "t": "take the first/second …",
+     "w": [
+      "take the (first|second|third)",
+      "go past",
+      "cross"
+     ]
+    },
+    {
+     "t": "Ort (opposite / next to / on your left/right / round the corner / in front of)",
+     "w": [
+      "opposite",
+      "next to",
+      "on (your|the) (left|right)",
+      "round the corner",
+      "in front of",
+      "as far as"
+     ]
+    },
+    {
+     "t": "Gruß / Freund ansprechen (Hi … / See you)",
+     "w": [
+      "\\bhi\\b",
+      "hello",
+      "see you",
+      "bye",
+      "love"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Hi Tom! To get to the post office, go out of my house and turn left. Go straight ahead and take the second right. Go past the church and cross the street. It's opposite the bank. See you!",
+   "antwort": "Hi Tom! To get to the post office, go out of my house and turn left. Go straight ahead and take the second right. Go past the church and cross the street. It's opposite the bank. See you!",
+   "erklaerung": "",
+   "stoff": 4,
+   "markiert": true,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Look at the map of Edinburgh (Workbook S. 40). Write directions from the car park to the castle. (Use at least three direction phrases.)\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "turn left / right",
+     "w": [
+      "turn (left|right)"
+     ]
+    },
+    {
+     "t": "go straight ahead / walk along",
+     "w": [
+      "straight",
+      "walk along",
+      "follow"
+     ]
+    },
+    {
+     "t": "into … / at the end of …",
+     "w": [
+      "into",
+      "at the end of"
+     ]
+    },
+    {
+     "t": "Ziel (castle / in front of you / on your …)",
+     "w": [
+      "castle",
+      "in front of",
+      "on your"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Go out of the car park and turn right into Lauriston Place. Walk along Lauriston Place and turn left. Go straight ahead and the castle is in front of you.",
+   "antwort": "Go out of the car park and turn right into Lauriston Place. Walk along Lauriston Place and turn left. Go straight ahead and the castle is in front of you.",
+   "erklaerung": "",
+   "stoff": 4,
+   "markiert": true,
+   "sprache": "en-GB"
+  }
+ ],
+ "test": {
+  "titel": "Test: Wegbeschreibungen (alles)",
+  "fragen": [
+   {
+    "typ": "auswahl",
+    "art": "Asking the way · EN → DE",
+    "frage": "Was heißt „Maple Road? How do I get there?“ auf Deutsch?",
+    "optionen": [
+     "Maple Road? Wie komme ich dorthin?",
+     "Gern geschehen.",
+     "Kein Problem.",
+     "Danke."
+    ],
+    "antwort": "Maple Road? Wie komme ich dorthin?",
+    "erklaerung": "Maple Road? How do I get there? = Maple Road? Wie komme ich dorthin?",
+    "sprache": "de-AT",
+    "stoff": 0,
+    "markiert": false
+   },
+   {
+    "typ": "auswahl",
+    "art": "Asking the way · EN → DE",
+    "frage": "Was heißt „Thank you.“ auf Deutsch?",
+    "optionen": [
+     "Danke.",
+     "Gern geschehen.",
+     "Maple Road? Wie komme ich dorthin?",
+     "Es sind 20 Minuten zu Fuß."
+    ],
+    "antwort": "Danke.",
+    "erklaerung": "Thank you. = Danke.",
+    "sprache": "de-AT",
+    "stoff": 0,
+    "markiert": false
+   },
+   {
+    "typ": "eingabe",
+    "art": "Directions · DE → EN",
+    "frage": "Wie heißt „durch den Park gehen“ auf Englisch?",
+    "antwort": [
+     "go through the park"
+    ],
+    "erklaerung": "durch den Park gehen = go through the park",
+    "sprache": "en-GB",
+    "stoff": 1,
+    "markiert": true
+   },
+   {
+    "typ": "auswahl",
+    "art": "Directions · Ex. 6",
+    "frage": "Welches Wort passt in die Lücke?\n„Excuse me, where's the nearest post office? – Turn left, go as far as the cinema and turn _____.“",
+    "optionen": [
+     "right",
+     "ahead",
+     "cross",
+     "take"
+    ],
+    "antwort": "right",
+    "erklaerung": "Excuse me, where's the nearest post office? – Turn left, go as far as the cinema and turn right.",
+    "sprache": "en-GB",
+    "stoff": 1,
+    "markiert": true
+   },
+   {
+    "typ": "auswahl",
+    "art": "Listening · Directions",
+    "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+    "hoeren": "Take the second right.",
+    "optionen": [
+     "die zweite Straße rechts nehmen",
+     "bis zum Kino gehen",
+     "durch den Park gehen",
+     "an der Ampel vorbeigehen"
+    ],
+    "antwort": "die zweite Straße rechts nehmen",
+    "erklaerung": "take the second right = die zweite Straße rechts nehmen",
+    "sprache": "de-AT",
+    "stoff": 1,
+    "markiert": true
+   },
+   {
+    "typ": "eingabe",
+    "art": "Directions · DE → EN",
+    "frage": "Wie heißt „links abbiegen“ auf Englisch?",
+    "antwort": [
+     "turn left"
+    ],
+    "erklaerung": "links abbiegen = turn left",
+    "sprache": "en-GB",
+    "stoff": 1,
+    "markiert": true
+   },
+   {
+    "typ": "auswahl",
+    "art": "Directions · EN → DE",
+    "frage": "Was heißt „go out of the car park“ auf Deutsch?",
+    "optionen": [
+     "aus dem Parkplatz hinausgehen",
+     "die Straße überqueren",
+     "links abbiegen",
+     "die Brücke überqueren"
+    ],
+    "antwort": "aus dem Parkplatz hinausgehen",
+    "erklaerung": "go out of the car park = aus dem Parkplatz hinausgehen",
+    "sprache": "de-AT",
+    "stoff": 1,
+    "markiert": true
+   },
+   {
+    "typ": "auswahl",
+    "art": "Directions · Wo? · EN → DE",
+    "frage": "Was heißt „in front of you“ auf Deutsch?",
+    "optionen": [
+     "vor dir",
+     "auf der linken Seite",
+     "auf der rechten Seite",
+     "bis (zu)"
+    ],
+    "antwort": "vor dir",
+    "erklaerung": "in front of you = vor dir",
+    "sprache": "de-AT",
+    "stoff": 2,
+    "markiert": true
+   },
+   {
+    "typ": "auswahl",
+    "art": "Listening · Directions",
+    "frage": "🎧 Hör zu: Was bedeutet die Anweisung?",
+    "hoeren": "Next to.",
+    "optionen": [
+     "neben",
+     "hinter",
+     "bis (zu)",
+     "auf der linken Seite"
+    ],
+    "antwort": "neben",
+    "erklaerung": "next to = neben",
+    "sprache": "de-AT",
+    "stoff": 2,
+    "markiert": true
+   },
+   {
+    "typ": "auswahl",
+    "art": "Directions · Wo? · EN → DE",
+    "frage": "Was heißt „on your right“ auf Deutsch?",
+    "optionen": [
+     "auf der rechten Seite",
+     "am Ende der Straße",
+     "auf der linken Seite",
+     "nebenan"
+    ],
+    "antwort": "auf der rechten Seite",
+    "erklaerung": "on your right = auf der rechten Seite",
+    "sprache": "de-AT",
+    "stoff": 2,
+    "markiert": true
+   },
+   {
+    "typ": "auswahl",
+    "art": "Dialogue · Ex. 14B",
+    "frage": "Was kommt als Nächstes?\n„Man: Maple Road? How do I get there?“",
+    "optionen": [
+     "Woman: Do you see the traffic lights up there?",
+     "Woman: Yes, and then you're in Maple Road. The post office is right in front of you.",
+     "Man: Excuse me, can you tell me the way to the post office?"
+    ],
+    "antwort": "Woman: Do you see the traffic lights up there?",
+    "erklaerung": "Reihenfolge laut Workbook Ex. 14B.",
+    "sprache": "en-GB",
+    "stoff": 3,
+    "markiert": false
+   },
+   {
+    "typ": "auswahl",
+    "art": "Reading · Edinburgh A",
+    "frage": "Edinburgh, Text A: Was kommt nach\n„At the end of Chambers Street, turn left into South Bridge.“?",
+    "optionen": [
+     "Go straight ahead.",
+     "Go out of the car park and turn right into Lauriston Place.",
+     "Turn left into Forrest Road and then take the second right."
+    ],
+    "antwort": "Go straight ahead.",
+    "erklaerung": "Reihenfolge laut Text A.",
+    "sprache": "en-GB",
+    "stoff": 3,
+    "markiert": false
+   },
+   {
+    "typ": "auswahl",
+    "art": "Dialogue · Ex. 5",
+    "frage": "„Excuse me? How do I get to the railway station?“\nCircle the correct answer:\n„Go ___ the post office.“",
+    "optionen": [
+     "past",
+     "down"
+    ],
+    "antwort": "past",
+    "erklaerung": "Workbook Ex. 5.",
+    "sprache": "en-GB",
+    "stoff": 3,
+    "markiert": false
+   },
+   {
+    "typ": "offen",
+    "art": "Writing",
+    "frage": "Write a text message to a friend explaining the way from your home to the nearest supermarket.\n(Schreib auf Englisch.)",
+    "kern": [
+     {
+      "t": "Richtung (go straight ahead / turn left / turn right)",
+      "w": [
+       "straight (ahead|on)",
+       "turn (left|right)"
+      ]
+     },
+     {
+      "t": "take the first/second …",
+      "w": [
+       "take the (first|second|third)",
+       "go past",
+       "cross"
+      ]
+     },
+     {
+      "t": "Ort (opposite / next to / on your left/right / round the corner / in front of)",
+      "w": [
+       "opposite",
+       "next to",
+       "on (your|the) (left|right)",
+       "round the corner",
+       "in front of",
+       "as far as"
+      ]
+     },
+     {
+      "t": "Gruß / Freund ansprechen (Hi … / See you)",
+      "w": [
+       "\\bhi\\b",
+       "hello",
+       "see you",
+       "bye",
+       "love"
+      ]
+     }
+    ],
+    "mindest": 3,
+    "muster": "Hi Tom! To get to the nearest supermarket, go out of my house and turn left. Go straight ahead and take the second right. Go past the church and cross the street. It's opposite the bank. See you!",
+    "antwort": "Hi Tom! To get to the nearest supermarket, go out of my house and turn left. Go straight ahead and take the second right. Go past the church and cross the street. It's opposite the bank. See you!",
+    "erklaerung": "",
+    "stoff": 4,
+    "markiert": true,
+    "sprache": "en-GB"
+   }
+  ]
+ },
+ "wissen": [
+  {
+   "titel": "Wege 1 · Nach dem Weg fragen",
+   "kurz": "Höflich fragen und danken",
+   "problem": "Workbook Ex. 12, 14 (Asking for and giving directions).",
+   "text": [
+    "Excuse me, how do I get to the railway station? – Entschuldigung, wie komme ich zum Bahnhof?",
+    "Excuse me, I'm trying to find the hospital. – Entschuldigung, ich versuche das Krankenhaus zu finden.",
+    "Excuse me, I'm looking for a bank. – Entschuldigung, ich suche eine Bank.",
+    "Excuse me, can you tell me the way to the post office? – Entschuldigung, können Sie mir den Weg zum Postamt sagen?",
+    "Excuse me, where's the nearest bank? – Entschuldigung, wo ist die nächste Bank?",
+    "Maple Road? How do I get there? – Maple Road? Wie komme ich dorthin?",
+    "Where's that? – Wo ist das?",
+    "Thank you. – Danke.",
+    "You're welcome. – Gern geschehen.",
+    "No problem. – Kein Problem.",
+    "That's easy. – Das ist einfach.",
+    "It's a 20-minute walk. – Es sind 20 Minuten zu Fuß."
+   ],
+   "schritte": [
+    "Immer mit „Excuse me“ beginnen.",
+    "Am Ende: Thank you. – You're welcome. / No problem."
+   ],
+   "fehler": [
+    "„Where is the nearest …?“ – nicht „next“."
+   ],
+   "merke": "Excuse me, how do I get to …?",
+   "stichworte": [
+    "Asking the way"
+   ],
+   "markiert": false
+  },
+  {
+   "titel": "Wege 2 · Richtungen",
+   "kurz": "So beschreibst du den Weg",
+   "problem": "Unit-Übersicht: „Phrases for giving directions“ (gelb unterstrichen). Bilder Workbook S. 38 und S. 44.",
+   "text": [
+    "go straight ahead – geradeaus gehen",
+    "go straight on – geradeaus weitergehen",
+    "turn left – links abbiegen",
+    "turn right – rechts abbiegen",
+    "take the second right – die zweite Straße rechts nehmen",
+    "take the second left – die zweite Straße links nehmen",
+    "take the first right – die erste Straße rechts nehmen",
+    "go past the traffic lights – an der Ampel vorbeigehen",
+    "go past – vorbeigehen",
+    "cross the street – die Straße überqueren",
+    "cross the bridge – die Brücke überqueren",
+    "go through the park – durch den Park gehen",
+    "go as far as the cinema – bis zum Kino gehen",
+    "follow this road – dieser Straße folgen",
+    "walk along Lauriston Place – den Lauriston Place entlanggehen",
+    "go to the traffic lights – bis zur Ampel gehen",
+    "go out of the car park – aus dem Parkplatz hinausgehen"
+   ],
+   "schritte": [
+    "Verb zuerst: Go … / Turn … / Take … / Cross …",
+    "Reihenfolge: then, after the …, at the end of …"
+   ],
+   "fehler": [
+    "take the second right = die zweite Straße rechts (nicht zweimal rechts abbiegen)."
+   ],
+   "merke": "Go straight ahead – turn left – take the second right.",
+   "stichworte": [
+    "Directions"
+   ],
+   "markiert": true
+  },
+  {
+   "titel": "Wege 3 · Wo ist es?",
+   "kurz": "Das Ziel beschreiben",
+   "problem": "Bilder Workbook S. 44: round the corner, as far as, opposite, next to (gelb unterstrichen).",
+   "text": [
+    "opposite – gegenüber",
+    "next to – neben",
+    "round the corner – um die Ecke",
+    "as far as – bis (zu)",
+    "on your left – auf der linken Seite",
+    "on your right – auf der rechten Seite",
+    "in front of you – vor dir",
+    "over there – dort drüben",
+    "next door – nebenan",
+    "at the end of the street – am Ende der Straße",
+    "behind – hinter",
+    "on the corner of – an der Ecke von"
+   ],
+   "schritte": [
+    "Am Schluss sagen, wo das Ziel ist: It's opposite the church. / It's on your left."
+   ],
+   "fehler": [
+    "as far as = bis (zu), nicht „so weit wie“ beim Weg."
+   ],
+   "merke": "It's on your left – opposite – next to – round the corner.",
+   "stichworte": [
+    "Wo?"
+   ],
+   "markiert": true
+  },
+  {
+   "titel": "Wege 4 · Wegbeschreibungen verstehen",
+   "kurz": "Dialoge und Edinburgh-Karte",
+   "problem": "Workbook Ex. 5, 6, 14 und Reading S. 40 (nicht unterstrichen).",
+   "text": [
+    "Ex. 5: Go straight ahead this road. Go as far as the large supermarket on your left. After the supermarket, take the second right. After about 20 metres, turn right again. Go past the post office, turn right at the Station Hotel and there, in front of you, is the railway station.",
+    "Ex. 14B: Do you see the traffic lights up there? Go to the traffic lights, turn right, go straight ahead and then turn left. Then you're in Maple Road. The post office is right in front of you.",
+    "Edinburgh A: Go out of the car park and turn right into Lauriston Place. Walk along Lauriston Place. Turn left into Forrest Road and then take the second right. At the end of Chambers Street, turn left into South Bridge. Go straight ahead."
+   ],
+   "schritte": [
+    "Beim Zuhören mitzeichnen: Pfeile für links/rechts/geradeaus."
+   ],
+   "fehler": [
+    "left und right verwechseln."
+   ],
+   "merke": "Mitzeichnen hilft.",
+   "stichworte": [
+    "Dialogue",
+    "Edinburgh"
+   ],
+   "markiert": false
+  },
+  {
+   "titel": "Wege 5 · Writing: text message",
+   "kurz": "Eine Nachricht mit Wegbeschreibung",
+   "problem": "Unit-Übersicht: „Writing a text message with directions“ (gelb unterstrichen).",
+   "text": [
+    "Aufgabe A: Schreib einem Freund eine Nachricht, wie man von deinem Zuhause zu einem Ort kommt: nearest supermarket, your school, nearest bus stop, post office, favourite shop, railway station.",
+    "Aufgabe B: Auf der Edinburgh-Karte vom car park zum Royal Museum of Scotland oder zur Castle."
+   ],
+   "schritte": [
+    "Begrüßung (Hi …!).",
+    "Start: Go out of my house and turn …",
+    "2–4 Schritte mit Richtungen.",
+    "Ziel: It's opposite / next to / on your left.",
+    "Gruß: See you!"
+   ],
+   "fehler": [
+    "Nur „turn left“ schreiben, ohne zu sagen, wo das Ziel ist."
+   ],
+   "merke": "Hi – Weg in Schritten – wo ist es – See you!",
+   "stichworte": [
+    "text message",
+    "Writing"
+   ],
+   "markiert": true
+  }
+ ],
+ "podcast": {
+  "titel": "Phrases für Wegbeschreibungen – Podcast",
+  "kurz": "Fünf kurze Folgen zum Weg beschreiben.",
+  "kapitel": [
+   {
+    "titel": "Folge 1 · Nach dem Weg fragen",
+    "text": "Hallo Valentin! In diesem Podcast geht es nur um Wegbeschreibungen.\nSo fragst du höflich: Excuse me, how do I get to the railway station? Oder: Excuse me, I'm looking for a bank. Oder: Excuse me, can you tell me the way to the post office?\nUnd zum Schluss: Thank you. Die Antwort ist: You're welcome, oder: No problem."
+   },
+   {
+    "titel": "Folge 2 · Richtungen",
+    "text": "Folge zwei: Richtungen. Das ist unterstrichen.\nGo straight ahead heißt geradeaus gehen. Turn left heißt links abbiegen, turn right rechts abbiegen.\nTake the second right heißt: Nimm die zweite Straße rechts.\nGo past heißt vorbeigehen, zum Beispiel: go past the traffic lights.\nCross the street heißt die Straße überqueren, cross the bridge die Brücke überqueren.\nGo through the park heißt durch den Park gehen. Und go as far as the cinema heißt: geh bis zum Kino."
+   },
+   {
+    "titel": "Folge 3 · Wo ist es?",
+    "text": "Folge drei: Wo ist das Ziel?\nopposite heißt gegenüber. next to heißt neben. round the corner heißt um die Ecke.\nIt's on your left heißt: Es ist auf der linken Seite. It's right in front of you: Es ist direkt vor dir.\nUnd over there heißt dort drüben."
+   },
+   {
+    "titel": "Folge 4 · Wegbeschreibungen verstehen",
+    "text": "Folge vier: ganze Wegbeschreibungen.\nHör dir das an: The railway station? OK. Go straight ahead this road. Go as far as the large supermarket on your left. After the supermarket, take the second right. After about twenty metres, turn right again. Go past the post office, turn right at the Station Hotel, and there, in front of you, is the railway station.\nTipp: Zeichne beim Zuhören Pfeile mit. Links, rechts, geradeaus."
+   },
+   {
+    "titel": "Folge 5 · Text message schreiben",
+    "text": "Letzte Folge: eine Textnachricht mit Wegbeschreibung. Unterstrichen!\nSo geht's: Hi Tom! Dann der Weg in Schritten: Go out of my house and turn left. Go straight ahead and take the second right. Go past the church. Dann sag, wo das Ziel ist: The supermarket is opposite the bank. Und zum Schluss: See you!"
+   }
+  ]
+ }
+}
