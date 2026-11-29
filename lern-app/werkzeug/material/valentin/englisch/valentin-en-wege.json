@@ -39,7 +39,7 @@
  "paket": "valentin-en-wege",
  "kapitel": "Phrases für Wegbeschreibungen",
  "datum": "2026-11-29",
- "quelle": "MORE! 2 Workbook Unit 5 (S. 38–45)",
+ "quelle": "MORE! 2 Workbook Unit 5 (S. 38–45) + Übungsblätter (Stadtplan, Prompt Cards)",
  "teststoff": {
   "termin": "2026-12-01",
   "titel": "Phrases für Wegbeschreibungen",
@@ -2479,6 +2479,411 @@
    "stoff": 4,
    "markiert": true,
    "sprache": "en-GB"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · True or False",
+   "frage": "Stadtplan „Asking for and giving directions“ (Arbeitsblatt):\n„The post office is between the travel's agent and the police station.“",
+   "optionen": [
+    "True",
+    "False"
+   ],
+   "antwort": "False",
+   "erklaerung": "Das Post Office ist neben dem Travel's agent – die Police Station liegt nicht daneben.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · True or False",
+   "frage": "Stadtplan „Asking for and giving directions“ (Arbeitsblatt):\n„The music shop is between the café and the toy shop.“",
+   "optionen": [
+    "True",
+    "False"
+   ],
+   "antwort": "True",
+   "erklaerung": "Auf der Karte: La Donna café – music shop – toy shop.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · True or False",
+   "frage": "Stadtplan „Asking for and giving directions“ (Arbeitsblatt):\n„The Italian restaurant is opposite the bus stop.“",
+   "optionen": [
+    "True",
+    "False"
+   ],
+   "antwort": "True",
+   "erklaerung": "Bus stop und Italian restaurant liegen sich an der Kensington St. gegenüber.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · True or False",
+   "frage": "Stadtplan „Asking for and giving directions“ (Arbeitsblatt):\n„The Red Star hotel is on Third Avenue.“",
+   "optionen": [
+    "True",
+    "False"
+   ],
+   "antwort": "False",
+   "erklaerung": "Das Hotel Red Star ist an der Fleet St. / Clark St., nicht an der Third Avenue.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · True or False",
+   "frage": "Stadtplan „Asking for and giving directions“ (Arbeitsblatt):\n„The park is on Parkhill Road.“",
+   "optionen": [
+    "True",
+    "False"
+   ],
+   "antwort": "True",
+   "erklaerung": "Der Park liegt an der Parkhill Rd.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · Look at the map",
+   "frage": "Was passt in die Lücke?\n„The Bookstore is _____ the History Museum and the supermarket.“",
+   "optionen": [
+    "between",
+    "opposite",
+    "next to",
+    "behind"
+   ],
+   "antwort": "between",
+   "erklaerung": "The Bookstore is between the History Museum and the supermarket.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · Look at the map",
+   "frage": "Was passt in die Lücke?\n„The Hospital is _____ the park.“",
+   "optionen": [
+    "opposite",
+    "between",
+    "behind",
+    "in front of"
+   ],
+   "antwort": "opposite",
+   "erklaerung": "The Hospital is opposite the park.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · Look at the map",
+   "frage": "Was passt in die Lücke?\n„The swimming pool is _____ the bakery.“",
+   "optionen": [
+    "next to",
+    "between",
+    "opposite",
+    "far from"
+   ],
+   "antwort": "next to",
+   "erklaerung": "The swimming pool is next to the bakery.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Map · Which place?",
+   "frage": "Stadtplan: Start beim roten Punkt (you are here).\n„Can you tell me the way to the ___?“ – „Sure! Go straight ahead and at the fire station turn left into Clark Street. Go along Clark Street and at the shopping mall turn right. Go past the bakery and the garage and then you'll see it. It's opposite the school and next to the garage.“\nWelcher Ort ist gemeint?",
+   "antwort": [
+    "bank",
+    "the bank",
+    "Bank"
+   ],
+   "erklaerung": "Die Bank liegt gegenüber der School und neben der Garage.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Map · Which place?",
+   "frage": "Stadtplan: Start beim roten Punkt (you are here).\n„Excuse me, is there a ___ around here?“ – „Yes, it's very close. Go straight ahead and at the fire station turn left. Go along the street, past the hotel and the parking lot and there you are. It's on your left, opposite the swimming pool.“\nWelcher Ort ist gemeint?",
+   "antwort": [
+    "market",
+    "the market",
+    "Market"
+   ],
+   "erklaerung": "Der Market liegt nach Hotel und Parking Lot, gegenüber dem Swimming pool.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · Complete the directions",
+   "frage": "Was passt in die Lücke?\n„Excuse me, where is the Hospital? – Go _____ ahead …“",
+   "optionen": [
+    "straight",
+    "right",
+    "past",
+    "along"
+   ],
+   "antwort": "straight",
+   "erklaerung": "Excuse me, where is the Hospital? – Go straight ahead …",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · Complete the directions",
+   "frage": "Was passt in die Lücke?\n„… The Hospital is _____ your left, opposite the park.“",
+   "optionen": [
+    "on",
+    "in",
+    "at",
+    "to"
+   ],
+   "antwort": "on",
+   "erklaerung": "… The Hospital is on your left, opposite the park.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · Complete the directions",
+   "frage": "Was passt in die Lücke?\n„… The Hospital is on your left, _____ the park.“",
+   "optionen": [
+    "opposite",
+    "between",
+    "behind",
+    "far"
+   ],
+   "antwort": "opposite",
+   "erklaerung": "… The Hospital is on your left, opposite the park.",
+   "sprache": "en-GB",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · Prompt Cards",
+   "frage": "Prompt Card B: An welcher Straße liegt das Art Café?",
+   "optionen": [
+    "Queens Road",
+    "York Road",
+    "Green Street",
+    "Bridge Road"
+   ],
+   "antwort": "Queens Road",
+   "erklaerung": "ART CAFE ist an der Queens Road eingezeichnet.",
+   "sprache": "de-AT",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · Prompt Cards",
+   "frage": "Prompt Card B: An welcher Straße liegt das Post Office?",
+   "optionen": [
+    "Green Street",
+    "Queens Road",
+    "York Road",
+    "Baker Street"
+   ],
+   "antwort": "Green Street",
+   "erklaerung": "POST OFFICE steht an der Green Street.",
+   "sprache": "de-AT",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · Prompt Cards",
+   "frage": "Prompt Card A: An welcher Straße liegt die Bank?",
+   "optionen": [
+    "Queens Road",
+    "Bridge Road",
+    "Green Street",
+    "York Road"
+   ],
+   "antwort": "Queens Road",
+   "erklaerung": "Die BANK liegt an der Queens Road.",
+   "sprache": "de-AT",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · Prompt Cards",
+   "frage": "Prompt Card A: An welcher Straße liegt der Supermarket?",
+   "optionen": [
+    "Bridge Road",
+    "Queens Road",
+    "York Road",
+    "Green Street"
+   ],
+   "antwort": "Bridge Road",
+   "erklaerung": "SUPERMARKET ist an der Bridge Road.",
+   "sprache": "de-AT",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · Prompt Cards",
+   "frage": "Prompt Card A: Nach welchen Orten fragst du deinen Partner?",
+   "optionen": [
+    "Art Café, Post Office, Tourist Information Office",
+    "Art Museum, Supermarket, Bank",
+    "Cinema, Car Park, Police Station",
+    "Station, Playground, Fountain"
+   ],
+   "antwort": "Art Café, Post Office, Tourist Information Office",
+   "erklaerung": "Card A: The Art Café · The Post Office · The Tourist Information Office.",
+   "sprache": "de-AT",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · Prompt Cards",
+   "frage": "Prompt Card B: Nach welchen Orten fragst du deinen Partner?",
+   "optionen": [
+    "Art Museum, Supermarket, Bank",
+    "Art Café, Post Office, Tourist Information Office",
+    "Cinema, Car Park, Police Station",
+    "Station, Playground, Fountain"
+   ],
+   "antwort": "Art Museum, Supermarket, Bank",
+   "erklaerung": "Card B: The Art Museum · Supermarket · The Bank.",
+   "sprache": "de-AT",
+   "stoff": 3,
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "offen",
+   "art": "Speaking · Asking the way",
+   "frage": "Prompt Card (Asking the way – using a map): Beschreib den Weg von „You are here“ zum Supermarket. Verwende mindestens drei Richtungs-Phrasen.\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "go straight (ahead)",
+     "w": [
+      "straight"
+     ]
+    },
+    {
+     "t": "turn / go left oder right",
+     "w": [
+      "(turn|go) (left|right)",
+      "\\b(left|right)\\b"
+     ]
+    },
+    {
+     "t": "roundabout / Bridge Road",
+     "w": [
+      "round ?about",
+      "bridge road"
+     ]
+    },
+    {
+     "t": "Ziel (it's … / on your … / opposite …)",
+     "w": [
+      "it'?s",
+      "on your",
+      "opposite",
+      "you are"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Go straight ahead to the roundabout. Go left at the roundabout, then go straight ahead and turn right into Bridge Road. Go straight ahead.",
+   "antwort": "Go straight ahead to the roundabout. Go left at the roundabout, then go straight ahead and turn right into Bridge Road. Go straight ahead.",
+   "erklaerung": "",
+   "stoff": 3,
+   "sprache": "en-GB",
+   "markiert": false,
+   "aus_uebung": true
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Brief an Tim (Valentins Übungstext): Tim fragt nach dem Weg von deinem Zuhause zur Schule. Schreib ihm den Weg in 4–6 Sätzen.\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "Anrede (Hi / Dear Tim)",
+     "w": [
+      "\\bhi\\b",
+      "dear",
+      "hello"
+     ]
+    },
+    {
+     "t": "turn left / right",
+     "w": [
+      "turn (left|right)"
+     ]
+    },
+    {
+     "t": "go straight ahead",
+     "w": [
+      "straight"
+     ]
+    },
+    {
+     "t": "go past / take the … right/left / round the corner",
+     "w": [
+      "past",
+      "take the",
+      "corner"
+     ]
+    },
+    {
+     "t": "Ziel (in front of / opposite / next to)",
+     "w": [
+      "in front of",
+      "opposite",
+      "next to",
+      "on your"
+     ]
+    }
+   ],
+   "mindest": 4,
+   "muster": "Hi Tim, in your last letter you asked me the way from my home to my school. I go out of my house and turn left. I go straight ahead to Thalia Street. I turn left, go past the supermarket and take the second right. Then I go round the corner. I go straight ahead and I am in front of my school.",
+   "antwort": "Hi Tim, in your last letter you asked me the way from my home to my school. I go out of my house and turn left. I go straight ahead to Thalia Street. I turn left, go past the supermarket and take the second right. Then I go round the corner. I go straight ahead and I am in front of my school.",
+   "erklaerung": "",
+   "stoff": 3,
+   "sprache": "en-GB",
+   "markiert": false,
+   "aus_uebung": true
   }
  ],
  "test": {

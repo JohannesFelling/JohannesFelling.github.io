@@ -1,0 +1,5073 @@
+{
+ "bereichstests": [
+  {
+   "titel": "Test: Regeln",
+   "stoff": [
+    0
+   ],
+   "n": 8
+  },
+  {
+   "titel": "Test: Exercise 1 – Tabelle",
+   "stoff": [
+    1
+   ],
+   "n": 12
+  },
+  {
+   "titel": "Test: Exercise 2 – Peter",
+   "stoff": [
+    2
+   ],
+   "n": 8
+  },
+  {
+   "titel": "Test: Exercise 3–6",
+   "stoff": [
+    3
+   ],
+   "n": 10
+  },
+  {
+   "titel": "Test: Exercise 7 – Übersetzen",
+   "stoff": [
+    4
+   ],
+   "n": 10
+  },
+  {
+   "titel": "Test: Exercise 8 – Lückentext",
+   "stoff": [
+    5
+   ],
+   "n": 10
+  },
+  {
+   "titel": "Test: Perfect English Grammar + AD002",
+   "stoff": [
+    6
+   ],
+   "n": 12
+  },
+  {
+   "titel": "Test: Klett Übungsblatt 10",
+   "stoff": [
+    7
+   ],
+   "n": 10
+  },
+  {
+   "titel": "Test: Lernwolf + levrai",
+   "stoff": [
+    8
+   ],
+   "n": 12
+  },
+  {
+   "titel": "Test: Stadtplan & Asking the way",
+   "stoff": [
+    9
+   ],
+   "n": 10
+  }
+ ],
+ "paket": "valentin-en-uebung",
+ "kapitel": "Übungsblätter für Schularbeit",
+ "datum": "2026-11-29",
+ "quelle": "Übungsblätter (Fotos 29.11.): Grammar Comparison of Adjectives Ex. 1–8 mit Lösungen, Perfect English Grammar, worksheets AD002, Klett Übungsblatt 10, Lernwolf, levrai 1+2, Liveworksheets-Stadtplan, Prompt Cards A/B",
+ "teststoff": {
+  "termin": "2026-12-01",
+  "titel": "Übungsblätter für Schularbeit",
+  "quelle": "Übungsblätter (Fotos 29.11.): Grammar Comparison of Adjectives Ex. 1–8 mit Lösungen, Perfect English Grammar, worksheets AD002, Klett Übungsblatt 10, Lernwolf, levrai 1+2, Liveworksheets-Stadtplan, Prompt Cards A/B",
+  "punkte": [
+   "Grammar-Blatt: Regeln zur Steigerung (Gebrauch, Bildung, unregelmäßige Adjektive)",
+   "Grammar Exercise 1: Steigerungstabelle (36 Adjektive)",
+   "Grammar Exercise 2: Peter-Text – Adjektive finden und steigern",
+   "Grammar Exercise 3–6: Tiere vergleichen, Superlative, positive – comparative – superlative",
+   "Grammar Exercise 7: Übersetzen (Deutsch → Englisch)",
+   "Grammar Exercise 8: Lückentext (cold, good, cheap, big, clean …)",
+   "Perfect English Grammar Ex. 1 + worksheets B1 AD002 (Comparison of Adjectives)",
+   "Klett Übungsblatt 10: Comparison of adjectives (Übung 1–4)",
+   "Lernwolf + levrai Arbeitsblatt 1 & 2: Steigern und Vergleichen",
+   "Asking for and giving directions: Stadtplan (Liveworksheets) + Prompt Cards A/B"
+  ],
+  "markiert": []
+ },
+ "fragen": [
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Gebrauch",
+   "frage": "Was bedeutet der markierte Teil?\n„John is as tall as Bill.“",
+   "optionen": [
+    "so groß wie",
+    "größer als",
+    "der größte",
+    "am kleinsten"
+   ],
+   "antwort": "so groß wie",
+   "erklaerung": "John is as tall as Bill. – Gleich → as … as.",
+   "sprache": "de-AT",
+   "stoff": 0
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Gebrauch",
+   "frage": "Was bedeutet der markierte Teil?\n„John is taller than Bill.“",
+   "optionen": [
+    "größer als",
+    "so groß wie",
+    "der größte"
+   ],
+   "antwort": "größer als",
+   "erklaerung": "John is taller than Bill. – Komparativ + than.",
+   "sprache": "de-AT",
+   "stoff": 0
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Gebrauch",
+   "frage": "Was bedeutet der markierte Teil?\n„John is the tallest boy in his class.“",
+   "optionen": [
+    "der größte",
+    "so groß wie",
+    "größer als"
+   ],
+   "antwort": "der größte",
+   "erklaerung": "John is the tallest boy in his class. – Superlativ mit the.",
+   "sprache": "de-AT",
+   "stoff": 0
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Bildung",
+   "frage": "Wie steigert man einsilbige Adjektive wie „tall“?",
+   "optionen": [
+    "mit -er / -est",
+    "mit more / most",
+    "gar nicht",
+    "mit -ier / -iest"
+   ],
+   "antwort": "mit -er / -est",
+   "erklaerung": "tall – taller – the tallest",
+   "sprache": "de-AT",
+   "stoff": 0
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Bildung",
+   "frage": "Wie steigert man mehrsilbige Adjektive wie „dangerous“?",
+   "optionen": [
+    "mit more / most",
+    "mit -er / -est",
+    "mit -ier / -iest",
+    "mit as / as"
+   ],
+   "antwort": "mit more / most",
+   "erklaerung": "dangerous – more dangerous – the most dangerous",
+   "sprache": "de-AT",
+   "stoff": 0
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Bildung",
+   "frage": "Was passiert bei „big“?",
+   "optionen": [
+    "der Endkonsonant wird verdoppelt: bigger, biggest",
+    "more big, most big",
+    "biger, bigest",
+    "bigier, bigiest"
+   ],
+   "antwort": "der Endkonsonant wird verdoppelt: bigger, biggest",
+   "erklaerung": "Kurzer, betonter Vokal + ein Konsonant → Verdopplung.",
+   "sprache": "de-AT",
+   "stoff": 0
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Bildung",
+   "frage": "Was passiert bei zweisilbigen Adjektiven auf -y wie „pretty“?",
+   "optionen": [
+    "y wird zu i: prettier, prettiest",
+    "more pretty, most pretty",
+    "prettyer, prettyest",
+    "prettier, most pretty"
+   ],
+   "antwort": "y wird zu i: prettier, prettiest",
+   "erklaerung": "pretty – prettier – prettiest; happy – happier – happiest",
+   "sprache": "de-AT",
+   "stoff": 0
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Bildung",
+   "frage": "Was passiert beim stummen -e wie bei „nice“?",
+   "optionen": [
+    "das -e entfällt: nicer, nicest",
+    "niceer, niceest",
+    "more nice, most nice",
+    "nicier, niciest"
+   ],
+   "antwort": "das -e entfällt: nicer, nicest",
+   "erklaerung": "Lernwolf Regel 1: stummes -e entfällt.",
+   "sprache": "de-AT",
+   "stoff": 0
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Bildung",
+   "frage": "Mit welchem Wort vergleichst du beim Komparativ?",
+   "optionen": [
+    "than",
+    "as",
+    "then",
+    "that"
+   ],
+   "antwort": "than",
+   "erklaerung": "taller than = größer als",
+   "sprache": "de-AT",
+   "stoff": 0
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Bildung",
+   "frage": "Welche Form folgt auf „than“, wenn nur ein Pronomen kommt?",
+   "optionen": [
+    "Objektform: me, you, him, her, us, them",
+    "Subjektform: I, he, she, we",
+    "gar keine",
+    "mein, dein, sein"
+   ],
+   "antwort": "Objektform: me, you, him, her, us, them",
+   "erklaerung": "Lernwolf Regel 5: He is taller than me.",
+   "sprache": "de-AT",
+   "stoff": 0
+  },
+  {
+   "typ": "auswahl",
+   "art": "Grammar · Bildung",
+   "frage": "Wie sagst du „so … wie“ auf Englisch?",
+   "optionen": [
+    "as … as",
+    "so … as",
+    "as … than",
+    "than … as"
+   ],
+   "antwort": "as … as",
+   "erklaerung": "John is as tall as Bill.",
+   "sprache": "de-AT",
+   "stoff": 0
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · unregelmäßig",
+   "frage": "Unregelmäßig: good (gut) – ? – best\nWie heißt der Komparativ?",
+   "antwort": [
+    "better"
+   ],
+   "erklaerung": "good (gut) – better – best",
+   "sprache": "en-GB",
+   "stoff": 0
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · unregelmäßig",
+   "frage": "Unregelmäßig: good (gut) – better – ?\nWie heißt der Superlativ?",
+   "antwort": [
+    "the best",
+    "best"
+   ],
+   "erklaerung": "good (gut) – better – best",
+   "sprache": "en-GB",
+   "stoff": 0
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · unregelmäßig",
+   "frage": "Unregelmäßig: bad (schlecht) – ? – worst\nWie heißt der Komparativ?",
+   "antwort": [
+    "worse"
+   ],
+   "erklaerung": "bad (schlecht) – worse – worst",
+   "sprache": "en-GB",
+   "stoff": 0
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · unregelmäßig",
+   "frage": "Unregelmäßig: bad (schlecht) – worse – ?\nWie heißt der Superlativ?",
+   "antwort": [
+    "the worst",
+    "worst"
+   ],
+   "erklaerung": "bad (schlecht) – worse – worst",
+   "sprache": "en-GB",
+   "stoff": 0
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · unregelmäßig",
+   "frage": "Unregelmäßig: many / much (viel) – ? – most\nWie heißt der Komparativ?",
+   "antwort": [
+    "more"
+   ],
+   "erklaerung": "many / much (viel) – more – most",
+   "sprache": "en-GB",
+   "stoff": 0
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · unregelmäßig",
+   "frage": "Unregelmäßig: many / much (viel) – more – ?\nWie heißt der Superlativ?",
+   "antwort": [
+    "the most",
+    "most"
+   ],
+   "erklaerung": "many / much (viel) – more – most",
+   "sprache": "en-GB",
+   "stoff": 0
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · unregelmäßig",
+   "frage": "Unregelmäßig: little (wenig) – ? – least\nWie heißt der Komparativ?",
+   "antwort": [
+    "less"
+   ],
+   "erklaerung": "little (wenig) – less – least",
+   "sprache": "en-GB",
+   "stoff": 0
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · unregelmäßig",
+   "frage": "Unregelmäßig: little (wenig) – less – ?\nWie heißt der Superlativ?",
+   "antwort": [
+    "the least",
+    "least"
+   ],
+   "erklaerung": "little (wenig) – less – least",
+   "sprache": "en-GB",
+   "stoff": 0
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · unregelmäßig",
+   "frage": "Unregelmäßig: little (klein) – ? – smallest\nWie heißt der Komparativ?",
+   "antwort": [
+    "smaller"
+   ],
+   "erklaerung": "little (klein) – smaller – smallest",
+   "sprache": "en-GB",
+   "stoff": 0
+  },
+  {
+   "typ": "eingabe",
+   "art": "Grammar · unregelmäßig",
+   "frage": "Unregelmäßig: little (klein) – smaller – ?\nWie heißt der Superlativ?",
+   "antwort": [
+    "the smallest",
+    "smallest"
+   ],
+   "erklaerung": "little (klein) – smaller – smallest",
+   "sprache": "en-GB",
+   "stoff": 0
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „small“?",
+   "optionen": [
+    "smaller",
+    "small",
+    "smallest",
+    "the smallest"
+   ],
+   "antwort": "smaller",
+   "erklaerung": "small – smaller – the smallest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „small“? (mit the)",
+   "antwort": [
+    "the smallest",
+    "smallest"
+   ],
+   "erklaerung": "small – smaller – the smallest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „beautiful“?",
+   "antwort": [
+    "more beautiful"
+   ],
+   "erklaerung": "beautiful – more beautiful – the most beautiful",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „beautiful“?",
+   "optionen": [
+    "the most beautiful",
+    "beautiful",
+    "more beautiful",
+    "beautifuler"
+   ],
+   "antwort": "the most beautiful",
+   "erklaerung": "beautiful – more beautiful – the most beautiful",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „dark“?",
+   "optionen": [
+    "darker",
+    "dark",
+    "darkest",
+    "the darkest"
+   ],
+   "antwort": "darker",
+   "erklaerung": "dark – darker – the darkest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „dark“? (mit the)",
+   "antwort": [
+    "the darkest",
+    "darkest"
+   ],
+   "erklaerung": "dark – darker – the darkest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „handsome“?",
+   "antwort": [
+    "more handsome"
+   ],
+   "erklaerung": "handsome – more handsome – the most handsome",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „handsome“?",
+   "optionen": [
+    "the most handsome",
+    "handsome",
+    "more handsome",
+    "handsomeer"
+   ],
+   "antwort": "the most handsome",
+   "erklaerung": "handsome – more handsome – the most handsome",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „healthy“?",
+   "optionen": [
+    "healthier",
+    "healthy",
+    "healthiest",
+    "the healthiest"
+   ],
+   "antwort": "healthier",
+   "erklaerung": "healthy – healthier – the healthiest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „healthy“? (mit the)",
+   "antwort": [
+    "the healthiest",
+    "healthiest"
+   ],
+   "erklaerung": "healthy – healthier – the healthiest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „careful“?",
+   "antwort": [
+    "more careful"
+   ],
+   "erklaerung": "careful – more careful – the most careful",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „careful“?",
+   "optionen": [
+    "the most careful",
+    "careful",
+    "more careful",
+    "carefuler"
+   ],
+   "antwort": "the most careful",
+   "erklaerung": "careful – more careful – the most careful",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „cool“?",
+   "optionen": [
+    "cooler",
+    "cool",
+    "coolest",
+    "the coolest"
+   ],
+   "antwort": "cooler",
+   "erklaerung": "cool – cooler – the coolest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „cool“? (mit the)",
+   "antwort": [
+    "the coolest",
+    "coolest"
+   ],
+   "erklaerung": "cool – cooler – the coolest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „interesting“?",
+   "antwort": [
+    "more interesting"
+   ],
+   "erklaerung": "interesting – more interesting – the most interesting",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „interesting“?",
+   "optionen": [
+    "the most interesting",
+    "interesting",
+    "more interesting",
+    "interestinger"
+   ],
+   "antwort": "the most interesting",
+   "erklaerung": "interesting – more interesting – the most interesting",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „fast“?",
+   "optionen": [
+    "faster",
+    "fast",
+    "fastest",
+    "the fastest"
+   ],
+   "antwort": "faster",
+   "erklaerung": "fast – faster – the fastest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „fast“? (mit the)",
+   "antwort": [
+    "the fastest",
+    "fastest"
+   ],
+   "erklaerung": "fast – faster – the fastest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „happy“?",
+   "antwort": [
+    "happier"
+   ],
+   "erklaerung": "happy – happier – the happiest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „happy“?",
+   "optionen": [
+    "the happiest",
+    "happy",
+    "happier",
+    "more happier"
+   ],
+   "antwort": "the happiest",
+   "erklaerung": "happy – happier – the happiest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „intelligent“?",
+   "optionen": [
+    "more intelligent",
+    "intelligent",
+    "most intelligent",
+    "the most intelligent"
+   ],
+   "antwort": "more intelligent",
+   "erklaerung": "intelligent – more intelligent – the most intelligent",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „intelligent“? (mit the)",
+   "antwort": [
+    "the most intelligent",
+    "most intelligent"
+   ],
+   "erklaerung": "intelligent – more intelligent – the most intelligent",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „short“?",
+   "antwort": [
+    "shorter"
+   ],
+   "erklaerung": "short – shorter – the shortest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „short“?",
+   "optionen": [
+    "the shortest",
+    "short",
+    "shorter",
+    "more shorter"
+   ],
+   "antwort": "the shortest",
+   "erklaerung": "short – shorter – the shortest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „stupid“?",
+   "optionen": [
+    "more stupid",
+    "stupid",
+    "most stupid",
+    "the most stupid"
+   ],
+   "antwort": "more stupid",
+   "erklaerung": "stupid – more stupid – the most stupid",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „stupid“? (mit the)",
+   "antwort": [
+    "the most stupid",
+    "most stupid"
+   ],
+   "erklaerung": "stupid – more stupid – the most stupid",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „silly“?",
+   "antwort": [
+    "sillier"
+   ],
+   "erklaerung": "silly – sillier – the silliest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „silly“?",
+   "optionen": [
+    "the silliest",
+    "silly",
+    "sillier",
+    "more sillier"
+   ],
+   "antwort": "the silliest",
+   "erklaerung": "silly – sillier – the silliest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „fit“?",
+   "optionen": [
+    "fitter",
+    "fit",
+    "fittest",
+    "the fittest"
+   ],
+   "antwort": "fitter",
+   "erklaerung": "fit – fitter – the fittest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „fit“? (mit the)",
+   "antwort": [
+    "the fittest",
+    "fittest"
+   ],
+   "erklaerung": "fit – fitter – the fittest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „expensive“?",
+   "antwort": [
+    "more expensive"
+   ],
+   "erklaerung": "expensive – more expensive – the most expensive",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „expensive“?",
+   "optionen": [
+    "the most expensive",
+    "expensive",
+    "more expensive",
+    "expensiveer"
+   ],
+   "antwort": "the most expensive",
+   "erklaerung": "expensive – more expensive – the most expensive",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „long“?",
+   "optionen": [
+    "longer",
+    "long",
+    "longest",
+    "the longest"
+   ],
+   "antwort": "longer",
+   "erklaerung": "long – longer – the longest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „long“? (mit the)",
+   "antwort": [
+    "the longest",
+    "longest"
+   ],
+   "erklaerung": "long – longer – the longest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „good“?",
+   "antwort": [
+    "better"
+   ],
+   "erklaerung": "good – better – the best",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „good“?",
+   "optionen": [
+    "the best",
+    "good",
+    "better",
+    "more better"
+   ],
+   "antwort": "the best",
+   "erklaerung": "good – better – the best",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „friendly“?",
+   "optionen": [
+    "friendlier",
+    "friendly",
+    "friendliest",
+    "the friendliest"
+   ],
+   "antwort": "friendlier",
+   "erklaerung": "friendly – friendlier – the friendliest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „friendly“? (mit the)",
+   "antwort": [
+    "the friendliest",
+    "friendliest"
+   ],
+   "erklaerung": "friendly – friendlier – the friendliest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „normal“?",
+   "antwort": [
+    "more normal"
+   ],
+   "erklaerung": "normal – more normal – the most normal",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „normal“?",
+   "optionen": [
+    "the most normal",
+    "normal",
+    "more normal",
+    "normaler"
+   ],
+   "antwort": "the most normal",
+   "erklaerung": "normal – more normal – the most normal",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „ordinary“?",
+   "optionen": [
+    "more ordinary",
+    "ordinary",
+    "most ordinary",
+    "the most ordinary"
+   ],
+   "antwort": "more ordinary",
+   "erklaerung": "ordinary – more ordinary – the most ordinary",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „ordinary“? (mit the)",
+   "antwort": [
+    "the most ordinary",
+    "most ordinary"
+   ],
+   "erklaerung": "ordinary – more ordinary – the most ordinary",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „fascinating“?",
+   "antwort": [
+    "more fascinating"
+   ],
+   "erklaerung": "fascinating – more fascinating – the most fascinating",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „fascinating“?",
+   "optionen": [
+    "the most fascinating",
+    "fascinating",
+    "more fascinating",
+    "fascinatinger"
+   ],
+   "antwort": "the most fascinating",
+   "erklaerung": "fascinating – more fascinating – the most fascinating",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „hungry“?",
+   "optionen": [
+    "hungrier",
+    "hungry",
+    "hungriest",
+    "the hungriest"
+   ],
+   "antwort": "hungrier",
+   "erklaerung": "hungry – hungrier – the hungriest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „hungry“? (mit the)",
+   "antwort": [
+    "the hungriest",
+    "hungriest"
+   ],
+   "erklaerung": "hungry – hungrier – the hungriest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „slim“?",
+   "antwort": [
+    "slimmer"
+   ],
+   "erklaerung": "slim – slimmer – the slimmest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „slim“?",
+   "optionen": [
+    "the slimmest",
+    "slim",
+    "slimmer",
+    "more slimmer"
+   ],
+   "antwort": "the slimmest",
+   "erklaerung": "slim – slimmer – the slimmest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „patient“?",
+   "optionen": [
+    "more patient",
+    "patient",
+    "most patient",
+    "the most patient"
+   ],
+   "antwort": "more patient",
+   "erklaerung": "patient – more patient – the most patient",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „patient“? (mit the)",
+   "antwort": [
+    "the most patient",
+    "most patient"
+   ],
+   "erklaerung": "patient – more patient – the most patient",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „inviting“?",
+   "antwort": [
+    "more inviting"
+   ],
+   "erklaerung": "inviting – more inviting – the most inviting",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „inviting“?",
+   "optionen": [
+    "the most inviting",
+    "inviting",
+    "more inviting",
+    "invitinger"
+   ],
+   "antwort": "the most inviting",
+   "erklaerung": "inviting – more inviting – the most inviting",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „easy“?",
+   "optionen": [
+    "easier",
+    "easy",
+    "easiest",
+    "the easiest"
+   ],
+   "antwort": "easier",
+   "erklaerung": "easy – easier – the easiest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „easy“? (mit the)",
+   "antwort": [
+    "the easiest",
+    "easiest"
+   ],
+   "erklaerung": "easy – easier – the easiest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „thin“?",
+   "antwort": [
+    "thinner"
+   ],
+   "erklaerung": "thin – thinner – the thinnest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „thin“?",
+   "optionen": [
+    "the thinnest",
+    "thin",
+    "thinner",
+    "more thinner"
+   ],
+   "antwort": "the thinnest",
+   "erklaerung": "thin – thinner – the thinnest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „boring“?",
+   "optionen": [
+    "more boring",
+    "boring",
+    "most boring",
+    "the most boring"
+   ],
+   "antwort": "more boring",
+   "erklaerung": "boring – more boring – the most boring",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „boring“? (mit the)",
+   "antwort": [
+    "the most boring",
+    "most boring"
+   ],
+   "erklaerung": "boring – more boring – the most boring",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „fat“?",
+   "antwort": [
+    "fatter"
+   ],
+   "erklaerung": "fat – fatter – the fattest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „fat“?",
+   "optionen": [
+    "the fattest",
+    "fat",
+    "fatter",
+    "more fatter"
+   ],
+   "antwort": "the fattest",
+   "erklaerung": "fat – fatter – the fattest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „bad“?",
+   "optionen": [
+    "worse",
+    "bad",
+    "worst",
+    "the worst"
+   ],
+   "antwort": "worse",
+   "erklaerung": "bad – worse – the worst",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „bad“? (mit the)",
+   "antwort": [
+    "the worst",
+    "worst"
+   ],
+   "erklaerung": "bad – worse – the worst",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „delicious“?",
+   "antwort": [
+    "more delicious"
+   ],
+   "erklaerung": "delicious – more delicious – the most delicious",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „delicious“?",
+   "optionen": [
+    "the most delicious",
+    "delicious",
+    "more delicious",
+    "deliciouser"
+   ],
+   "antwort": "the most delicious",
+   "erklaerung": "delicious – more delicious – the most delicious",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „awesome“?",
+   "optionen": [
+    "more awesome",
+    "awesome",
+    "most awesome",
+    "the most awesome"
+   ],
+   "antwort": "more awesome",
+   "erklaerung": "awesome – more awesome – the most awesome",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „awesome“? (mit the)",
+   "antwort": [
+    "the most awesome",
+    "most awesome"
+   ],
+   "erklaerung": "awesome – more awesome – the most awesome",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „enormous“?",
+   "antwort": [
+    "more enormous"
+   ],
+   "erklaerung": "enormous – more enormous – the most enormous",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „enormous“?",
+   "optionen": [
+    "the most enormous",
+    "enormous",
+    "more enormous",
+    "enormouser"
+   ],
+   "antwort": "the most enormous",
+   "erklaerung": "enormous – more enormous – the most enormous",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „early“?",
+   "optionen": [
+    "earlier",
+    "early",
+    "earliest",
+    "the earliest"
+   ],
+   "antwort": "earlier",
+   "erklaerung": "early – earlier – the earliest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „early“? (mit the)",
+   "antwort": [
+    "the earliest",
+    "earliest"
+   ],
+   "erklaerung": "early – earlier – the earliest",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 1 · Komparativ",
+   "frage": "Komparativ von „fabulous“?",
+   "antwort": [
+    "more fabulous"
+   ],
+   "erklaerung": "fabulous – more fabulous – the most fabulous",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 1 · Superlativ",
+   "frage": "Superlativ von „fabulous“?",
+   "optionen": [
+    "the most fabulous",
+    "fabulous",
+    "more fabulous",
+    "fabulouser"
+   ],
+   "antwort": "the most fabulous",
+   "erklaerung": "fabulous – more fabulous – the most fabulous",
+   "sprache": "en-GB",
+   "stoff": 1
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Grundform",
+   "frage": "Im Peter-Text steht „best“. Wie heißt die Grundform?",
+   "antwort": [
+    "good"
+   ],
+   "erklaerung": "good – better – best",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Komparativ",
+   "frage": "Peter-Text: Wie heißt der Komparativ von „good“?",
+   "antwort": [
+    "better"
+   ],
+   "erklaerung": "good – better – best",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Grundform",
+   "frage": "Im Peter-Text steht „smartest“. Wie heißt die Grundform?",
+   "antwort": [
+    "smart"
+   ],
+   "erklaerung": "smart – smarter – smartest",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Komparativ",
+   "frage": "Peter-Text: Wie heißt der Komparativ von „smart“?",
+   "antwort": [
+    "smarter"
+   ],
+   "erklaerung": "smart – smarter – smartest",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Komparativ",
+   "frage": "Peter-Text: Wie heißt der Komparativ von „excellent“?",
+   "antwort": [
+    "more excellent"
+   ],
+   "erklaerung": "excellent – more excellent – most excellent",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Superlativ",
+   "frage": "Peter-Text: Wie heißt der Superlativ von „excellent“?",
+   "antwort": [
+    "the most excellent",
+    "most excellent"
+   ],
+   "erklaerung": "excellent – more excellent – most excellent",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Komparativ",
+   "frage": "Peter-Text: Wie heißt der Komparativ von „bad“?",
+   "antwort": [
+    "worse"
+   ],
+   "erklaerung": "bad – worse – worst",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Superlativ",
+   "frage": "Peter-Text: Wie heißt der Superlativ von „bad“?",
+   "antwort": [
+    "the worst",
+    "worst"
+   ],
+   "erklaerung": "bad – worse – worst",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Komparativ",
+   "frage": "Peter-Text: Wie heißt der Komparativ von „terrible“?",
+   "antwort": [
+    "more terrible"
+   ],
+   "erklaerung": "terrible – more terrible – most terrible",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Superlativ",
+   "frage": "Peter-Text: Wie heißt der Superlativ von „terrible“?",
+   "antwort": [
+    "the most terrible",
+    "most terrible"
+   ],
+   "erklaerung": "terrible – more terrible – most terrible",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Grundform",
+   "frage": "Im Peter-Text steht „slowest“. Wie heißt die Grundform?",
+   "antwort": [
+    "slow"
+   ],
+   "erklaerung": "slow – slower – slowest",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Komparativ",
+   "frage": "Peter-Text: Wie heißt der Komparativ von „slow“?",
+   "antwort": [
+    "slower"
+   ],
+   "erklaerung": "slow – slower – slowest",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Komparativ",
+   "frage": "Peter-Text: Wie heißt der Komparativ von „nice“?",
+   "antwort": [
+    "nicer"
+   ],
+   "erklaerung": "nice – nicer – nicest",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Superlativ",
+   "frage": "Peter-Text: Wie heißt der Superlativ von „nice“?",
+   "antwort": [
+    "the nicest",
+    "nicest"
+   ],
+   "erklaerung": "nice – nicer – nicest",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Grundform",
+   "frage": "Im Peter-Text steht „prettiest“. Wie heißt die Grundform?",
+   "antwort": [
+    "pretty"
+   ],
+   "erklaerung": "pretty – prettier – prettiest",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Komparativ",
+   "frage": "Peter-Text: Wie heißt der Komparativ von „pretty“?",
+   "antwort": [
+    "prettier"
+   ],
+   "erklaerung": "pretty – prettier – prettiest",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Grundform",
+   "frage": "Im Peter-Text steht „cooler“. Wie heißt die Grundform?",
+   "antwort": [
+    "cool"
+   ],
+   "erklaerung": "cool – cooler – coolest",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 2 · Superlativ",
+   "frage": "Peter-Text: Wie heißt der Superlativ von „cool“?",
+   "antwort": [
+    "the coolest",
+    "coolest"
+   ],
+   "erklaerung": "cool – cooler – coolest",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 2 · Text",
+   "frage": "Lies den Text:\n„Peter is my best friend. He is the smartest boy in my class, so he gets excellent marks in all subjects. However, he is really bad at sports. He is a terrible football player. When we run in PE, he is always the slowest. Peter has a nice girlfriend, Jenny. She is the prettiest girl at our school, and she is also cooler than the other girls.“\nWelches Wort ist KEIN Adjektiv aus dem Text?",
+   "optionen": [
+    "football",
+    "excellent",
+    "terrible",
+    "nice"
+   ],
+   "antwort": "football",
+   "erklaerung": "Die Adjektive: best, smartest, excellent, bad, terrible, slowest, nice, prettiest, cooler.",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 2 · Text",
+   "frage": "„Peter is my best friend. He is the smartest boy in my class, so he gets excellent marks in all subjects. However, he is really bad at sports. He is a terrible football player. When we run in PE, he is always the slowest. Peter has a nice girlfriend, Jenny. She is the prettiest girl at our school, and she is also cooler than the other girls.“\nWie wird Peter beim Laufen im Turnunterricht beschrieben?",
+   "optionen": [
+    "the slowest",
+    "the fastest",
+    "slower than Jenny",
+    "excellent"
+   ],
+   "antwort": "the slowest",
+   "erklaerung": "When we run in PE, he is always the slowest.",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 2 · Text",
+   "frage": "„Peter is my best friend. He is the smartest boy in my class, so he gets excellent marks in all subjects. However, he is really bad at sports. He is a terrible football player. When we run in PE, he is always the slowest. Peter has a nice girlfriend, Jenny. She is the prettiest girl at our school, and she is also cooler than the other girls.“\nWie ist Jenny im Vergleich zu den anderen Mädchen?",
+   "optionen": [
+    "cooler",
+    "the slowest",
+    "more terrible",
+    "smarter"
+   ],
+   "antwort": "cooler",
+   "erklaerung": "She is also cooler than the other girls.",
+   "sprache": "en-GB",
+   "stoff": 2
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 3a · Comparative",
+   "frage": "Was passt in die Lücke?\n„big – dangerous – fast – small – intelligent\nElephants are _____ than zebras.“",
+   "optionen": [
+    "bigger",
+    "more dangerous",
+    "faster",
+    "smaller"
+   ],
+   "antwort": "bigger",
+   "erklaerung": "big – dangerous – fast – small – intelligent\nElephants are bigger than zebras.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 3a · Comparative",
+   "frage": "Schreib die richtige Form in die Lücke:\n„Word bank: big – dangerous – fast – small – intelligent\nLions are _____ than horses.“",
+   "antwort": [
+    "more dangerous"
+   ],
+   "erklaerung": "Word bank: big – dangerous – fast – small – intelligent\nLions are more dangerous than horses.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 3a · Comparative",
+   "frage": "Was passt in die Lücke?\n„big – dangerous – fast – small – intelligent\nHorses are _____ than cows.“",
+   "optionen": [
+    "faster",
+    "bigger",
+    "more dangerous",
+    "smaller"
+   ],
+   "antwort": "faster",
+   "erklaerung": "big – dangerous – fast – small – intelligent\nHorses are faster than cows.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 3a · Comparative",
+   "frage": "Schreib die richtige Form in die Lücke:\n„Word bank: big – dangerous – fast – small – intelligent\nMice are _____ than cats.“",
+   "antwort": [
+    "smaller"
+   ],
+   "erklaerung": "Word bank: big – dangerous – fast – small – intelligent\nMice are smaller than cats.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 3a · Comparative",
+   "frage": "Was passt in die Lücke?\n„big – dangerous – fast – small – intelligent\nMonkeys are _____ than cats.“",
+   "optionen": [
+    "more intelligent",
+    "bigger",
+    "more dangerous",
+    "faster"
+   ],
+   "antwort": "more intelligent",
+   "erklaerung": "big – dangerous – fast – small – intelligent\nMonkeys are more intelligent than cats.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 4a · Superlative",
+   "frage": "Was passt in die Lücke?\n„big – important – fast – intelligent – beautiful – dangerous\nWhales are _____ animals in the world.“",
+   "optionen": [
+    "the biggest",
+    "the fastest",
+    "the most intelligent",
+    "the most dangerous"
+   ],
+   "antwort": "the biggest",
+   "erklaerung": "big – important – fast – intelligent – beautiful – dangerous\nWhales are the biggest animals in the world.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 4a · Superlative",
+   "frage": "Schreib die richtige Form in die Lücke:\n„Word bank: big – important – fast – intelligent – beautiful – dangerous\nCheetahs (Geparden) are _____ animals.“",
+   "antwort": [
+    "the fastest",
+    "fastest"
+   ],
+   "erklaerung": "Word bank: big – important – fast – intelligent – beautiful – dangerous\nCheetahs (Geparden) are the fastest animals.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 4a · Superlative",
+   "frage": "Was passt in die Lücke?\n„big – important – fast – intelligent – beautiful – dangerous\nMonkeys, dolphins and parrots are some of _____ animals in the world.“",
+   "optionen": [
+    "the most intelligent",
+    "the biggest",
+    "the fastest",
+    "the most dangerous"
+   ],
+   "antwort": "the most intelligent",
+   "erklaerung": "big – important – fast – intelligent – beautiful – dangerous\nMonkeys, dolphins and parrots are some of the most intelligent animals in the world.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 4a · Superlative",
+   "frage": "Schreib die richtige Form in die Lücke:\n„Word bank: big – important – fast – intelligent – beautiful – dangerous\nBears and wolves are _____ animals in Europe.“",
+   "antwort": [
+    "the most dangerous",
+    "most dangerous"
+   ],
+   "erklaerung": "Word bank: big – important – fast – intelligent – beautiful – dangerous\nBears and wolves are the most dangerous animals in Europe.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 4a · Superlative",
+   "frage": "Was passt in die Lücke?\n„big – important – fast – intelligent – beautiful – dangerous\nIn my opinion, peacocks (Pfauen) are _____ birds.“",
+   "optionen": [
+    "the most beautiful",
+    "the biggest",
+    "the fastest",
+    "the most intelligent"
+   ],
+   "antwort": "the most beautiful",
+   "erklaerung": "big – important – fast – intelligent – beautiful – dangerous\nIn my opinion, peacocks (Pfauen) are the most beautiful birds.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 4a · Superlative",
+   "frage": "Schreib die richtige Form in die Lücke:\n„Word bank: big – important – fast – intelligent – beautiful – dangerous\nChickens are _____ farm animals.“",
+   "antwort": [
+    "the most important",
+    "most important"
+   ],
+   "erklaerung": "Word bank: big – important – fast – intelligent – beautiful – dangerous\nChickens are the most important farm animals.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 5 · positive – comparative – superlative",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(intelligent) Nick is an _____ boy, but Ken is even more intelligent than him. Marcus is the most intelligent boy in their class.“",
+   "antwort": [
+    "intelligent"
+   ],
+   "erklaerung": "(intelligent) Nick is an intelligent boy, but Ken is even more intelligent than him. Marcus is the most intelligent boy in their class.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 5 · positive – comparative – superlative",
+   "frage": "Was passt in die Lücke?\n„(intelligent) Nick is an intelligent boy, but Ken is even _____ than him. Marcus is the most intelligent boy in their class.“",
+   "optionen": [
+    "more intelligent",
+    "intelligent",
+    "the most intelligent",
+    "most intelligent"
+   ],
+   "antwort": "more intelligent",
+   "erklaerung": "(intelligent) Nick is an intelligent boy, but Ken is even more intelligent than him. Marcus is the most intelligent boy in their class.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 5 · positive – comparative – superlative",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(intelligent) Nick is an intelligent boy, but Ken is even more intelligent than him. Marcus is _____ boy in their class.“",
+   "antwort": [
+    "the most intelligent",
+    "most intelligent"
+   ],
+   "erklaerung": "(intelligent) Nick is an intelligent boy, but Ken is even more intelligent than him. Marcus is the most intelligent boy in their class.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 5 · positive – comparative – superlative",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(small) Susan is a very _____ girl, but her little sister Sarah is even smaller than her.“",
+   "antwort": [
+    "small"
+   ],
+   "erklaerung": "(small) Susan is a very small girl, but her little sister Sarah is even smaller than her.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 5 · positive – comparative – superlative",
+   "frage": "Was passt in die Lücke?\n„(small) Susan is a very small girl, but her little sister Sarah is even _____ than her.“",
+   "optionen": [
+    "smaller",
+    "small",
+    "the smallest",
+    "smallest"
+   ],
+   "antwort": "smaller",
+   "erklaerung": "(small) Susan is a very small girl, but her little sister Sarah is even smaller than her.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 5 · positive – comparative – superlative",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(small) And their cousin Sandy is _____ girl in the family.“",
+   "antwort": [
+    "the smallest",
+    "smallest"
+   ],
+   "erklaerung": "(small) And their cousin Sandy is the smallest girl in the family.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 5 · positive – comparative – superlative",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(tidy) My room is always very _____, but my brother's room is even tidier than mine.“",
+   "antwort": [
+    "tidy"
+   ],
+   "erklaerung": "(tidy) My room is always very tidy, but my brother's room is even tidier than mine.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 5 · positive – comparative – superlative",
+   "frage": "Was passt in die Lücke?\n„(tidy) My room is always very tidy, but my brother's room is even _____ than mine.“",
+   "optionen": [
+    "tidier",
+    "tidy",
+    "the tidiest",
+    "tidiest"
+   ],
+   "antwort": "tidier",
+   "erklaerung": "(tidy) My room is always very tidy, but my brother's room is even tidier than mine.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 5 · positive – comparative – superlative",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(tidy) My mum's room is _____ room in our house.“",
+   "antwort": [
+    "the tidiest",
+    "tidiest"
+   ],
+   "erklaerung": "(tidy) My mum's room is the tidiest room in our house.",
+   "sprache": "en-GB",
+   "stoff": 3
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Exercise 6: Write full sentences like in the example.\nBeispiel: tall man: Michael – Andrew – Steve → „Michael is a tall man, but Andrew is taller than him. Steve is the tallest.“\nJetzt du: boring subject: Geography – Math – English\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "Grundform „boring“",
+     "w": [
+      "\\bboring\\b"
+     ]
+    },
+    {
+     "t": "Komparativ „more boring“",
+     "w": [
+      "more\\ boring"
+     ]
+    },
+    {
+     "t": "Superlativ „the most boring“",
+     "w": [
+      "the most\\ boring"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Geography is a boring subject. Math is even more boring. And English is the most boring subject.",
+   "antwort": "Geography is a boring subject. Math is even more boring. And English is the most boring subject.",
+   "erklaerung": "",
+   "stoff": 3,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Exercise 6: Write full sentences like in the example.\nBeispiel: tall man: Michael – Andrew – Steve → „Michael is a tall man, but Andrew is taller than him. Steve is the tallest.“\nJetzt du: nice teacher: Miss Hunt – Mr. Miller – Mr. Parker\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "Grundform „nice“",
+     "w": [
+      "\\bnice\\b"
+     ]
+    },
+    {
+     "t": "Komparativ „nicer“",
+     "w": [
+      "nicer"
+     ]
+    },
+    {
+     "t": "Superlativ „the nicest“",
+     "w": [
+      "the nicest"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Miss Hunt is nice, but Mr Miller is nicer. Mr. Parker is the nicest teacher at our school.",
+   "antwort": "Miss Hunt is nice, but Mr Miller is nicer. Mr. Parker is the nicest teacher at our school.",
+   "erklaerung": "",
+   "stoff": 3,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Exercise 6: Write full sentences like in the example.\nBeispiel: tall man: Michael – Andrew – Steve → „Michael is a tall man, but Andrew is taller than him. Steve is the tallest.“\nJetzt du: healthy food: bananas – apples – carrots\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "Grundform „healthy“",
+     "w": [
+      "\\bhealthy\\b"
+     ]
+    },
+    {
+     "t": "Komparativ „healthier“",
+     "w": [
+      "healthier"
+     ]
+    },
+    {
+     "t": "Superlativ „the healthiest“",
+     "w": [
+      "the healthiest"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Bananas are healthy. Apples are healthier. Carrots are the healthiest.",
+   "antwort": "Bananas are healthy. Apples are healthier. Carrots are the healthiest.",
+   "erklaerung": "",
+   "stoff": 3,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Exercise 6: Write full sentences like in the example.\nBeispiel: tall man: Michael – Andrew – Steve → „Michael is a tall man, but Andrew is taller than him. Steve is the tallest.“\nJetzt du: interesting sport: basketball – rugby – football\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "Grundform „interesting“",
+     "w": [
+      "\\binteresting\\b"
+     ]
+    },
+    {
+     "t": "Komparativ „more interesting“",
+     "w": [
+      "more\\ interesting"
+     ]
+    },
+    {
+     "t": "Superlativ „the most interesting“",
+     "w": [
+      "the most\\ interesting"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Basketball is interesting. Rugby is more interesting. Football is the most interesting sport.",
+   "antwort": "Basketball is interesting. Rugby is more interesting. Football is the most interesting sport.",
+   "erklaerung": "",
+   "stoff": 3,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Exercise 6: Write full sentences like in the example.\nBeispiel: tall man: Michael – Andrew – Steve → „Michael is a tall man, but Andrew is taller than him. Steve is the tallest.“\nJetzt du: good actor: Brad Pitt – Angelina Jolie – Johnny Depp\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "Grundform „good“",
+     "w": [
+      "\\bgood\\b"
+     ]
+    },
+    {
+     "t": "Komparativ „better“",
+     "w": [
+      "better"
+     ]
+    },
+    {
+     "t": "Superlativ „the best“",
+     "w": [
+      "the best"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Brad Pitt is a good actor, but Angelina Jolie is better, and Johnny Depp is the best.",
+   "antwort": "Brad Pitt is a good actor, but Angelina Jolie is better, and Johnny Depp is the best.",
+   "erklaerung": "",
+   "stoff": 3,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Übersetze: „Meine Tante ist größer als mein Onkel.“\nErgänze: „My aunt is _____ than my uncle.“",
+   "antwort": [
+    "taller"
+   ],
+   "erklaerung": "My aunt is taller than my uncle.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Welche Übersetzung ist richtig?\n„Meine Tante ist größer als mein Onkel.“",
+   "optionen": [
+    "My aunt is taller than my uncle.",
+    "My aunt is higher than my uncle.",
+    "My aunt is more tall than my uncle.",
+    "My aunt is tallest than my uncle."
+   ],
+   "antwort": "My aunt is taller than my uncle.",
+   "erklaerung": "My aunt is taller than my uncle.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Übersetze: „Hunde sind intelligenter als Kühe.“\nErgänze: „Dogs are _____ than cows.“",
+   "antwort": [
+    "more intelligent"
+   ],
+   "erklaerung": "Dogs are more intelligent than cows.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Welche Übersetzung ist richtig?\n„Hunde sind intelligenter als Kühe.“",
+   "optionen": [
+    "Dogs are more intelligent than cows.",
+    "Dogs are intelligenter than cows.",
+    "Dogs are most intelligent than cows.",
+    "Dogs are more intelligenter than cows."
+   ],
+   "antwort": "Dogs are more intelligent than cows.",
+   "erklaerung": "Dogs are more intelligent than cows.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Übersetze: „Herr Smith ist der netteste Lehrer an unserer Schule.“\nErgänze: „Mr Smith is _____ teacher at our school.“",
+   "antwort": [
+    "the nicest"
+   ],
+   "erklaerung": "Mr Smith is the nicest teacher at our school.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Welche Übersetzung ist richtig?\n„Herr Smith ist der netteste Lehrer an unserer Schule.“",
+   "optionen": [
+    "Mr Smith is the nicest teacher at our school.",
+    "Mr Smith is the most nice teacher at our school.",
+    "Mr Smith is the nicer teacher at our school.",
+    "Mr Smith is nicest teacher at our school."
+   ],
+   "antwort": "Mr Smith is the nicest teacher at our school.",
+   "erklaerung": "Mr Smith is the nicest teacher at our school.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Übersetze: „Jane ist die intelligenteste Schülerin in meiner Klasse.“\nErgänze: „Jane is _____ pupil in my class.“",
+   "antwort": [
+    "the most intelligent"
+   ],
+   "erklaerung": "Jane is the most intelligent pupil in my class.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Welche Übersetzung ist richtig?\n„Jane ist die intelligenteste Schülerin in meiner Klasse.“",
+   "optionen": [
+    "Jane is the most intelligent pupil in my class.",
+    "Jane is the intelligentest pupil in my class.",
+    "Jane is the more intelligent pupil in my class.",
+    "Jane is most intelligent pupil in my class."
+   ],
+   "antwort": "Jane is the most intelligent pupil in my class.",
+   "erklaerung": "Jane is the most intelligent pupil in my class.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Übersetze: „Tom ist kleiner als sein Bruder.“\nErgänze: „Tom is _____ than his brother.“",
+   "antwort": [
+    "smaller"
+   ],
+   "erklaerung": "Tom is smaller than his brother.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Welche Übersetzung ist richtig?\n„Tom ist kleiner als sein Bruder.“",
+   "optionen": [
+    "Tom is smaller than his brother.",
+    "Tom is more small than his brother.",
+    "Tom is littler than his brother.",
+    "Tom is smallest than his brother."
+   ],
+   "antwort": "Tom is smaller than his brother.",
+   "erklaerung": "Tom is smaller than his brother.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Übersetze: „Ich bin so groß wie du.“\nErgänze: „I'm _____ you.“",
+   "antwort": [
+    "as tall as"
+   ],
+   "erklaerung": "I'm as tall as you.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Welche Übersetzung ist richtig?\n„Ich bin so groß wie du.“",
+   "optionen": [
+    "I'm as tall as you.",
+    "I'm so tall as you.",
+    "I'm taller as you.",
+    "I'm as tall than you."
+   ],
+   "antwort": "I'm as tall as you.",
+   "erklaerung": "I'm as tall as you.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Übersetze: „Er ist der beste Spieler im Team.“\nErgänze: „He is _____ player in the team.“",
+   "antwort": [
+    "the best"
+   ],
+   "erklaerung": "He is the best player in the team.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Welche Übersetzung ist richtig?\n„Er ist der beste Spieler im Team.“",
+   "optionen": [
+    "He is the best player in the team.",
+    "He is the goodest player in the team.",
+    "He is the better player in the team.",
+    "He is the most good player in the team."
+   ],
+   "antwort": "He is the best player in the team.",
+   "erklaerung": "He is the best player in the team.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Übersetze: „Deine Erkältung (cold) ist schlimmer als gestern.“\nErgänze: „Your cold is _____ than yesterday.“",
+   "antwort": [
+    "worse"
+   ],
+   "erklaerung": "Your cold is worse than yesterday.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Welche Übersetzung ist richtig?\n„Deine Erkältung (cold) ist schlimmer als gestern.“",
+   "optionen": [
+    "Your cold is worse than yesterday.",
+    "Your cold is badder than yesterday.",
+    "Your cold is more bad than yesterday.",
+    "Your cold is worst than yesterday."
+   ],
+   "antwort": "Your cold is worse than yesterday.",
+   "erklaerung": "Your cold is worse than yesterday.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Übersetze: „Caroline ist das schönste Mädchen in der Stadt.“\nErgänze: „Caroline is _____ girl in town.“",
+   "antwort": [
+    "the prettiest"
+   ],
+   "erklaerung": "Caroline is the prettiest girl in town.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Welche Übersetzung ist richtig?\n„Caroline ist das schönste Mädchen in der Stadt.“",
+   "optionen": [
+    "Caroline is the prettiest girl in town.",
+    "Caroline is the most pretty girl in town.",
+    "Caroline is the prettyest girl in town.",
+    "Caroline is the prettier girl in town."
+   ],
+   "antwort": "Caroline is the prettiest girl in town.",
+   "erklaerung": "Caroline is the prettiest girl in town.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Übersetze: „Er ist dümmer als ich.“\nErgänze: „He is _____ than me.“",
+   "antwort": [
+    "more stupid",
+    "dumber"
+   ],
+   "erklaerung": "He is more stupid (dumber) than me.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Welche Übersetzung ist richtig?\n„Er ist dümmer als ich.“",
+   "optionen": [
+    "He is more stupid than me.",
+    "He is stupider as than me.",
+    "He is most stupid than me.",
+    "He is more stupider than me."
+   ],
+   "antwort": "He is more stupid than me.",
+   "erklaerung": "He is more stupid (dumber) than me.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Übersetze: „Unser Auto ist langsamer als Peters Auto.“\nErgänze: „Our car is _____ than Pete's car.“",
+   "antwort": [
+    "slower"
+   ],
+   "erklaerung": "Our car is slower than Pete's (car).",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Welche Übersetzung ist richtig?\n„Unser Auto ist langsamer als Peters Auto.“",
+   "optionen": [
+    "Our car is slower than Pete's car.",
+    "Our car is more slow than Pete's car.",
+    "Our car is slowest than Pete's car.",
+    "Our car is slowlier than Pete's car."
+   ],
+   "antwort": "Our car is slower than Pete's car.",
+   "erklaerung": "Our car is slower than Pete's (car).",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Übersetze: „Das ist die heißeste Suppe, die ich je gegessen habe.“\nErgänze: „This is _____ soup I've ever eaten.“",
+   "antwort": [
+    "the hottest"
+   ],
+   "erklaerung": "This is the hottest soup I've ever eaten.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Welche Übersetzung ist richtig?\n„Das ist die heißeste Suppe, die ich je gegessen habe.“",
+   "optionen": [
+    "This is the hottest soup I've ever eaten.",
+    "This is the hotest soup I've ever eaten.",
+    "This is the most hot soup I've ever eaten.",
+    "This is the hotter soup I've ever eaten."
+   ],
+   "antwort": "This is the hottest soup I've ever eaten.",
+   "erklaerung": "This is the hottest soup I've ever eaten.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Übersetze: „Sein letzter Film war so gut wie der erste.“\nErgänze: „His last film was _____ the first.“",
+   "antwort": [
+    "as good as"
+   ],
+   "erklaerung": "His last film was as good as the first.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 7 · Übersetzen",
+   "frage": "Welche Übersetzung ist richtig?\n„Sein letzter Film war so gut wie der erste.“",
+   "optionen": [
+    "His last film was as good as the first.",
+    "His last film was so good as the first.",
+    "His last film was as good than the first.",
+    "His last film was better as the first."
+   ],
+   "antwort": "His last film was as good as the first.",
+   "erklaerung": "His last film was as good as the first.",
+   "sprache": "en-GB",
+   "stoff": 4
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 8 · Fill in",
+   "frage": "Was passt in die Lücke?\n„(cold) This summer was a lot _____ than the last one.“",
+   "optionen": [
+    "colder",
+    "coldest",
+    "more cold",
+    "cold"
+   ],
+   "antwort": "colder",
+   "erklaerung": "(cold) This summer was a lot colder than the last one.",
+   "sprache": "en-GB",
+   "stoff": 5
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 8 · Fill in",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(warm) I hope the next summer will be _____ than this one!“",
+   "antwort": [
+    "warmer"
+   ],
+   "erklaerung": "(warm) I hope the next summer will be warmer than this one!",
+   "sprache": "en-GB",
+   "stoff": 5
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 8 · Fill in",
+   "frage": "Was passt in die Lücke?\n„(good) This is the _____ chocolate cake I've ever tried.“",
+   "optionen": [
+    "best",
+    "better",
+    "goodest",
+    "most good"
+   ],
+   "antwort": "best",
+   "erklaerung": "(good) This is the best chocolate cake I've ever tried.",
+   "sprache": "en-GB",
+   "stoff": 5
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 8 · Fill in",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(old) Yes, of course. I found it in this _____ cookbook.“",
+   "antwort": [
+    "old"
+   ],
+   "erklaerung": "(old) Yes, of course. I found it in this old cookbook.",
+   "sprache": "en-GB",
+   "stoff": 5
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 8 · Fill in",
+   "frage": "Was passt in die Lücke?\n„(cheap) Let's buy this watch. It is _____ than the others.“",
+   "optionen": [
+    "cheaper",
+    "cheapest",
+    "more cheap",
+    "cheap"
+   ],
+   "antwort": "cheaper",
+   "erklaerung": "(cheap) Let's buy this watch. It is cheaper than the others.",
+   "sprache": "en-GB",
+   "stoff": 5
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 8 · Fill in",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(nice) Yes, it is, but the others look much _____.“",
+   "antwort": [
+    "nicer"
+   ],
+   "erklaerung": "(nice) Yes, it is, but the others look much nicer.",
+   "sprache": "en-GB",
+   "stoff": 5
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 8 · Fill in",
+   "frage": "Was passt in die Lücke?\n„(expensive) And this one is not much _____ than that one; it only costs 5 dollars more.“",
+   "optionen": [
+    "more expensive",
+    "expensiver",
+    "most expensive",
+    "expensive"
+   ],
+   "antwort": "more expensive",
+   "erklaerung": "(expensive) And this one is not much more expensive than that one; it only costs 5 dollars more.",
+   "sprache": "en-GB",
+   "stoff": 5
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 8 · Fill in",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(small) There were three dogs in our garden. One was very _____.“",
+   "antwort": [
+    "small"
+   ],
+   "erklaerung": "(small) There were three dogs in our garden. One was very small.",
+   "sprache": "en-GB",
+   "stoff": 5
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 8 · Fill in",
+   "frage": "Was passt in die Lücke?\n„(big) The other one was a little _____ than the first one.“",
+   "optionen": [
+    "bigger",
+    "biger",
+    "biggest",
+    "more big"
+   ],
+   "antwort": "bigger",
+   "erklaerung": "(big) The other one was a little bigger than the first one.",
+   "sprache": "en-GB",
+   "stoff": 5
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 8 · Fill in",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(big) The last one was as _____ as the second dog.“",
+   "antwort": [
+    "big"
+   ],
+   "erklaerung": "(big) The last one was as big as the second dog.",
+   "sprache": "en-GB",
+   "stoff": 5
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 8 · Fill in",
+   "frage": "Was passt in die Lücke?\n„(clean) We have cleaned the whole house. The kitchen is now as _____ as the bathroom.“",
+   "optionen": [
+    "clean",
+    "cleaner",
+    "cleanest",
+    "more clean"
+   ],
+   "antwort": "clean",
+   "erklaerung": "(clean) We have cleaned the whole house. The kitchen is now as clean as the bathroom.",
+   "sprache": "en-GB",
+   "stoff": 5
+  },
+  {
+   "typ": "eingabe",
+   "art": "Exercise 8 · Fill in",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(clean) But the living room is a bit _____ than my brother's room because he is so untidy.“",
+   "antwort": [
+    "cleaner"
+   ],
+   "erklaerung": "(clean) But the living room is a bit cleaner than my brother's room because he is so untidy.",
+   "sprache": "en-GB",
+   "stoff": 5
+  },
+  {
+   "typ": "auswahl",
+   "art": "Exercise 8 · Fill in",
+   "frage": "Was passt in die Lücke?\n„(clean) My room is the _____ of all!“",
+   "optionen": [
+    "cleanest",
+    "cleaner",
+    "more clean",
+    "clean"
+   ],
+   "antwort": "cleanest",
+   "erklaerung": "(clean) My room is the cleanest of all!",
+   "sprache": "en-GB",
+   "stoff": 5
+  },
+  {
+   "typ": "auswahl",
+   "art": "Perfect English Grammar · Comparative",
+   "frage": "Was passt in die Lücke?\n„(intelligent) Dogs are _____ than rabbits.“",
+   "optionen": [
+    "more intelligent",
+    "more intelligenter",
+    "most intelligent",
+    "intelligent"
+   ],
+   "antwort": "more intelligent",
+   "erklaerung": "(intelligent) Dogs are more intelligent than rabbits.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "Perfect English Grammar · Comparative",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(old) Lucy is _____ than Ellie.“",
+   "antwort": [
+    "older"
+   ],
+   "erklaerung": "(old) Lucy is older than Ellie.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "auswahl",
+   "art": "Perfect English Grammar · Comparative",
+   "frage": "Was passt in die Lücke?\n„(large) Russia is far _____ than the UK.“",
+   "optionen": [
+    "larger",
+    "largeer",
+    "most large",
+    "large"
+   ],
+   "antwort": "larger",
+   "erklaerung": "(large) Russia is far larger than the UK.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "Perfect English Grammar · Comparative",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(boring) My Latin class is _____ than my English class.“",
+   "antwort": [
+    "more boring"
+   ],
+   "erklaerung": "(boring) My Latin class is more boring than my English class.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "auswahl",
+   "art": "Perfect English Grammar · Comparative",
+   "frage": "Was passt in die Lücke?\n„(narrow) In the UK, the streets are generally _____ than the streets in the USA.“",
+   "optionen": [
+    "narrower",
+    "most narrow",
+    "narrow",
+    "more narrow"
+   ],
+   "antwort": "narrower",
+   "erklaerung": "(narrow) In the UK, the streets are generally narrower than the streets in the USA.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "Perfect English Grammar · Comparative",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(busy) London is _____ than Glasgow.“",
+   "antwort": [
+    "busier"
+   ],
+   "erklaerung": "(busy) London is busier than Glasgow.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "auswahl",
+   "art": "Perfect English Grammar · Comparative",
+   "frage": "Was passt in die Lücke?\n„(quiet) Julie is _____ than her sister.“",
+   "optionen": [
+    "quieter",
+    "most quiet",
+    "quiet",
+    "more quiet"
+   ],
+   "antwort": "quieter",
+   "erklaerung": "(quiet) Julie is quieter than her sister.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "Perfect English Grammar · Comparative",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(ambitious) Amanda is _____ than her classmates.“",
+   "antwort": [
+    "more ambitious"
+   ],
+   "erklaerung": "(ambitious) Amanda is more ambitious than her classmates.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "auswahl",
+   "art": "Perfect English Grammar · Comparative",
+   "frage": "Was passt in die Lücke?\n„(colourful) My garden is a lot _____ than this park.“",
+   "optionen": [
+    "more colourful",
+    "more colourfuler",
+    "most colourful",
+    "colourful"
+   ],
+   "antwort": "more colourful",
+   "erklaerung": "(colourful) My garden is a lot more colourful than this park.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "Perfect English Grammar · Comparative",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(comfortable) His house is a bit _____ than a hotel.“",
+   "antwort": [
+    "more comfortable"
+   ],
+   "erklaerung": "(comfortable) His house is a bit more comfortable than a hotel.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(LONG) The Nile is one of _____ rivers in the world.“",
+   "antwort": [
+    "the longest"
+   ],
+   "erklaerung": "(LONG) The Nile is one of the longest rivers in the world.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "auswahl",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Was passt in die Lücke?\n„(INTERESTING) This is _____ book I have ever read.“",
+   "optionen": [
+    "the most interesting",
+    "the interestingest",
+    "the more interesting",
+    "most interestinger"
+   ],
+   "antwort": "the most interesting",
+   "erklaerung": "(INTERESTING) This is the most interesting book I have ever read.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(FRIGHTENING) A spider is sometimes _____ than a large snake.“",
+   "antwort": [
+    "more frightening"
+   ],
+   "erklaerung": "(FRIGHTENING) A spider is sometimes more frightening than a large snake.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "auswahl",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Was passt in die Lücke?\n„(BORING) Mr Harper is _____ teacher in the whole school.“",
+   "optionen": [
+    "the most boring",
+    "the boringest",
+    "the more boring",
+    "most boringer"
+   ],
+   "antwort": "the most boring",
+   "erklaerung": "(BORING) Mr Harper is the most boring teacher in the whole school.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(BORING) He is even _____ than my French teacher.“",
+   "antwort": [
+    "more boring"
+   ],
+   "erklaerung": "(BORING) He is even more boring than my French teacher.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "auswahl",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Was passt in die Lücke?\n„(NARROW) A bike path is usually _____ than the lane of a road.“",
+   "optionen": [
+    "narrower",
+    "more narrow",
+    "most narrow",
+    "narrow"
+   ],
+   "antwort": "narrower",
+   "erklaerung": "(NARROW) A bike path is usually narrower than the lane of a road.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(POLITE) People say women are _____ than men.“",
+   "antwort": [
+    "more polite",
+    "politer"
+   ],
+   "erklaerung": "(POLITE) People say women are more polite than men.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "auswahl",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Was passt in die Lücke?\n„(EXPENSIVE) A computer is much _____ than a pocket calculator.“",
+   "optionen": [
+    "more expensive",
+    "expensiveer",
+    "most expensive",
+    "the most expensive"
+   ],
+   "antwort": "more expensive",
+   "erklaerung": "(EXPENSIVE) A computer is much more expensive than a pocket calculator.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(TALL) My sister is not _____ her mother.“",
+   "antwort": [
+    "as tall as"
+   ],
+   "erklaerung": "(TALL) My sister is not as tall as her mother.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "auswahl",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Was passt in die Lücke?\n„(EXCITING) Snowboarding is _____ than skiing.“",
+   "optionen": [
+    "more exciting",
+    "excitinger",
+    "most exciting",
+    "the most exciting"
+   ],
+   "antwort": "more exciting",
+   "erklaerung": "(EXCITING) Snowboarding is more exciting than skiing.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(LITTLE) Children usually have _____ money to spend than teenagers.“",
+   "antwort": [
+    "less"
+   ],
+   "erklaerung": "(LITTLE) Children usually have less money to spend than teenagers.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "auswahl",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Was passt in die Lücke?\n„(HOT) July and August are normally _____ months of the year.“",
+   "optionen": [
+    "the hottest",
+    "the most hot",
+    "hotter",
+    "the hot"
+   ],
+   "antwort": "the hottest",
+   "erklaerung": "(HOT) July and August are normally the hottest months of the year.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(SLOW) Paul is _____ runner in our class.“",
+   "antwort": [
+    "the slowest"
+   ],
+   "erklaerung": "(SLOW) Paul is the slowest runner in our class.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "auswahl",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Was passt in die Lücke?\n„(SLOW) Nobody is _____ than he is.“",
+   "optionen": [
+    "slower",
+    "more slow",
+    "most slow",
+    "slow"
+   ],
+   "antwort": "slower",
+   "erklaerung": "(SLOW) Nobody is slower than he is.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(FEW) In this test she has made _____ mistakes than in the last one.“",
+   "antwort": [
+    "fewer"
+   ],
+   "erklaerung": "(FEW) In this test she has made fewer mistakes than in the last one.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "auswahl",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Was passt in die Lücke?\n„(CLEVER) Sandra is _____ girl I know.“",
+   "optionen": [
+    "the cleverest",
+    "cleverer",
+    "the clever"
+   ],
+   "antwort": "the cleverest",
+   "erklaerung": "(CLEVER) Sandra is the cleverest girl I know.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(INTERESTING) The film I watched yesterday was _____ than the one on Saturday.“",
+   "antwort": [
+    "more interesting"
+   ],
+   "erklaerung": "(INTERESTING) The film I watched yesterday was more interesting than the one on Saturday.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "auswahl",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Was passt in die Lücke?\n„(BAD) Peter is _____ player on our team.“",
+   "optionen": [
+    "the worst",
+    "the most bad",
+    "worst",
+    "the bad"
+   ],
+   "antwort": "the worst",
+   "erklaerung": "(BAD) Peter is the worst player on our team.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(DIFFICULT) English is not _____ German but more difficult than other languages.“",
+   "antwort": [
+    "as difficult as"
+   ],
+   "erklaerung": "(DIFFICULT) English is not as difficult as German but more difficult than other languages.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "auswahl",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Was passt in die Lücke?\n„(DIFFICULT) English is not as difficult as German but _____ other languages.“",
+   "optionen": [
+    "more difficult than",
+    "difficulter",
+    "most difficult",
+    "the most difficult"
+   ],
+   "antwort": "more difficult than",
+   "erklaerung": "(DIFFICULT) English is not as difficult as German but more difficult than other languages.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(HARD) Bill works _____ than ever.“",
+   "antwort": [
+    "harder"
+   ],
+   "erklaerung": "(HARD) Bill works harder than ever.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "auswahl",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Was passt in die Lücke?\n„(POLITE) Mrs Simmons is _____ teacher I have ever met.“",
+   "optionen": [
+    "the most polite",
+    "the politeest",
+    "the more polite",
+    "most politeer"
+   ],
+   "antwort": "the most polite",
+   "erklaerung": "(POLITE) Mrs Simmons is the most polite teacher I have ever met.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "eingabe",
+   "art": "worksheets AD002 · Comparison",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(COMFORTABLE) This chair is not _____ the one in the living room.“",
+   "antwort": [
+    "as comfortable as"
+   ],
+   "erklaerung": "(COMFORTABLE) This chair is not as comfortable as the one in the living room.",
+   "sprache": "en-GB",
+   "stoff": 6
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Klett Übung 1: Verwende die Steigerungsformen und bilde Sätze.\nBeispiel: David • / Pat •• / Simon ••• (fast) → „David is fast, but Pat is faster. Simon is the fastest of all.“\nJetzt du: Carina • / Tina •• / Selina ••• (nice)\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "„nice“",
+     "w": [
+      "\\bnice\\b"
+     ]
+    },
+    {
+     "t": "„nicer“",
+     "w": [
+      "nicer"
+     ]
+    },
+    {
+     "t": "„the nicest“",
+     "w": [
+      "the nicest"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Carina is nice, but Tina is nicer. Selina is the nicest of all.",
+   "antwort": "Carina is nice, but Tina is nicer. Selina is the nicest of all.",
+   "erklaerung": "",
+   "stoff": 7,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Klett Übung 1",
+   "frage": "Welcher Satz passt zu: Carina • / Tina •• / Selina ••• (nice)?",
+   "optionen": [
+    "Carina is nice, but Tina is nicer. Selina is the nicest of all.",
+    "Carina is nice, but Tina is more nice. Selina is the nicest of all.",
+    "Carina is nice, but Tina is nicer. Selina is the nicer of all.",
+    "Carina is nice, but Tina is nicest. Selina is the nicest of all."
+   ],
+   "antwort": "Carina is nice, but Tina is nicer. Selina is the nicest of all.",
+   "erklaerung": "Carina is nice, but Tina is nicer. Selina is the nicest of all.",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Klett Übung 1: Verwende die Steigerungsformen und bilde Sätze.\nBeispiel: David • / Pat •• / Simon ••• (fast) → „David is fast, but Pat is faster. Simon is the fastest of all.“\nJetzt du: Fred • / Steven •• / Thomas ••• (helpful)\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "„helpful“",
+     "w": [
+      "\\bhelpful\\b"
+     ]
+    },
+    {
+     "t": "„more helpful“",
+     "w": [
+      "more\\ helpful"
+     ]
+    },
+    {
+     "t": "„the most helpful“",
+     "w": [
+      "the most\\ helpful"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Fred is helpful, but Steven is more helpful. Thomas is the most helpful of all.",
+   "antwort": "Fred is helpful, but Steven is more helpful. Thomas is the most helpful of all.",
+   "erklaerung": "",
+   "stoff": 7,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Klett Übung 1",
+   "frage": "Welcher Satz passt zu: Fred • / Steven •• / Thomas ••• (helpful)?",
+   "optionen": [
+    "Fred is helpful, but Steven is more helpful. Thomas is the most helpful of all.",
+    "Fred is helpful, but Steven is helpfuler. Thomas is the most helpful of all.",
+    "Fred is helpful, but Steven is more helpful. Thomas is the more helpful of all.",
+    "Fred is helpful, but Steven is most helpful. Thomas is the most helpful of all."
+   ],
+   "antwort": "Fred is helpful, but Steven is more helpful. Thomas is the most helpful of all.",
+   "erklaerung": "Fred is helpful, but Steven is more helpful. Thomas is the most helpful of all.",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Klett Übung 1: Verwende die Steigerungsformen und bilde Sätze.\nBeispiel: David • / Pat •• / Simon ••• (fast) → „David is fast, but Pat is faster. Simon is the fastest of all.“\nJetzt du: The rat • / the tiger •• / the elephant ••• (big)\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "„big“",
+     "w": [
+      "\\bbig\\b"
+     ]
+    },
+    {
+     "t": "„bigger“",
+     "w": [
+      "bigger"
+     ]
+    },
+    {
+     "t": "„the biggest“",
+     "w": [
+      "the biggest"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "The rat is big, but the tiger is bigger. The elephant is the biggest of all.",
+   "antwort": "The rat is big, but the tiger is bigger. The elephant is the biggest of all.",
+   "erklaerung": "",
+   "stoff": 7,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Klett Übung 1",
+   "frage": "Welcher Satz passt zu: The rat • / the tiger •• / the elephant ••• (big)?",
+   "optionen": [
+    "The rat is big, but the tiger is bigger. The elephant is the biggest of all.",
+    "The rat is big, but the tiger is more big. The elephant is the biggest of all.",
+    "The rat is big, but the tiger is bigger. The elephant is the bigger of all.",
+    "The rat is big, but the tiger is biggest. The elephant is the biggest of all."
+   ],
+   "antwort": "The rat is big, but the tiger is bigger. The elephant is the biggest of all.",
+   "erklaerung": "The rat is big, but the tiger is bigger. The elephant is the biggest of all.",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Klett Übung 1: Verwende die Steigerungsformen und bilde Sätze.\nBeispiel: David • / Pat •• / Simon ••• (fast) → „David is fast, but Pat is faster. Simon is the fastest of all.“\nJetzt du: soccer • / rock climbing •• / skydiving ••• (dangerous)\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "„dangerous“",
+     "w": [
+      "\\bdangerous\\b"
+     ]
+    },
+    {
+     "t": "„more dangerous“",
+     "w": [
+      "more\\ dangerous"
+     ]
+    },
+    {
+     "t": "„the most dangerous“",
+     "w": [
+      "the most\\ dangerous"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Soccer is dangerous, but rock climbing is more dangerous. Skydiving is the most dangerous of all.",
+   "antwort": "Soccer is dangerous, but rock climbing is more dangerous. Skydiving is the most dangerous of all.",
+   "erklaerung": "",
+   "stoff": 7,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Klett Übung 1",
+   "frage": "Welcher Satz passt zu: soccer • / rock climbing •• / skydiving ••• (dangerous)?",
+   "optionen": [
+    "Soccer is dangerous, but rock climbing is more dangerous. Skydiving is the most dangerous of all.",
+    "Soccer is dangerous, but rock climbing is dangerouser. Skydiving is the most dangerous of all.",
+    "Soccer is dangerous, but rock climbing is more dangerous. Skydiving is the more dangerous of all.",
+    "Soccer is dangerous, but rock climbing is most dangerous. Skydiving is the most dangerous of all."
+   ],
+   "antwort": "Soccer is dangerous, but rock climbing is more dangerous. Skydiving is the most dangerous of all.",
+   "erklaerung": "Soccer is dangerous, but rock climbing is more dangerous. Skydiving is the most dangerous of all.",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "eingabe",
+   "art": "Klett Übung 2 · Schreibweise",
+   "frage": "Achte auf die Schreibweise! 1. Steigerung von „pure“?",
+   "antwort": [
+    "purer"
+   ],
+   "erklaerung": "pure – purer – purest",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "eingabe",
+   "art": "Klett Übung 2 · Schreibweise",
+   "frage": "Achte auf die Schreibweise! 2. Steigerung von „pure“?",
+   "antwort": [
+    "the purest",
+    "purest"
+   ],
+   "erklaerung": "pure – purer – purest",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "eingabe",
+   "art": "Klett Übung 2 · Schreibweise",
+   "frage": "Achte auf die Schreibweise! 1. Steigerung von „hot“?",
+   "antwort": [
+    "hotter"
+   ],
+   "erklaerung": "hot – hotter – hottest",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "eingabe",
+   "art": "Klett Übung 2 · Schreibweise",
+   "frage": "Achte auf die Schreibweise! 2. Steigerung von „hot“?",
+   "antwort": [
+    "the hottest",
+    "hottest"
+   ],
+   "erklaerung": "hot – hotter – hottest",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "eingabe",
+   "art": "Klett Übung 2 · Schreibweise",
+   "frage": "Achte auf die Schreibweise! 1. Steigerung von „happy“?",
+   "antwort": [
+    "happier"
+   ],
+   "erklaerung": "happy – happier – happiest",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "eingabe",
+   "art": "Klett Übung 2 · Schreibweise",
+   "frage": "Achte auf die Schreibweise! 2. Steigerung von „happy“?",
+   "antwort": [
+    "the happiest",
+    "happiest"
+   ],
+   "erklaerung": "happy – happier – happiest",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "eingabe",
+   "art": "Klett Übung 2 · Schreibweise",
+   "frage": "Achte auf die Schreibweise! 1. Steigerung von „angry“?",
+   "antwort": [
+    "angrier"
+   ],
+   "erklaerung": "angry – angrier – angriest",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "eingabe",
+   "art": "Klett Übung 2 · Schreibweise",
+   "frage": "Achte auf die Schreibweise! 2. Steigerung von „angry“?",
+   "antwort": [
+    "the angriest",
+    "angriest"
+   ],
+   "erklaerung": "angry – angrier – angriest",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "eingabe",
+   "art": "Klett Übung 2 · Schreibweise",
+   "frage": "Achte auf die Schreibweise! 1. Steigerung von „fat“?",
+   "antwort": [
+    "fatter"
+   ],
+   "erklaerung": "fat – fatter – fattest",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "eingabe",
+   "art": "Klett Übung 2 · Schreibweise",
+   "frage": "Achte auf die Schreibweise! 2. Steigerung von „fat“?",
+   "antwort": [
+    "the fattest",
+    "fattest"
+   ],
+   "erklaerung": "fat – fatter – fattest",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "auswahl",
+   "art": "Klett Übung 3 · gleich oder ungleich?",
+   "frage": "Gleich oder ungleich? (• = Punkte)\nThe green sweater •• / the blue sweater • (nice)",
+   "optionen": [
+    "The green sweater is nicer than the blue sweater.",
+    "The green sweater is as nice as the blue sweater.",
+    "The green sweater isn't as nice as the blue sweater.",
+    "The green sweater is nicest than the blue sweater."
+   ],
+   "antwort": "The green sweater is nicer than the blue sweater.",
+   "erklaerung": "The green sweater is nicer than the blue sweater. – Gleiche Punktzahl → as … as; weniger Punkte → not as … as; mehr Punkte → Komparativ + than.",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "auswahl",
+   "art": "Klett Übung 3 · gleich oder ungleich?",
+   "frage": "Gleich oder ungleich? (• = Punkte)\nThe book •• / the CD • (heavy)",
+   "optionen": [
+    "The book is heavier than the CD.",
+    "The book is as heavy as the CD.",
+    "The book is more heavy than the CD.",
+    "The book isn't as heavy as the CD."
+   ],
+   "antwort": "The book is heavier than the CD.",
+   "erklaerung": "The book is heavier than the CD. – Gleiche Punktzahl → as … as; weniger Punkte → not as … as; mehr Punkte → Komparativ + than.",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "auswahl",
+   "art": "Klett Übung 3 · gleich oder ungleich?",
+   "frage": "Gleich oder ungleich? (• = Punkte)\nThe mouse • / the elephant •• (intelligent)",
+   "optionen": [
+    "The mouse isn't as intelligent as the elephant.",
+    "The mouse is as intelligent as the elephant.",
+    "The mouse is more intelligent than the elephant.",
+    "The mouse is intelligenter than the elephant."
+   ],
+   "antwort": "The mouse isn't as intelligent as the elephant.",
+   "erklaerung": "The mouse isn't as intelligent as the elephant. – Gleiche Punktzahl → as … as; weniger Punkte → not as … as; mehr Punkte → Komparativ + than.",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "auswahl",
+   "art": "Klett Übung 3 · gleich oder ungleich?",
+   "frage": "Gleich oder ungleich? (• = Punkte)\nThe girl • / the woman • (nervous)",
+   "optionen": [
+    "The girl is as nervous as the woman.",
+    "The girl is more nervous than the woman.",
+    "The girl isn't as nervous as the woman.",
+    "The girl is as nervous than the woman."
+   ],
+   "antwort": "The girl is as nervous as the woman.",
+   "erklaerung": "The girl is as nervous as the woman. – Gleiche Punktzahl → as … as; weniger Punkte → not as … as; mehr Punkte → Komparativ + than.",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "auswahl",
+   "art": "Klett Übung 3 · gleich oder ungleich?",
+   "frage": "Gleich oder ungleich? (• = Punkte)\nThe cake • / the pudding •• (good)",
+   "optionen": [
+    "The cake is not as good as the pudding.",
+    "The cake is better than the pudding.",
+    "The cake is as good as the pudding.",
+    "The cake is not as gooder as the pudding."
+   ],
+   "antwort": "The cake is not as good as the pudding.",
+   "erklaerung": "The cake is not as good as the pudding. – Gleiche Punktzahl → as … as; weniger Punkte → not as … as; mehr Punkte → Komparativ + than.",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "auswahl",
+   "art": "Klett Übung 4",
+   "frage": "Was passt in die Lücke?\n„Oh, look at that shirt. It is much nicer _____ my red one!“",
+   "optionen": [
+    "than",
+    "then",
+    "as",
+    "that"
+   ],
+   "antwort": "than",
+   "erklaerung": "Oh, look at that shirt. It is much nicer than my red one!",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "eingabe",
+   "art": "Klett Übung 4",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(cool) I know _____ shop ever!“",
+   "antwort": [
+    "the coolest"
+   ],
+   "erklaerung": "(cool) I know the coolest shop ever!",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "auswahl",
+   "art": "Klett Übung 4",
+   "frage": "Was passt in die Lücke?\n„(expensive) This is not as _____ the green shirt.“",
+   "optionen": [
+    "expensive as",
+    "expensive than",
+    "more expensive as",
+    "expensiver as"
+   ],
+   "antwort": "expensive as",
+   "erklaerung": "(expensive) This is not as expensive as the green shirt.",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "eingabe",
+   "art": "Klett Übung 4",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(good) Mmmmh. These potatoes taste _____ the noodles. They were terrible.“",
+   "antwort": [
+    "better than"
+   ],
+   "erklaerung": "(good) Mmmmh. These potatoes taste better than the noodles. They were terrible.",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "auswahl",
+   "art": "Klett Übung 4",
+   "frage": "Was passt in die Lücke?\n„(practical) I think this bag is as _____ the suitcase.“",
+   "optionen": [
+    "practical as",
+    "practical than",
+    "more practical as",
+    "practicaler as"
+   ],
+   "antwort": "practical as",
+   "erklaerung": "(practical) I think this bag is as practical as the suitcase.",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "eingabe",
+   "art": "Klett Übung 4",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(big) The striped skirt makes me look _____ than I am.“",
+   "antwort": [
+    "bigger"
+   ],
+   "erklaerung": "(big) The striped skirt makes me look bigger than I am.",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "auswahl",
+   "art": "Klett Übung 4",
+   "frage": "Was passt in die Lücke?\n„(interesting) This is the _____ film I have seen. Just look at its title!“",
+   "optionen": [
+    "most interesting",
+    "more interesting",
+    "interestingest",
+    "most interested"
+   ],
+   "antwort": "most interesting",
+   "erklaerung": "(interesting) This is the most interesting film I have seen. Just look at its title!",
+   "sprache": "en-GB",
+   "stoff": 7
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Superlative",
+   "frage": "Lernwolf-Tabelle: Superlative von „cheap“?",
+   "antwort": [
+    "the cheapest",
+    "cheapest"
+   ],
+   "erklaerung": "cheap – cheaper – cheapest (Regel 1: einsilbig → -er/-est)",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Comparative",
+   "frage": "Lernwolf-Tabelle: Comparative von „nice“?",
+   "antwort": [
+    "nicer"
+   ],
+   "erklaerung": "nice – nicer – nicest (Regel 1: stummes -e entfällt)",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Superlative",
+   "frage": "Lernwolf-Tabelle: Superlative von „big“?",
+   "antwort": [
+    "the biggest",
+    "biggest"
+   ],
+   "erklaerung": "big – bigger – biggest (Regel 1: Endkonsonant verdoppelt)",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Comparative",
+   "frage": "Lernwolf-Tabelle: Comparative von „happy“?",
+   "antwort": [
+    "happier"
+   ],
+   "erklaerung": "happy – happier – happiest (Regel 2: -y wird zu -i-)",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Superlative",
+   "frage": "Lernwolf-Tabelle: Superlative von „busy“?",
+   "antwort": [
+    "the busiest",
+    "busiest"
+   ],
+   "erklaerung": "busy – busier – busiest (Regel 2: -y wird zu -i-)",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Comparative",
+   "frage": "Lernwolf-Tabelle: Comparative von „easy“?",
+   "antwort": [
+    "easier"
+   ],
+   "erklaerung": "easy – easier – easiest (Regel 2: -y wird zu -i-)",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Superlative",
+   "frage": "Lernwolf-Tabelle: Superlative von „famous“?",
+   "antwort": [
+    "the most famous",
+    "most famous"
+   ],
+   "erklaerung": "famous – more famous – most famous (Regel 3: more / most)",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Comparative",
+   "frage": "Lernwolf-Tabelle: Comparative von „careful“?",
+   "antwort": [
+    "more careful"
+   ],
+   "erklaerung": "careful – more careful – most careful (Regel 3: more / most)",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Superlative",
+   "frage": "Lernwolf-Tabelle: Superlative von „difficult“?",
+   "antwort": [
+    "the most difficult",
+    "most difficult"
+   ],
+   "erklaerung": "difficult – more difficult – most difficult (Regel 3: more / most)",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Comparative",
+   "frage": "Lernwolf-Tabelle: Comparative von „good“?",
+   "antwort": [
+    "better"
+   ],
+   "erklaerung": "good – better – best (Regel 4: unregelmäßig)",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Superlative",
+   "frage": "Lernwolf-Tabelle: Superlative von „far“?",
+   "antwort": [
+    "the furthest",
+    "furthest"
+   ],
+   "erklaerung": "far – further – furthest (Regel 4: unregelmäßig)",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Comparative",
+   "frage": "Lernwolf-Tabelle: Comparative von „bad“?",
+   "antwort": [
+    "worse"
+   ],
+   "erklaerung": "bad – worse – worst (Regel 4: unregelmäßig)",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Superlative",
+   "frage": "Lernwolf-Tabelle: Superlative von „much / many“?",
+   "antwort": [
+    "the most",
+    "most"
+   ],
+   "erklaerung": "much / many – more – most (Regel 4: unregelmäßig)",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Comparative",
+   "frage": "Lernwolf-Tabelle: Comparative von „few“?",
+   "antwort": [
+    "fewer"
+   ],
+   "erklaerung": "few – fewer – fewest (Regel 4: unregelmäßig)",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Superlative",
+   "frage": "Lernwolf-Tabelle: Superlative von „near“?",
+   "antwort": [
+    "the nearest",
+    "nearest",
+    "the next",
+    "next"
+   ],
+   "erklaerung": "near – nearer – nearest / next (Regel 4: unregelmäßig)",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "Lernwolf · Musterlösung",
+   "frage": "Was passt in die Lücke?\n„(exciting) \"I think London is the _____ town in the world.\"“",
+   "optionen": [
+    "most exciting",
+    "excitinger",
+    "more exciting",
+    "exciting"
+   ],
+   "antwort": "most exciting",
+   "erklaerung": "(exciting) \"I think London is the most exciting town in the world.\"",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Musterlösung",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(exciting) \"No, I think New York is _____ than London!\"“",
+   "antwort": [
+    "more exciting"
+   ],
+   "erklaerung": "(exciting) \"No, I think New York is more exciting than London!\"",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "Lernwolf · Musterlösung",
+   "frage": "Was passt in die Lücke?\n„(bad) \"Don't you think these apples are _____ than those oranges?\"“",
+   "optionen": [
+    "worse",
+    "badder",
+    "worst",
+    "more bad"
+   ],
+   "antwort": "worse",
+   "erklaerung": "(bad) \"Don't you think these apples are worse than those oranges?\"",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Musterlösung",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(long) In winter the nights are _____ than in summer.“",
+   "antwort": [
+    "longer"
+   ],
+   "erklaerung": "(long) In winter the nights are longer than in summer.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "Lernwolf · Musterlösung",
+   "frage": "Was passt in die Lücke?\n„(famous) Is Donald Duck _____ than Mickey Mouse?“",
+   "optionen": [
+    "more famous",
+    "famouser",
+    "most famous"
+   ],
+   "antwort": "more famous",
+   "erklaerung": "(famous) Is Donald Duck more famous than Mickey Mouse?",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Musterlösung",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(good) Buy this car! It's the _____ you can get for your money.“",
+   "antwort": [
+    "best"
+   ],
+   "erklaerung": "(good) Buy this car! It's the best you can get for your money.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "Lernwolf · Musterlösung",
+   "frage": "Was passt in die Lücke?\n„(fast) A car is fast, but a train is _____ and a plane is the fastest.“",
+   "optionen": [
+    "faster",
+    "fastest",
+    "more fast"
+   ],
+   "antwort": "faster",
+   "erklaerung": "(fast) A car is fast, but a train is faster and a plane is the fastest.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Musterlösung",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(fast) A car is fast, but a train is faster and a plane is the _____.“",
+   "antwort": [
+    "fastest"
+   ],
+   "erklaerung": "(fast) A car is fast, but a train is faster and a plane is the fastest.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "Lernwolf · Musterlösung",
+   "frage": "Was passt in die Lücke?\n„(nice) \"This shirt is very nice!\" – \"No, that shirt is much _____!\"“",
+   "optionen": [
+    "nicer",
+    "more nice",
+    "nicest"
+   ],
+   "antwort": "nicer",
+   "erklaerung": "(nice) \"This shirt is very nice!\" – \"No, that shirt is much nicer!\"",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "Lernwolf · Musterlösung",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(difficult) English is difficult. Many people think German is _____!“",
+   "antwort": [
+    "more difficult"
+   ],
+   "erklaerung": "(difficult) English is difficult. Many people think German is more difficult!",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "Lernwolf · Musterlösung",
+   "frage": "Was passt in die Lücke?\n„(difficult) But Japanese is the _____ language in the world.“",
+   "optionen": [
+    "most difficult",
+    "more difficult",
+    "difficulter"
+   ],
+   "antwort": "most difficult",
+   "erklaerung": "(difficult) But Japanese is the most difficult language in the world.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "levrai Arbeitsblatt 1",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(small) This is the _____ car in the world.“",
+   "antwort": [
+    "smallest"
+   ],
+   "erklaerung": "(small) This is the smallest car in the world.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 1",
+   "frage": "Was passt in die Lücke?\n„(small) Peter is _____ than Lucy.“",
+   "optionen": [
+    "smaller",
+    "smallest",
+    "more small",
+    "most small"
+   ],
+   "antwort": "smaller",
+   "erklaerung": "(small) Peter is smaller than Lucy.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "levrai Arbeitsblatt 1",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(long) Lily's hair is _____ than Lucy's.“",
+   "antwort": [
+    "longer"
+   ],
+   "erklaerung": "(long) Lily's hair is longer than Lucy's.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 1",
+   "frage": "Was passt in die Lücke?\n„(long) Sue has the _____ hair.“",
+   "optionen": [
+    "longest",
+    "longer",
+    "more long",
+    "most long"
+   ],
+   "antwort": "longest",
+   "erklaerung": "(long) Sue has the longest hair.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "levrai Arbeitsblatt 1",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(new) My computer is _____ than yours.“",
+   "antwort": [
+    "newer"
+   ],
+   "erklaerung": "(new) My computer is newer than yours.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 1",
+   "frage": "Was passt in die Lücke?\n„(new) Pete has the _____ computer.“",
+   "optionen": [
+    "newest",
+    "newer",
+    "more new",
+    "most new"
+   ],
+   "antwort": "newest",
+   "erklaerung": "(new) Pete has the newest computer.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "levrai Arbeitsblatt 1",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(old) My dad is _____ than your dad.“",
+   "antwort": [
+    "older"
+   ],
+   "erklaerung": "(old) My dad is older than your dad.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 1",
+   "frage": "Was passt in die Lücke?\n„(old) Your dad is the _____.“",
+   "optionen": [
+    "oldest",
+    "older",
+    "more old",
+    "most old"
+   ],
+   "antwort": "oldest",
+   "erklaerung": "(old) Your dad is the oldest.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "levrai Arbeitsblatt 2",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(fast) The blue car is _____ than the red one.“",
+   "antwort": [
+    "faster"
+   ],
+   "erklaerung": "(fast) The blue car is faster than the red one.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 2",
+   "frage": "Was passt in die Lücke?\n„(fast) The green car is the _____.“",
+   "optionen": [
+    "fastest",
+    "faster",
+    "more fast",
+    "most fast"
+   ],
+   "antwort": "fastest",
+   "erklaerung": "(fast) The green car is the fastest.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "levrai Arbeitsblatt 2",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(hard) French is _____ than English.“",
+   "antwort": [
+    "harder"
+   ],
+   "erklaerung": "(hard) French is harder than English.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 2",
+   "frage": "Was passt in die Lücke?\n„(hard) German is the _____ subject.“",
+   "optionen": [
+    "hardest",
+    "harder",
+    "more hard",
+    "most hard"
+   ],
+   "antwort": "hardest",
+   "erklaerung": "(hard) German is the hardest subject.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "levrai Arbeitsblatt 2",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(cool) The blue T-shirt is _____ than the yellow one.“",
+   "antwort": [
+    "cooler"
+   ],
+   "erklaerung": "(cool) The blue T-shirt is cooler than the yellow one.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 2",
+   "frage": "Was passt in die Lücke?\n„(cool) Red is the _____ colour.“",
+   "optionen": [
+    "coolest",
+    "cooler",
+    "more cool",
+    "most cool"
+   ],
+   "antwort": "coolest",
+   "erklaerung": "(cool) Red is the coolest colour.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "levrai Arbeitsblatt 2",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(cold) Autumn is _____ than summer.“",
+   "antwort": [
+    "colder"
+   ],
+   "erklaerung": "(cold) Autumn is colder than summer.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 2",
+   "frage": "Was passt in die Lücke?\n„(cold) Winter is the _____ season.“",
+   "optionen": [
+    "coldest",
+    "colder",
+    "more cold",
+    "most cold"
+   ],
+   "antwort": "coldest",
+   "erklaerung": "(cold) Winter is the coldest season.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "levrai Arbeitsblatt 2",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(dark) This blue pen is _____ than the yellow one.“",
+   "antwort": [
+    "darker"
+   ],
+   "erklaerung": "(dark) This blue pen is darker than the yellow one.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 2",
+   "frage": "Was passt in die Lücke?\n„(dark) The black pen is the _____.“",
+   "optionen": [
+    "darkest",
+    "darker",
+    "more dark",
+    "most dark"
+   ],
+   "antwort": "darkest",
+   "erklaerung": "(dark) The black pen is the darkest.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "levrai Arbeitsblatt 2",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(clever) Jake is _____ than Ben.“",
+   "antwort": [
+    "cleverer"
+   ],
+   "erklaerung": "(clever) Jake is cleverer than Ben.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 2",
+   "frage": "Was passt in die Lücke?\n„(clever) Lucy is the _____.“",
+   "optionen": [
+    "cleverest",
+    "cleverer",
+    "more clever",
+    "most clever"
+   ],
+   "antwort": "cleverest",
+   "erklaerung": "(clever) Lucy is the cleverest.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "levrai Arbeitsblatt 2",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(quick) The Tube is _____ than the bus.“",
+   "antwort": [
+    "quicker"
+   ],
+   "erklaerung": "(quick) The Tube is quicker than the bus.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 2",
+   "frage": "Was passt in die Lücke?\n„(quick) The DLR is the _____.“",
+   "optionen": [
+    "quickest",
+    "quicker",
+    "more quick",
+    "most quick"
+   ],
+   "antwort": "quickest",
+   "erklaerung": "(quick) The DLR is the quickest.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "eingabe",
+   "art": "levrai Arbeitsblatt 2",
+   "frage": "Schreib die richtige Form in die Lücke:\n„(great) Pete's song was _____ than Ben's.“",
+   "antwort": [
+    "greater"
+   ],
+   "erklaerung": "(great) Pete's song was greater than Ben's.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 2",
+   "frage": "Was passt in die Lücke?\n„(great) But Jake's was the _____.“",
+   "optionen": [
+    "greatest",
+    "greater",
+    "more great",
+    "most great"
+   ],
+   "antwort": "greatest",
+   "erklaerung": "(great) But Jake's was the greatest.",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 2 · Tabelle",
+   "frage": "Setze Komparativ und Superlativ ein: long – ? – ?",
+   "optionen": [
+    "longer – longest",
+    "more long – most long",
+    "longer – most long",
+    "longer – longst"
+   ],
+   "antwort": "longer – longest",
+   "erklaerung": "long – longer – longest",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 2 · Tabelle",
+   "frage": "Setze Komparativ und Superlativ ein: old – ? – ?",
+   "optionen": [
+    "older – oldest",
+    "more old – most old",
+    "older – most old",
+    "older – oldst"
+   ],
+   "antwort": "older – oldest",
+   "erklaerung": "old – older – oldest",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 2 · Tabelle",
+   "frage": "Setze Komparativ und Superlativ ein: fast – ? – ?",
+   "optionen": [
+    "faster – fastest",
+    "more fast – most fast",
+    "faster – most fast",
+    "faster – fastst"
+   ],
+   "antwort": "faster – fastest",
+   "erklaerung": "fast – faster – fastest",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 2 · Tabelle",
+   "frage": "Setze Komparativ und Superlativ ein: new – ? – ?",
+   "optionen": [
+    "newer – newest",
+    "more new – most new",
+    "newer – most new",
+    "newer – newst"
+   ],
+   "antwort": "newer – newest",
+   "erklaerung": "new – newer – newest",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "levrai Arbeitsblatt 2 · Tabelle",
+   "frage": "Setze Komparativ und Superlativ ein: quick – ? – ?",
+   "optionen": [
+    "quicker – quickest",
+    "more quick – most quick",
+    "quicker – most quick",
+    "quicker – quickst"
+   ],
+   "antwort": "quicker – quickest",
+   "erklaerung": "quick – quicker – quickest",
+   "sprache": "en-GB",
+   "stoff": 8
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · True or False",
+   "frage": "Stadtplan „Asking for and giving directions“ (Arbeitsblatt):\n„The post office is between the travel's agent and the police station.“",
+   "optionen": [
+    "True",
+    "False"
+   ],
+   "antwort": "False",
+   "erklaerung": "Das Post Office ist neben dem Travel's agent – die Police Station liegt nicht daneben.",
+   "sprache": "en-GB",
+   "stoff": 9
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · True or False",
+   "frage": "Stadtplan „Asking for and giving directions“ (Arbeitsblatt):\n„The music shop is between the café and the toy shop.“",
+   "optionen": [
+    "True",
+    "False"
+   ],
+   "antwort": "True",
+   "erklaerung": "Auf der Karte: La Donna café – music shop – toy shop.",
+   "sprache": "en-GB",
+   "stoff": 9
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · True or False",
+   "frage": "Stadtplan „Asking for and giving directions“ (Arbeitsblatt):\n„The Italian restaurant is opposite the bus stop.“",
+   "optionen": [
+    "True",
+    "False"
+   ],
+   "antwort": "True",
+   "erklaerung": "Bus stop und Italian restaurant liegen sich an der Kensington St. gegenüber.",
+   "sprache": "en-GB",
+   "stoff": 9
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · True or False",
+   "frage": "Stadtplan „Asking for and giving directions“ (Arbeitsblatt):\n„The Red Star hotel is on Third Avenue.“",
+   "optionen": [
+    "True",
+    "False"
+   ],
+   "antwort": "False",
+   "erklaerung": "Das Hotel Red Star ist an der Fleet St. / Clark St., nicht an der Third Avenue.",
+   "sprache": "en-GB",
+   "stoff": 9
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · True or False",
+   "frage": "Stadtplan „Asking for and giving directions“ (Arbeitsblatt):\n„The park is on Parkhill Road.“",
+   "optionen": [
+    "True",
+    "False"
+   ],
+   "antwort": "True",
+   "erklaerung": "Der Park liegt an der Parkhill Rd.",
+   "sprache": "en-GB",
+   "stoff": 9
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · Look at the map",
+   "frage": "Was passt in die Lücke?\n„The Bookstore is _____ the History Museum and the supermarket.“",
+   "optionen": [
+    "between",
+    "opposite",
+    "next to",
+    "behind"
+   ],
+   "antwort": "between",
+   "erklaerung": "The Bookstore is between the History Museum and the supermarket.",
+   "sprache": "en-GB",
+   "stoff": 9
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · Look at the map",
+   "frage": "Was passt in die Lücke?\n„The Hospital is _____ the park.“",
+   "optionen": [
+    "opposite",
+    "between",
+    "behind",
+    "in front of"
+   ],
+   "antwort": "opposite",
+   "erklaerung": "The Hospital is opposite the park.",
+   "sprache": "en-GB",
+   "stoff": 9
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · Look at the map",
+   "frage": "Was passt in die Lücke?\n„The swimming pool is _____ the bakery.“",
+   "optionen": [
+    "next to",
+    "between",
+    "opposite",
+    "far from"
+   ],
+   "antwort": "next to",
+   "erklaerung": "The swimming pool is next to the bakery.",
+   "sprache": "en-GB",
+   "stoff": 9
+  },
+  {
+   "typ": "eingabe",
+   "art": "Map · Which place?",
+   "frage": "Stadtplan: Start beim roten Punkt (you are here).\n„Can you tell me the way to the ___?“ – „Sure! Go straight ahead and at the fire station turn left into Clark Street. Go along Clark Street and at the shopping mall turn right. Go past the bakery and the garage and then you'll see it. It's opposite the school and next to the garage.“\nWelcher Ort ist gemeint?",
+   "antwort": [
+    "bank",
+    "the bank",
+    "Bank"
+   ],
+   "erklaerung": "Die Bank liegt gegenüber der School und neben der Garage.",
+   "sprache": "en-GB",
+   "stoff": 9
+  },
+  {
+   "typ": "eingabe",
+   "art": "Map · Which place?",
+   "frage": "Stadtplan: Start beim roten Punkt (you are here).\n„Excuse me, is there a ___ around here?“ – „Yes, it's very close. Go straight ahead and at the fire station turn left. Go along the street, past the hotel and the parking lot and there you are. It's on your left, opposite the swimming pool.“\nWelcher Ort ist gemeint?",
+   "antwort": [
+    "market",
+    "the market",
+    "Market"
+   ],
+   "erklaerung": "Der Market liegt nach Hotel und Parking Lot, gegenüber dem Swimming pool.",
+   "sprache": "en-GB",
+   "stoff": 9
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · Complete the directions",
+   "frage": "Was passt in die Lücke?\n„Excuse me, where is the Hospital? – Go _____ ahead …“",
+   "optionen": [
+    "straight",
+    "right",
+    "past",
+    "along"
+   ],
+   "antwort": "straight",
+   "erklaerung": "Excuse me, where is the Hospital? – Go straight ahead …",
+   "sprache": "en-GB",
+   "stoff": 9
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · Complete the directions",
+   "frage": "Was passt in die Lücke?\n„… The Hospital is _____ your left, opposite the park.“",
+   "optionen": [
+    "on",
+    "in",
+    "at",
+    "to"
+   ],
+   "antwort": "on",
+   "erklaerung": "… The Hospital is on your left, opposite the park.",
+   "sprache": "en-GB",
+   "stoff": 9
+  },
+  {
+   "typ": "auswahl",
+   "art": "Map · Complete the directions",
+   "frage": "Was passt in die Lücke?\n„… The Hospital is on your left, _____ the park.“",
+   "optionen": [
+    "opposite",
+    "between",
+    "behind",
+    "far"
+   ],
+   "antwort": "opposite",
+   "erklaerung": "… The Hospital is on your left, opposite the park.",
+   "sprache": "en-GB",
+   "stoff": 9
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · Prompt Cards",
+   "frage": "Prompt Card B: An welcher Straße liegt das Art Café?",
+   "optionen": [
+    "Queens Road",
+    "York Road",
+    "Green Street",
+    "Bridge Road"
+   ],
+   "antwort": "Queens Road",
+   "erklaerung": "ART CAFE ist an der Queens Road eingezeichnet.",
+   "sprache": "de-AT",
+   "stoff": 9
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · Prompt Cards",
+   "frage": "Prompt Card B: An welcher Straße liegt das Post Office?",
+   "optionen": [
+    "Green Street",
+    "Queens Road",
+    "York Road",
+    "Baker Street"
+   ],
+   "antwort": "Green Street",
+   "erklaerung": "POST OFFICE steht an der Green Street.",
+   "sprache": "de-AT",
+   "stoff": 9
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · Prompt Cards",
+   "frage": "Prompt Card A: An welcher Straße liegt die Bank?",
+   "optionen": [
+    "Queens Road",
+    "Bridge Road",
+    "Green Street",
+    "York Road"
+   ],
+   "antwort": "Queens Road",
+   "erklaerung": "Die BANK liegt an der Queens Road.",
+   "sprache": "de-AT",
+   "stoff": 9
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · Prompt Cards",
+   "frage": "Prompt Card A: An welcher Straße liegt der Supermarket?",
+   "optionen": [
+    "Bridge Road",
+    "Queens Road",
+    "York Road",
+    "Green Street"
+   ],
+   "antwort": "Bridge Road",
+   "erklaerung": "SUPERMARKET ist an der Bridge Road.",
+   "sprache": "de-AT",
+   "stoff": 9
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · Prompt Cards",
+   "frage": "Prompt Card A: Nach welchen Orten fragst du deinen Partner?",
+   "optionen": [
+    "Art Café, Post Office, Tourist Information Office",
+    "Art Museum, Supermarket, Bank",
+    "Cinema, Car Park, Police Station",
+    "Station, Playground, Fountain"
+   ],
+   "antwort": "Art Café, Post Office, Tourist Information Office",
+   "erklaerung": "Card A: The Art Café · The Post Office · The Tourist Information Office.",
+   "sprache": "de-AT",
+   "stoff": 9
+  },
+  {
+   "typ": "auswahl",
+   "art": "Asking the way · Prompt Cards",
+   "frage": "Prompt Card B: Nach welchen Orten fragst du deinen Partner?",
+   "optionen": [
+    "Art Museum, Supermarket, Bank",
+    "Art Café, Post Office, Tourist Information Office",
+    "Cinema, Car Park, Police Station",
+    "Station, Playground, Fountain"
+   ],
+   "antwort": "Art Museum, Supermarket, Bank",
+   "erklaerung": "Card B: The Art Museum · Supermarket · The Bank.",
+   "sprache": "de-AT",
+   "stoff": 9
+  },
+  {
+   "typ": "offen",
+   "art": "Speaking · Asking the way",
+   "frage": "Prompt Card (Asking the way – using a map): Beschreib den Weg von „You are here“ zum Supermarket. Verwende mindestens drei Richtungs-Phrasen.\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "go straight (ahead)",
+     "w": [
+      "straight"
+     ]
+    },
+    {
+     "t": "turn / go left oder right",
+     "w": [
+      "(turn|go) (left|right)",
+      "\\b(left|right)\\b"
+     ]
+    },
+    {
+     "t": "roundabout / Bridge Road",
+     "w": [
+      "round ?about",
+      "bridge road"
+     ]
+    },
+    {
+     "t": "Ziel (it's … / on your … / opposite …)",
+     "w": [
+      "it'?s",
+      "on your",
+      "opposite",
+      "you are"
+     ]
+    }
+   ],
+   "mindest": 3,
+   "muster": "Go straight ahead to the roundabout. Go left at the roundabout, then go straight ahead and turn right into Bridge Road. Go straight ahead.",
+   "antwort": "Go straight ahead to the roundabout. Go left at the roundabout, then go straight ahead and turn right into Bridge Road. Go straight ahead.",
+   "erklaerung": "",
+   "stoff": 9,
+   "sprache": "en-GB"
+  },
+  {
+   "typ": "offen",
+   "art": "Writing",
+   "frage": "Brief an Tim (Valentins Übungstext): Tim fragt nach dem Weg von deinem Zuhause zur Schule. Schreib ihm den Weg in 4–6 Sätzen.\n(Schreib auf Englisch.)",
+   "kern": [
+    {
+     "t": "Anrede (Hi / Dear Tim)",
+     "w": [
+      "\\bhi\\b",
+      "dear",
+      "hello"
+     ]
+    },
+    {
+     "t": "turn left / right",
+     "w": [
+      "turn (left|right)"
+     ]
+    },
+    {
+     "t": "go straight ahead",
+     "w": [
+      "straight"
+     ]
+    },
+    {
+     "t": "go past / take the … right/left / round the corner",
+     "w": [
+      "past",
+      "take the",
+      "corner"
+     ]
+    },
+    {
+     "t": "Ziel (in front of / opposite / next to)",
+     "w": [
+      "in front of",
+      "opposite",
+      "next to",
+      "on your"
+     ]
+    }
+   ],
+   "mindest": 4,
+   "muster": "Hi Tim, in your last letter you asked me the way from my home to my school. I go out of my house and turn left. I go straight ahead to Thalia Street. I turn left, go past the supermarket and take the second right. Then I go round the corner. I go straight ahead and I am in front of my school.",
+   "antwort": "Hi Tim, in your last letter you asked me the way from my home to my school. I go out of my house and turn left. I go straight ahead to Thalia Street. I turn left, go past the supermarket and take the second right. Then I go round the corner. I go straight ahead and I am in front of my school.",
+   "erklaerung": "",
+   "stoff": 9,
+   "sprache": "en-GB"
+  }
+ ],
+ "test": {
+  "titel": "Test: Übungsblätter (alles)",
+  "fragen": [
+   {
+    "typ": "eingabe",
+    "art": "Grammar · unregelmäßig",
+    "frage": "Unregelmäßig: bad (schlecht) – worse – ?\nWie heißt der Superlativ?",
+    "antwort": [
+     "the worst",
+     "worst"
+    ],
+    "erklaerung": "bad (schlecht) – worse – worst",
+    "sprache": "en-GB",
+    "stoff": 0
+   },
+   {
+    "typ": "eingabe",
+    "art": "Grammar · unregelmäßig",
+    "frage": "Unregelmäßig: little (wenig) – ? – least\nWie heißt der Komparativ?",
+    "antwort": [
+     "less"
+    ],
+    "erklaerung": "little (wenig) – less – least",
+    "sprache": "en-GB",
+    "stoff": 0
+   },
+   {
+    "typ": "auswahl",
+    "art": "Exercise 1 · Superlativ",
+    "frage": "Superlativ von „fat“?",
+    "optionen": [
+     "the fattest",
+     "fat",
+     "fatter",
+     "more fatter"
+    ],
+    "antwort": "the fattest",
+    "erklaerung": "fat – fatter – the fattest",
+    "sprache": "en-GB",
+    "stoff": 1
+   },
+   {
+    "typ": "eingabe",
+    "art": "Exercise 1 · Superlativ",
+    "frage": "Superlativ von „boring“? (mit the)",
+    "antwort": [
+     "the most boring",
+     "most boring"
+    ],
+    "erklaerung": "boring – more boring – the most boring",
+    "sprache": "en-GB",
+    "stoff": 1
+   },
+   {
+    "typ": "eingabe",
+    "art": "Exercise 1 · Superlativ",
+    "frage": "Superlativ von „awesome“? (mit the)",
+    "antwort": [
+     "the most awesome",
+     "most awesome"
+    ],
+    "erklaerung": "awesome – more awesome – the most awesome",
+    "sprache": "en-GB",
+    "stoff": 1
+   },
+   {
+    "typ": "auswahl",
+    "art": "Exercise 2 · Text",
+    "frage": "Lies den Text:\n„Peter is my best friend. He is the smartest boy in my class, so he gets excellent marks in all subjects. However, he is really bad at sports. He is a terrible football player. When we run in PE, he is always the slowest. Peter has a nice girlfriend, Jenny. She is the prettiest girl at our school, and she is also cooler than the other girls.“\nWelches Wort ist KEIN Adjektiv aus dem Text?",
+    "optionen": [
+     "football",
+     "excellent",
+     "terrible",
+     "nice"
+    ],
+    "antwort": "football",
+    "erklaerung": "Die Adjektive: best, smartest, excellent, bad, terrible, slowest, nice, prettiest, cooler.",
+    "sprache": "en-GB",
+    "stoff": 2
+   },
+   {
+    "typ": "eingabe",
+    "art": "Exercise 2 · Komparativ",
+    "frage": "Peter-Text: Wie heißt der Komparativ von „bad“?",
+    "antwort": [
+     "worse"
+    ],
+    "erklaerung": "bad – worse – worst",
+    "sprache": "en-GB",
+    "stoff": 2
+   },
+   {
+    "typ": "auswahl",
+    "art": "Exercise 4a · Superlative",
+    "frage": "Was passt in die Lücke?\n„big – important – fast – intelligent – beautiful – dangerous\nWhales are _____ animals in the world.“",
+    "optionen": [
+     "the biggest",
+     "the fastest",
+     "the most intelligent",
+     "the most dangerous"
+    ],
+    "antwort": "the biggest",
+    "erklaerung": "big – important – fast – intelligent – beautiful – dangerous\nWhales are the biggest animals in the world.",
+    "sprache": "en-GB",
+    "stoff": 3
+   },
+   {
+    "typ": "eingabe",
+    "art": "Exercise 5 · positive – comparative – superlative",
+    "frage": "Schreib die richtige Form in die Lücke:\n„(small) And their cousin Sandy is _____ girl in the family.“",
+    "antwort": [
+     "the smallest",
+     "smallest"
+    ],
+    "erklaerung": "(small) And their cousin Sandy is the smallest girl in the family.",
+    "sprache": "en-GB",
+    "stoff": 3
+   },
+   {
+    "typ": "auswahl",
+    "art": "Exercise 7 · Übersetzen",
+    "frage": "Welche Übersetzung ist richtig?\n„Deine Erkältung (cold) ist schlimmer als gestern.“",
+    "optionen": [
+     "Your cold is worse than yesterday.",
+     "Your cold is badder than yesterday.",
+     "Your cold is more bad than yesterday.",
+     "Your cold is worst than yesterday."
+    ],
+    "antwort": "Your cold is worse than yesterday.",
+    "erklaerung": "Your cold is worse than yesterday.",
+    "sprache": "en-GB",
+    "stoff": 4
+   },
+   {
+    "typ": "eingabe",
+    "art": "Exercise 7 · Übersetzen",
+    "frage": "Übersetze: „Unser Auto ist langsamer als Peters Auto.“\nErgänze: „Our car is _____ than Pete's car.“",
+    "antwort": [
+     "slower"
+    ],
+    "erklaerung": "Our car is slower than Pete's (car).",
+    "sprache": "en-GB",
+    "stoff": 4
+   },
+   {
+    "typ": "auswahl",
+    "art": "Exercise 7 · Übersetzen",
+    "frage": "Welche Übersetzung ist richtig?\n„Er ist dümmer als ich.“",
+    "optionen": [
+     "He is more stupid than me.",
+     "He is stupider as than me.",
+     "He is most stupid than me.",
+     "He is more stupider than me."
+    ],
+    "antwort": "He is more stupid than me.",
+    "erklaerung": "He is more stupid (dumber) than me.",
+    "sprache": "en-GB",
+    "stoff": 4
+   },
+   {
+    "typ": "auswahl",
+    "art": "Exercise 8 · Fill in",
+    "frage": "Was passt in die Lücke?\n„(clean) My room is the _____ of all!“",
+    "optionen": [
+     "cleanest",
+     "cleaner",
+     "more clean",
+     "clean"
+    ],
+    "antwort": "cleanest",
+    "erklaerung": "(clean) My room is the cleanest of all!",
+    "sprache": "en-GB",
+    "stoff": 5
+   },
+   {
+    "typ": "auswahl",
+    "art": "Exercise 8 · Fill in",
+    "frage": "Was passt in die Lücke?\n„(good) This is the _____ chocolate cake I've ever tried.“",
+    "optionen": [
+     "best",
+     "better",
+     "goodest",
+     "most good"
+    ],
+    "antwort": "best",
+    "erklaerung": "(good) This is the best chocolate cake I've ever tried.",
+    "sprache": "en-GB",
+    "stoff": 5
+   },
+   {
+    "typ": "auswahl",
+    "art": "Perfect English Grammar · Comparative",
+    "frage": "Was passt in die Lücke?\n„(quiet) Julie is _____ than her sister.“",
+    "optionen": [
+     "quieter",
+     "most quiet",
+     "quiet",
+     "more quiet"
+    ],
+    "antwort": "quieter",
+    "erklaerung": "(quiet) Julie is quieter than her sister.",
+    "sprache": "en-GB",
+    "stoff": 6
+   },
+   {
+    "typ": "eingabe",
+    "art": "worksheets AD002 · Comparison",
+    "frage": "Schreib die richtige Form in die Lücke:\n„(DIFFICULT) English is not _____ German but more difficult than other languages.“",
+    "antwort": [
+     "as difficult as"
+    ],
+    "erklaerung": "(DIFFICULT) English is not as difficult as German but more difficult than other languages.",
+    "sprache": "en-GB",
+    "stoff": 6
+   },
+   {
+    "typ": "auswahl",
+    "art": "worksheets AD002 · Comparison",
+    "frage": "Was passt in die Lücke?\n„(EXCITING) Snowboarding is _____ than skiing.“",
+    "optionen": [
+     "more exciting",
+     "excitinger",
+     "most exciting",
+     "the most exciting"
+    ],
+    "antwort": "more exciting",
+    "erklaerung": "(EXCITING) Snowboarding is more exciting than skiing.",
+    "sprache": "en-GB",
+    "stoff": 6
+   },
+   {
+    "typ": "auswahl",
+    "art": "Klett Übung 1",
+    "frage": "Welcher Satz passt zu: The rat • / the tiger •• / the elephant ••• (big)?",
+    "optionen": [
+     "The rat is big, but the tiger is bigger. The elephant is the biggest of all.",
+     "The rat is big, but the tiger is more big. The elephant is the biggest of all.",
+     "The rat is big, but the tiger is bigger. The elephant is the bigger of all.",
+     "The rat is big, but the tiger is biggest. The elephant is the biggest of all."
+    ],
+    "antwort": "The rat is big, but the tiger is bigger. The elephant is the biggest of all.",
+    "erklaerung": "The rat is big, but the tiger is bigger. The elephant is the biggest of all.",
+    "sprache": "en-GB",
+    "stoff": 7
+   },
+   {
+    "typ": "auswahl",
+    "art": "Klett Übung 1",
+    "frage": "Welcher Satz passt zu: Fred • / Steven •• / Thomas ••• (helpful)?",
+    "optionen": [
+     "Fred is helpful, but Steven is more helpful. Thomas is the most helpful of all.",
+     "Fred is helpful, but Steven is helpfuler. Thomas is the most helpful of all.",
+     "Fred is helpful, but Steven is more helpful. Thomas is the more helpful of all.",
+     "Fred is helpful, but Steven is most helpful. Thomas is the most helpful of all."
+    ],
+    "antwort": "Fred is helpful, but Steven is more helpful. Thomas is the most helpful of all.",
+    "erklaerung": "Fred is helpful, but Steven is more helpful. Thomas is the most helpful of all.",
+    "sprache": "en-GB",
+    "stoff": 7
+   },
+   {
+    "typ": "eingabe",
+    "art": "levrai Arbeitsblatt 2",
+    "frage": "Schreib die richtige Form in die Lücke:\n„(fast) The blue car is _____ than the red one.“",
+    "antwort": [
+     "faster"
+    ],
+    "erklaerung": "(fast) The blue car is faster than the red one.",
+    "sprache": "en-GB",
+    "stoff": 8
+   },
+   {
+    "typ": "auswahl",
+    "art": "levrai Arbeitsblatt 2 · Tabelle",
+    "frage": "Setze Komparativ und Superlativ ein: old – ? – ?",
+    "optionen": [
+     "older – oldest",
+     "more old – most old",
+     "older – most old",
+     "older – oldst"
+    ],
+    "antwort": "older – oldest",
+    "erklaerung": "old – older – oldest",
+    "sprache": "en-GB",
+    "stoff": 8
+   },
+   {
+    "typ": "eingabe",
+    "art": "levrai Arbeitsblatt 2",
+    "frage": "Schreib die richtige Form in die Lücke:\n„(clever) Jake is _____ than Ben.“",
+    "antwort": [
+     "cleverer"
+    ],
+    "erklaerung": "(clever) Jake is cleverer than Ben.",
+    "sprache": "en-GB",
+    "stoff": 8
+   },
+   {
+    "typ": "auswahl",
+    "art": "Map · True or False",
+    "frage": "Stadtplan „Asking for and giving directions“ (Arbeitsblatt):\n„The music shop is between the café and the toy shop.“",
+    "optionen": [
+     "True",
+     "False"
+    ],
+    "antwort": "True",
+    "erklaerung": "Auf der Karte: La Donna café – music shop – toy shop.",
+    "sprache": "en-GB",
+    "stoff": 9
+   },
+   {
+    "typ": "auswahl",
+    "art": "Asking the way · Prompt Cards",
+    "frage": "Prompt Card B: An welcher Straße liegt das Post Office?",
+    "optionen": [
+     "Green Street",
+     "Queens Road",
+     "York Road",
+     "Baker Street"
+    ],
+    "antwort": "Green Street",
+    "erklaerung": "POST OFFICE steht an der Green Street.",
+    "sprache": "de-AT",
+    "stoff": 9
+   }
+  ]
+ },
+ "wissen": [
+  {
+   "titel": "1 · Regeln zur Steigerung",
+   "kurz": "Gebrauch und Bildung",
+   "problem": "Grammar-Blatt „Comparison of Adjectives – Steigerung der Adjektive“ und Lernwolf Regeln 1–5.",
+   "text": [
+    "Gebrauch: John is as tall as Bill (so groß wie). John is taller than Bill (größer als). John is the tallest boy in his class (der größte).",
+    "Einsilbige und zweisilbige auf -y: -er / -est. tall – taller – the tallest; pretty – prettier – the prettiest (y → i).",
+    "Verdopplung bei kurzem, betontem Vokal: big – bigger – the biggest. Stummes -e entfällt: nice – nicer – nicest.",
+    "Mehrsilbige: more / most: dangerous – more dangerous – the most dangerous.",
+    "Unregelmäßig: good – better – best · bad – worse – worst · much/many – more – most · little (wenig) – less – least · little (klein) – smaller – smallest · far – further – furthest · few – fewer – fewest · near – nearer – nearest/next.",
+    "Regel 5: Nach than steht ein Pronomen in der Objektform: than me / you / him / her / us / them."
+   ],
+   "schritte": [
+    "Silben zählen.",
+    "Endung prüfen (-y, -e, Konsonant).",
+    "Steht than → Komparativ, steht the → Superlativ, gleich → as … as."
+   ],
+   "fehler": [
+    "more taller ✗",
+    "the most good ✗ → the best",
+    "than I → than me"
+   ],
+   "merke": "kurz: -er/-est · lang: more/most · good/bad merken",
+   "stichworte": [
+    "Regeln",
+    "as … as",
+    "than"
+   ]
+  },
+  {
+   "titel": "2 · Exercise 1: Steigerungstabelle",
+   "kurz": "36 Adjektive",
+   "problem": "Grammar Exercise 1 (Lösungen).",
+   "text": [
+    "small – smaller – the smallest · beautiful – more beautiful – the most beautiful · dark – darker – the darkest · handsome – more handsome – the most handsome · healthy – healthier – the healthiest · careful – more careful – the most careful · cool – cooler – the coolest · interesting – more interesting – the most interesting · fast – faster – the fastest · happy – happier – the happiest · intelligent – more intelligent – the most intelligent · short – shorter – the shortest",
+    "stupid – more stupid – the most stupid · silly – sillier – the silliest · fit – fitter – the fittest · expensive – more expensive – the most expensive · long – longer – the longest · good – better – the best · friendly – friendlier – the friendliest · normal – more normal – the most normal · ordinary – more ordinary – the most ordinary · fascinating – more fascinating – the most fascinating · hungry – hungrier – the hungriest · slim – slimmer – the slimmest",
+    "patient – more patient – the most patient · inviting – more inviting – the most inviting · easy – easier – the easiest · thin – thinner – the thinnest · boring – more boring – the most boring · fat – fatter – the fattest · bad – worse – the worst · delicious – more delicious – the most delicious · awesome – more awesome – the most awesome · enormous – more enormous – the most enormous · early – earlier – the earliest · fabulous – more fabulous – the most fabulous"
+   ],
+   "schritte": [
+    "Zuerst die Gruppe bestimmen: -er oder more?",
+    "Dann Schreibweise prüfen."
+   ],
+   "fehler": [
+    "slim → slimmer (Doppel-m)",
+    "fit → fitter",
+    "thin → thinner",
+    "early → earlier"
+   ],
+   "merke": "Doppelt: fit, slim, thin, fat, big. y→i: healthy, happy, silly, friendly, hungry, easy, early.",
+   "stichworte": [
+    "Exercise 1"
+   ]
+  },
+  {
+   "titel": "3 · Exercise 2: Peter-Text",
+   "kurz": "Adjektive finden",
+   "problem": "Grammar Exercise 2 (Lösung).",
+   "text": [
+    "Peter is my best friend. He is the smartest boy in my class, so he gets excellent marks in all subjects. However, he is really bad at sports. He is a terrible football player. When we run in PE, he is always the slowest. Peter has a nice girlfriend, Jenny. She is the prettiest girl at our school, and she is also cooler than the other girls.",
+    "Tabelle: good – better – best · smart – smarter – smartest · excellent – more excellent – most excellent · bad – worse – worst · terrible – more terrible – most terrible · slow – slower – slowest · nice – nicer – nicest · pretty – prettier – prettiest · cool – cooler – coolest"
+   ],
+   "schritte": [
+    "Adjektive im Text unterstreichen.",
+    "Grundform suchen: best → good, slowest → slow."
+   ],
+   "fehler": [
+    "excellent und terrible: more / most."
+   ],
+   "merke": "best kommt von good!",
+   "stichworte": [
+    "Exercise 2"
+   ]
+  },
+  {
+   "titel": "4 · Exercise 3–6: Tiere und Sätze",
+   "kurz": "Comparative, Superlative, positive – comparative – superlative",
+   "problem": "Grammar Exercise 3a, 4a, 5, 6 (Lösungen).",
+   "text": [
+    "Ex. 3a: Elephants are bigger than zebras. Lions are more dangerous than horses. Horses are faster than cows. Mice are smaller than cats. Monkeys are more intelligent than cats.",
+    "Ex. 4a: Whales are the biggest animals in the world. Cheetahs (Geparden) are the fastest animals. Monkeys, dolphins and parrots are some of the most intelligent animals in the world. Bears and wolves are the most dangerous animals in Europe. In my opinion, peacocks (Pfauen) are the most beautiful birds. Chickens are the most important farm animals.",
+    "Ex. 5: Nick is an intelligent boy, but Ken is even more intelligent than him. Marcus is the most intelligent boy in their class. Susan is a very small girl … Sarah is even smaller … Sandy is the smallest girl in the family. My room is always very tidy … my brother's room is even tidier … My mum's room is the tidiest room in our house.",
+    "Ex. 6: Michael is a tall man, but Andrew is taller than him. Steve is the tallest. – Geography is a boring subject. Math is even more boring. And English is the most boring subject. Miss Hunt is nice, but Mr Miller is nicer. Mr. Parker is the nicest teacher at our school. Bananas are healthy. Apples are healthier. Carrots are the healthiest. Basketball is interesting. Rugby is more interesting. Football is the most interesting sport. Brad Pitt is a good actor, but Angelina Jolie is better, and Johnny Depp is the best."
+   ],
+   "schritte": [
+    "Wie viele werden verglichen? 2 → Komparativ, alle → Superlativ."
+   ],
+   "fehler": [
+    "„some of the most intelligent animals“ – mit the."
+   ],
+   "merke": "even + Komparativ: even smaller",
+   "stichworte": [
+    "Exercise 3–6"
+   ]
+  },
+  {
+   "titel": "5 · Exercise 7: Übersetzen",
+   "kurz": "Deutsch → Englisch",
+   "problem": "Grammar Exercise 7 (Lösung).",
+   "text": [
+    "Meine Tante ist größer als mein Onkel. → My aunt is taller than my uncle.",
+    "Hunde sind intelligenter als Kühe. → Dogs are more intelligent than cows.",
+    "Herr Smith ist der netteste Lehrer an unserer Schule. → Mr Smith is the nicest teacher at our school.",
+    "Jane ist die intelligenteste Schülerin in meiner Klasse. → Jane is the most intelligent pupil in my class.",
+    "Tom ist kleiner als sein Bruder. → Tom is smaller than his brother.",
+    "Ich bin so groß wie du. → I'm as tall as you.",
+    "Er ist der beste Spieler im Team. → He is the best player in the team.",
+    "Deine Erkältung (cold) ist schlimmer als gestern. → Your cold is worse than yesterday.",
+    "Caroline ist das schönste Mädchen in der Stadt. → Caroline is the prettiest girl in town.",
+    "Er ist dümmer als ich. → He is more stupid (dumber) than me.",
+    "Unser Auto ist langsamer als Peters Auto. → Our car is slower than Pete's (car).",
+    "Das ist die heißeste Suppe, die ich je gegessen habe. → This is the hottest soup I've ever eaten.",
+    "Sein letzter Film war so gut wie der erste. → His last film was as good as the first."
+   ],
+   "schritte": [
+    "Vergleichswort finden: als → than, so … wie → as … as.",
+    "Steigerungsform wählen."
+   ],
+   "fehler": [
+    "als ≠ as! größer als = taller than",
+    "so groß wie = as tall as (nicht „so tall as“)"
+   ],
+   "merke": "als → than · so … wie → as … as",
+   "stichworte": [
+    "Übersetzen"
+   ]
+  },
+  {
+   "titel": "6 · Exercise 8: Lückentext",
+   "kurz": "Die richtige Form im Text",
+   "problem": "Grammar Exercise 8 (Lösung).",
+   "text": [
+    "This summer was a lot colder than the last one. I hope the next summer will be warmer than this one! This is the best chocolate cake I've ever tried. Yes, of course. I found it in this old cookbook. Let's buy this watch. It is cheaper than the others. Yes, it is, but the others look much nicer. And this one is not much more expensive than that one; it only costs 5 dollars more. There were three dogs in our garden. One was very small. The other one was a little bigger than the first one. The last one was as big as the second dog. We have cleaned the whole house. The kitchen is now as clean as the bathroom. But the living room is a bit cleaner than my brother's room because he is so untidy. My room is the cleanest of all!"
+   ],
+   "schritte": [
+    "Signalwörter suchen: than, the, as … as, very."
+   ],
+   "fehler": [
+    "as clean as – Grundform, nicht cleaner!"
+   ],
+   "merke": "very / as … as → Grundform · than → Komparativ · the → Superlativ",
+   "stichworte": [
+    "Exercise 8"
+   ]
+  },
+  {
+   "titel": "7 · Perfect English Grammar + AD002",
+   "kurz": "Vergleichssätze ergänzen",
+   "problem": "Perfect English Grammar Exercise 1 (Answers) + worksheets.english-grammar.at AD002 (KEY).",
+   "text": [
+    "Dogs are more intelligent than rabbits. Lucy is older than Ellie. Russia is far larger than the UK. My Latin class is more boring than my English class. In the UK, the streets are generally narrower than the streets in the USA. London is busier than Glasgow. Julie is quieter than her sister. Amanda is more ambitious than her classmates. My garden is a lot more colourful than this park. His house is a bit more comfortable than a hotel.",
+    "The Nile is one of the longest rivers in the world. This is the most interesting book I have ever read. A spider is sometimes more frightening than a large snake. Mr Harper is the most boring teacher in the whole school. He is even more boring than my French teacher. A bike path is usually narrower than the lane of a road. People say women are more polite than men. A computer is much more expensive than a pocket calculator. My sister is not as tall as her mother. Snowboarding is more exciting than skiing. Children usually have less money to spend than teenagers. July and August are normally the hottest months of the year. Paul is the slowest runner in our class. Nobody is slower than he is. In this test she has made fewer mistakes than in the last one. Sandra is the cleverest girl I know. The film I watched yesterday was more interesting than the one on Saturday. Peter is the worst player on our team. English is not as difficult as German but more difficult than other languages. English is not as difficult as German but more difficult than other languages. Bill works harder than ever. Mrs Simmons is the most polite teacher I have ever met. This chair is not as comfortable as the one in the living room."
+   ],
+   "schritte": [
+    "far / a lot / much / a bit vor dem Komparativ verstärken oder schwächen."
+   ],
+   "fehler": [
+    "little → less (weniger Geld), few → fewer (weniger Fehler)."
+   ],
+   "merke": "polite: more polite ODER politer – beides richtig.",
+   "stichworte": [
+    "Perfect English Grammar",
+    "AD002"
+   ]
+  },
+  {
+   "titel": "8 · Klett Übungsblatt 10",
+   "kurz": "Übung 1–4",
+   "problem": "Klett Sicher im Abi – Übungsblatt 10 (Lösungen).",
+   "text": [
+    "Ü1: Carina is nice, but Tina is nicer. Selina is the nicest of all. Fred is helpful, but Steven is more helpful. Thomas is the most helpful of all. The rat is big, but the tiger is bigger. The elephant is the biggest of all. Soccer is dangerous, but rock climbing is more dangerous. Skydiving is the most dangerous of all.",
+    "Ü2: pure – purer – purest · hot – hotter – hottest · happy – happier – happiest · angry – angrier – angriest · fat – fatter – fattest",
+    "Ü3: The green sweater is nicer than the blue sweater. The book is heavier than the CD. The mouse isn't as intelligent as the elephant. The girl is as nervous as the woman. The cake is not as good as the pudding.",
+    "Ü4: a) than b) the coolest c) expensive as d) better than e) practical as f) bigger g) most interesting"
+   ],
+   "schritte": [
+    "Punkte zählen: gleich viele → as … as; weniger → not as … as; mehr → -er than."
+   ],
+   "fehler": [
+    "pure → purer (nur -r)",
+    "hot → hotter"
+   ],
+   "merke": "• = •  → as … as",
+   "stichworte": [
+    "Klett"
+   ]
+  },
+  {
+   "titel": "9 · Lernwolf + levrai",
+   "kurz": "Tabellen und Sätze",
+   "problem": "Lernwolf Arbeitsblatt (Regeln 1–5, Musterlösung) + levrai Arbeitsblatt 1 und 2 (Lösung 1, 2).",
+   "text": [
+    "Lernwolf: cheap – cheaper – cheapest · nice – nicer – nicest · big – bigger – biggest · happy – happier – happiest · busy – busier – busiest · easy – easier – easiest · famous – more famous – most famous · careful – more careful – most careful · difficult – more difficult – most difficult · good – better – best · far – further – furthest · bad – worse – worst · much / many – more – most · few – fewer – fewest · near – nearer – nearest / next",
+    "Musterlösung: \"I think London is the most exciting town in the world.\" \"No, I think New York is more exciting than London!\" \"Don't you think these apples are worse than those oranges?\" In winter the nights are longer than in summer. Is Donald Duck more famous than Mickey Mouse? Buy this car! It's the best you can get for your money. A car is fast, but a train is faster and a plane is the fastest. A car is fast, but a train is faster and a plane is the fastest. \"This shirt is very nice!\" – \"No, that shirt is much nicer!\" English is difficult. Many people think German is more difficult! But Japanese is the most difficult language in the world.",
+    "levrai 1: This is the smallest car in the world. Peter is smaller than Lucy. Lily's hair is longer than Lucy's. Sue has the longest hair. My computer is newer than yours. Pete has the newest computer. My dad is older than your dad. Your dad is the oldest.",
+    "levrai 2: The blue car is faster than the red one. The green car is the fastest. French is harder than English. German is the hardest subject. The blue T-shirt is cooler than the yellow one. Red is the coolest colour. Autumn is colder than summer. Winter is the coldest season. This blue pen is darker than the yellow one. The black pen is the darkest. Jake is cleverer than Ben. Lucy is the cleverest. The Tube is quicker than the bus. The DLR is the quickest. Pete's song was greater than Ben's. But Jake's was the greatest."
+   ],
+   "schritte": [
+    "Grundform – Komparativ – Superlativ laut aufsagen."
+   ],
+   "fehler": [
+    "clever → cleverer, cleverest"
+   ],
+   "merke": "far – further – furthest; near – nearer – nearest/next",
+   "stichworte": [
+    "Lernwolf",
+    "levrai"
+   ]
+  },
+  {
+   "titel": "10 · Asking for and giving directions",
+   "kurz": "Stadtplan und Prompt Cards",
+   "problem": "Liveworksheets-Stadtplan (ohne Lösungsblatt – nur eindeutige Stellen) + Prompt Card A/B „Asking the way – using a map“.",
+   "text": [
+    "True/False: The post office is between the travel's agent and the police station. (False) The music shop is between the café and the toy shop. (True) The Italian restaurant is opposite the bus stop. (True) The Red Star hotel is on Third Avenue. (False) The park is on Parkhill Road. (True)",
+    "The Bookstore is between the History Museum and the supermarket. The Hospital is opposite the park. The swimming pool is next to the bakery.",
+    "Bank: opposite the school and next to the garage. Market: on your left, opposite the swimming pool.",
+    "Card A fragt nach: Art Café, Post Office, Tourist Information Office. Card B fragt nach: Art Museum, Supermarket, Bank.",
+    "Wichtige Wörter: opposite, between, next to, not far from, go straight ahead, turn left/right, go past, go along, on your left/right, roundabout."
+   ],
+   "schritte": [
+    "Start „you are here“ suchen.",
+    "Mit dem Finger den Weg gehen.",
+    "Am Ende sagen, wo das Ziel ist."
+   ],
+   "fehler": [
+    "between braucht zwei Orte: between A and B."
+   ],
+   "merke": "Weg + Ziel: Go … turn … It's on your left, opposite …",
+   "stichworte": [
+    "Map",
+    "Directions"
+   ]
+  }
+ ],
+ "podcast": {
+  "titel": "Übungsblätter für die Schularbeit – Podcast",
+  "kurz": "Zehn kurze Folgen zu deinen Übungsblättern.",
+  "kapitel": [
+   {
+    "titel": "Folge 1 · Die Regeln",
+    "text": "Hallo Valentin! In diesem Podcast gehen wir deine Übungsblätter für die Schularbeit am Dienstag durch.\nZuerst die Regeln. Wenn zwei gleich sind, sagst du as … as: John is as tall as Bill.\nIst einer größer, kommt than: John is taller than Bill.\nUnd der Größte von allen bekommt the: John is the tallest boy in his class.\nKurze Wörter bekommen e r und e s t. Lange Wörter bekommen more und most.\nUnd merk dir die Ausnahmen: good, better, best. bad, worse, worst. little, less, least."
+   },
+   {
+    "titel": "Folge 2 · Die große Tabelle",
+    "text": "Folge zwei: die große Tabelle aus Exercise 1.\nAchte auf die Schreibweise. Bei fit, slim, thin, fat und big verdoppelt sich der letzte Buchstabe: fitter, slimmer, thinner, fatter, bigger.\nBei Wörtern auf y wird das y zu i: healthier, happier, sillier, friendlier, hungrier, easier, earlier.\nUnd lange Wörter wie beautiful, interesting, fascinating oder delicious bekommen more und the most."
+   },
+   {
+    "titel": "Folge 3 · Peter",
+    "text": "Folge drei: der Text über Peter.\nPeter is my best friend. He is the smartest boy in my class. Aber im Sport ist er schlecht: He is always the slowest.\nSeine Freundin Jenny is the prettiest girl at our school, and she is cooler than the other girls.\nDenk dran: best kommt von good, und worst kommt von bad."
+   },
+   {
+    "titel": "Folge 4 · Tiere vergleichen",
+    "text": "Folge vier: Tiere.\nElephants are bigger than zebras. Lions are more dangerous than horses. Horses are faster than cows. Mice are smaller than cats.\nUnd die Superlative: Whales are the biggest animals in the world. Cheetahs are the fastest animals. Bears and wolves are the most dangerous animals in Europe."
+   },
+   {
+    "titel": "Folge 5 · Übersetzen",
+    "text": "Folge fünf: Übersetzen.\nDas Wichtigste: als heißt than, nicht as. Meine Tante ist größer als mein Onkel: My aunt is taller than my uncle.\nAber so groß wie heißt as tall as: I'm as tall as you.\nUnd: Er ist der beste Spieler im Team: He is the best player in the team."
+   },
+   {
+    "titel": "Folge 6 · Der Lückentext",
+    "text": "Folge sechs: der Lückentext mit cold, good, cheap und clean.\nThis summer was a lot colder than the last one.\nThis is the best chocolate cake I've ever tried.\nThe kitchen is now as clean as the bathroom. Achtung: Nach as kommt die Grundform!\nAnd my room is the cleanest of all."
+   },
+   {
+    "titel": "Folge 7 · Sätze aus dem Internet-Blatt",
+    "text": "Folge sieben: die Sätze von Perfect English Grammar und dem B1-Blatt.\nDogs are more intelligent than rabbits. London is busier than Glasgow.\nThe Nile is one of the longest rivers in the world.\nChildren usually have less money than teenagers – little, less, least.\nAnd she has made fewer mistakes – few, fewer, fewest.\nBei polite und clever sind beide Formen richtig: politer oder more polite."
+   },
+   {
+    "titel": "Folge 8 · Klett",
+    "text": "Folge acht: das Klett-Blatt.\nCarina is nice, but Tina is nicer. Selina is the nicest of all.\nBei gleich vielen Punkten nimmst du as … as: The girl is as nervous as the woman.\nHat das erste Ding weniger Punkte, sagst du not as … as: The cake is not as good as the pudding.\nUnd die Schreibweise: hot, hotter, hottest. angry, angrier, angriest."
+   },
+   {
+    "titel": "Folge 9 · Lernwolf und levrai",
+    "text": "Folge neun: Lernwolf und levrai.\nI think London is the most exciting town in the world. In winter the nights are longer than in summer.\nA car is fast, but a train is faster and a plane is the fastest.\nUnd von levrai: Winter is the coldest season. The Tube is quicker than the bus. Jake is cleverer than Ben."
+   },
+   {
+    "titel": "Folge 10 · Der Stadtplan",
+    "text": "Letzte Folge: Wegbeschreibungen mit dem Stadtplan.\nThe Bookstore is between the History Museum and the supermarket.\nThe Hospital is opposite the park. The swimming pool is next to the bakery.\nWenn du einen Weg beschreibst: Go straight ahead, turn left, go past the hotel, and it's on your left, opposite the swimming pool.\nViel Erfolg bei der Schularbeit, Valentin!"
+   }
+  ]
+ }
+}

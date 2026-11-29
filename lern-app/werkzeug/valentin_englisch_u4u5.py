@@ -4,7 +4,7 @@
 Baut zwei Pakete:
   valentin-en-u4u5  – 2. Englisch-Schularbeit 1.12.
   valentin-en-wege  – eigene Runde „Phrases für Wegbeschreibungen“
-Danach fragen_bauen.py laufen lassen."""
+Danach valentin_englisch_uebungsblaetter.py (hängt Stadtplan-Fragen an valentin-en-wege an) und fragen_bauen.py laufen lassen."""
 import json, os, random
 
 HIER = os.path.dirname(os.path.abspath(__file__))
