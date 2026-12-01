@@ -1,0 +1,3320 @@
+{
+ "paket": "valentin-mx4stmq7",
+ "kapitel": "Bruchzahlen",
+ "datum": "2026-12-01 15:35",
+ "quelle": "Arbeitsblätter Bruchzahlen (9 Fotos, 1.12.): Bruchzahlen, echte/unechte Brüche, gemischte Zahlen, Brüche vergleichen, Erweitern und Kürzen",
+ "teststoff": {
+  "titel": "Bruchzahlen",
+  "quelle": "Arbeitsblätter Bruchzahlen (9 Fotos, 1.12.): Bruchzahlen, echte/unechte Brüche, gemischte Zahlen, Brüche vergleichen, Erweitern und Kürzen",
+  "punkte": [
+   "Bruchzahlen: Zähler, Bruchstrich, Nenner",
+   "Echte und unechte Brüche (Vergleich mit 1)",
+   "Bruchteile aus Bildern ablesen",
+   "Gemischte Zahlen ↔ unechte Brüche",
+   "Brüche vergleichen und ordnen (gleicher Zähler / gleicher Nenner)",
+   "Erweitern von Brüchen",
+   "Kürzen von Brüchen"
+  ],
+  "markiert": []
+ },
+ "bereichstests": [
+  {
+   "titel": "Test: Zähler, Nenner",
+   "stoff": [
+    0
+   ],
+   "n": 8
+  },
+  {
+   "titel": "Test: Echt/unecht",
+   "stoff": [
+    1
+   ],
+   "n": 8
+  },
+  {
+   "titel": "Test: Bilder ablesen",
+   "stoff": [
+    2
+   ],
+   "n": 8
+  },
+  {
+   "titel": "Test: Gemischte Zahlen",
+   "stoff": [
+    3
+   ],
+   "n": 8
+  },
+  {
+   "titel": "Test: Vergleichen & ordnen",
+   "stoff": [
+    4
+   ],
+   "n": 8
+  },
+  {
+   "titel": "Test: Erweitern",
+   "stoff": [
+    5
+   ],
+   "n": 8
+  },
+  {
+   "titel": "Test: Kürzen",
+   "stoff": [
+    6
+   ],
+   "n": 8
+  }
+ ],
+ "fragen": [
+  {
+   "typ": "eingabe",
+   "art": "Bruch anschreiben",
+   "frage": "Schreib „drei Achtel“ als Bruch (z. B. 2/5).",
+   "antwort": [
+    "3/8",
+    "3 / 8"
+   ],
+   "erklaerung": "drei Achtel = 3/8. Arbeitsblatt „Bruchzahlen“, Aufgabe a.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bruch lesen",
+   "frage": "Wie spricht man den Bruch 3/8?",
+   "optionen": [
+    "drei Halbe",
+    "ein Sechstel",
+    "drei Achtel",
+    "vier Drittel"
+   ],
+   "antwort": "drei Achtel",
+   "erklaerung": "3/8 = drei Achtel. Arbeitsblatt „Bruchzahlen“, Aufgabe a.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Zähler",
+   "frage": "Wie heißt der Zähler von 3/8?",
+   "antwort": [
+    "3"
+   ],
+   "erklaerung": "Der Zähler steht oberhalb des Bruchstrichs: 3. Arbeitsblatt „Bruchzahlen“, grüner Kasten.",
+   "stoff": 0,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Nenner",
+   "frage": "Wie heißt der Nenner von 3/8?",
+   "antwort": [
+    "8"
+   ],
+   "erklaerung": "Der Nenner steht unter dem Bruchstrich: 8. Arbeitsblatt „Bruchzahlen“, grüner Kasten.",
+   "stoff": 0,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bruch anschreiben",
+   "frage": "Schreib „ein Sechstel“ als Bruch (z. B. 2/5).",
+   "antwort": [
+    "1/6",
+    "1 / 6"
+   ],
+   "erklaerung": "ein Sechstel = 1/6. Arbeitsblatt „Bruchzahlen“, Aufgabe a.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bruch lesen",
+   "frage": "Wie spricht man den Bruch 1/6?",
+   "optionen": [
+    "drei Achtel",
+    "vier Drittel",
+    "drei Halbe",
+    "ein Sechstel"
+   ],
+   "antwort": "ein Sechstel",
+   "erklaerung": "1/6 = ein Sechstel. Arbeitsblatt „Bruchzahlen“, Aufgabe a.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Zähler",
+   "frage": "Wie heißt der Zähler von 1/6?",
+   "antwort": [
+    "1"
+   ],
+   "erklaerung": "Der Zähler steht oberhalb des Bruchstrichs: 1. Arbeitsblatt „Bruchzahlen“, grüner Kasten.",
+   "stoff": 0,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Nenner",
+   "frage": "Wie heißt der Nenner von 1/6?",
+   "antwort": [
+    "6"
+   ],
+   "erklaerung": "Der Nenner steht unter dem Bruchstrich: 6. Arbeitsblatt „Bruchzahlen“, grüner Kasten.",
+   "stoff": 0,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bruch anschreiben",
+   "frage": "Schreib „vier Drittel“ als Bruch (z. B. 2/5).",
+   "antwort": [
+    "4/3",
+    "4 / 3"
+   ],
+   "erklaerung": "vier Drittel = 4/3. Arbeitsblatt „Bruchzahlen“, Aufgabe a.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bruch lesen",
+   "frage": "Wie spricht man den Bruch 4/3?",
+   "optionen": [
+    "drei Achtel",
+    "vier Drittel",
+    "drei Halbe",
+    "ein Sechstel"
+   ],
+   "antwort": "vier Drittel",
+   "erklaerung": "4/3 = vier Drittel. Arbeitsblatt „Bruchzahlen“, Aufgabe a.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Zähler",
+   "frage": "Wie heißt der Zähler von 4/3?",
+   "antwort": [
+    "4"
+   ],
+   "erklaerung": "Der Zähler steht oberhalb des Bruchstrichs: 4. Arbeitsblatt „Bruchzahlen“, grüner Kasten.",
+   "stoff": 0,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Nenner",
+   "frage": "Wie heißt der Nenner von 4/3?",
+   "antwort": [
+    "3"
+   ],
+   "erklaerung": "Der Nenner steht unter dem Bruchstrich: 3. Arbeitsblatt „Bruchzahlen“, grüner Kasten.",
+   "stoff": 0,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bruch anschreiben",
+   "frage": "Schreib „drei Halbe“ als Bruch (z. B. 2/5).",
+   "antwort": [
+    "3/2",
+    "3 / 2"
+   ],
+   "erklaerung": "drei Halbe = 3/2. Arbeitsblatt „Bruchzahlen“, Aufgabe a.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bruch lesen",
+   "frage": "Wie spricht man den Bruch 3/2?",
+   "optionen": [
+    "vier Drittel",
+    "ein Sechstel",
+    "drei Halbe",
+    "drei Achtel"
+   ],
+   "antwort": "drei Halbe",
+   "erklaerung": "3/2 = drei Halbe. Arbeitsblatt „Bruchzahlen“, Aufgabe a.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Zähler",
+   "frage": "Wie heißt der Zähler von 3/2?",
+   "antwort": [
+    "3"
+   ],
+   "erklaerung": "Der Zähler steht oberhalb des Bruchstrichs: 3. Arbeitsblatt „Bruchzahlen“, grüner Kasten.",
+   "stoff": 0,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Nenner",
+   "frage": "Wie heißt der Nenner von 3/2?",
+   "antwort": [
+    "2"
+   ],
+   "erklaerung": "Der Nenner steht unter dem Bruchstrich: 2. Arbeitsblatt „Bruchzahlen“, grüner Kasten.",
+   "stoff": 0,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Begriffe",
+   "frage": "Wie heißt die Zahl OBERHALB des Bruchstrichs?",
+   "optionen": [
+    "Bruchstrich",
+    "Zähler",
+    "Nenner",
+    "Kürzungszahl"
+   ],
+   "antwort": "Zähler",
+   "erklaerung": "Zähler = natürliche Zahl oberhalb des Bruchstrichs. Arbeitsblatt „Bruchzahlen“, grüner Kasten.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Begriffe",
+   "frage": "Wie heißt die Zahl UNTER dem Bruchstrich?",
+   "optionen": [
+    "Erweiterungszahl",
+    "Ganze",
+    "Nenner",
+    "Zähler"
+   ],
+   "antwort": "Nenner",
+   "erklaerung": "Nenner = natürliche Zahl unter dem Bruchstrich. Arbeitsblatt „Bruchzahlen“, grüner Kasten.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Begriffe",
+   "frage": "Jeder Bruch besteht aus …",
+   "optionen": [
+    "Zähler und Ganzen",
+    "zwei Bruchstrichen",
+    "Nenner und Kürzungszahl",
+    "Zähler, Bruchstrich und Nenner"
+   ],
+   "antwort": "Zähler, Bruchstrich und Nenner",
+   "erklaerung": "Arbeitsblatt „Bruchzahlen“, grüner Kasten: Zähler, Bruchstrich, Nenner.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Begriffe",
+   "frage": "Was gibt der Nenner an?",
+   "optionen": [
+    "Die Kürzungszahl",
+    "In wie viele gleiche Teile das Ganze geteilt wurde",
+    "Wie viele Ganze es sind",
+    "Wie viele Teile genommen werden"
+   ],
+   "antwort": "In wie viele gleiche Teile das Ganze geteilt wurde",
+   "erklaerung": "Der Nenner sagt die Einteilung des Ganzen (Achtel = in 8 Teile). Arbeitsblätter „Bruchzahlen“ und „Erweitern“.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Begriffe",
+   "frage": "Was gibt der Zähler an?",
+   "optionen": [
+    "In wie viele Teile das Ganze geteilt ist",
+    "Den Bruchstrich",
+    "Die Anzahl an Teilen",
+    "Die Erweiterungszahl"
+   ],
+   "antwort": "Die Anzahl an Teilen",
+   "erklaerung": "Kasten „Vergleich mit gleichem Nenner“: der Zähler gibt die Anzahl an Teilen an.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Begriffe",
+   "frage": "Was für Zahlen sind Zähler und Nenner laut Arbeitsblatt?",
+   "optionen": [
+    "Kommazahlen",
+    "gemischte Zahlen",
+    "negative Zahlen",
+    "natürliche Zahlen"
+   ],
+   "antwort": "natürliche Zahlen",
+   "erklaerung": "Arbeitsblatt „Bruchzahlen“: „jene (natürliche) Zahl, die oberhalb/unter dem Bruchstrich steht“.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Begriffe",
+   "frage": "Woraus besteht das Arbeitsmaterial zum „Legen“ von Brüchen?",
+   "optionen": [
+    "Aus Münzen",
+    "Aus Bruchteilen eines Kreises (Tortenstücke)",
+    "Aus Würfeln",
+    "Aus Streichhölzern"
+   ],
+   "antwort": "Aus Bruchteilen eines Kreises (Tortenstücke)",
+   "erklaerung": "Arbeitsblatt „Bruchzahlen“: gleich große Kreissektoren („Tortenstücke“).",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Legen",
+   "frage": "Was macht man beim Legen, wenn ein Kreis voll ist?",
+   "optionen": [
+    "Den Nenner ändern",
+    "Die Teile übereinander legen",
+    "Aufhören",
+    "Gleich rechts daneben einen neuen Kreis beginnen"
+   ],
+   "antwort": "Gleich rechts daneben einen neuen Kreis beginnen",
+   "erklaerung": "Arbeitsblatt „Bruchzahlen“: nie übereinander legen, sondern rechts daneben einen neuen Kreis beginnen.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Beschreibe in eigenen Worten, was der Nenner und was der Zähler eines Bruches angibt.",
+   "kern": [
+    {
+     "t": "Nenner: in wie viele gleiche Teile das Ganze geteilt ist",
+     "w": [
+      "nenner.*(teil|geteilt|einteil)"
+     ]
+    },
+    {
+     "t": "Zähler: wie viele Teile man hat / nimmt",
+     "w": [
+      "zähler.*(anzahl|wie ?viele|teile)"
+     ]
+    }
+   ],
+   "mindest": 2,
+   "muster": "Der Nenner gibt an, in wie viele gleiche Teile das Ganze geteilt wurde. Der Zähler gibt an, wie viele solche Teile man hat.",
+   "antwort": "Der Nenner gibt an, in wie viele gleiche Teile das Ganze geteilt wurde. Der Zähler gibt an, wie viele solche Teile man hat.",
+   "erklaerung": "",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Echt oder unecht?",
+   "frage": "Ist 3/8 ein echter oder ein unechter Bruch?",
+   "optionen": [
+    "unechter Bruch",
+    "echter Bruch"
+   ],
+   "antwort": "echter Bruch",
+   "erklaerung": "3 < 8: Zähler kleiner als Nenner → echter Bruch. Arbeitsblatt „Bruchzahlen“ c/d.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Echt oder unecht?",
+   "frage": "Ist 1/6 ein echter oder ein unechter Bruch?",
+   "optionen": [
+    "unechter Bruch",
+    "echter Bruch"
+   ],
+   "antwort": "echter Bruch",
+   "erklaerung": "1 < 6: Zähler kleiner als Nenner → echter Bruch. Arbeitsblatt „Bruchzahlen“ c/d.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Echt oder unecht?",
+   "frage": "Ist 4/3 ein echter oder ein unechter Bruch?",
+   "optionen": [
+    "unechter Bruch",
+    "echter Bruch"
+   ],
+   "antwort": "unechter Bruch",
+   "erklaerung": "4 > 3: Zähler größer als Nenner → unechter Bruch. Arbeitsblatt „Bruchzahlen“ c/d.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Echt oder unecht?",
+   "frage": "Ist 3/2 ein echter oder ein unechter Bruch?",
+   "optionen": [
+    "echter Bruch",
+    "unechter Bruch"
+   ],
+   "antwort": "unechter Bruch",
+   "erklaerung": "3 > 2: Zähler größer als Nenner → unechter Bruch. Arbeitsblatt „Bruchzahlen“ c/d.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Echt oder unecht?",
+   "frage": "Ist 5/8 ein echter oder ein unechter Bruch?",
+   "optionen": [
+    "unechter Bruch",
+    "echter Bruch"
+   ],
+   "antwort": "echter Bruch",
+   "erklaerung": "5 < 8: Zähler kleiner als Nenner → echter Bruch. Arbeitsblatt „Bruchzahlen“ c/d.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Echt oder unecht?",
+   "frage": "Ist 2/5 ein echter oder ein unechter Bruch?",
+   "optionen": [
+    "unechter Bruch",
+    "echter Bruch"
+   ],
+   "antwort": "echter Bruch",
+   "erklaerung": "2 < 5: Zähler kleiner als Nenner → echter Bruch. Arbeitsblatt „Bruchzahlen“ c/d.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Echt oder unecht?",
+   "frage": "Ist 14/8 ein echter oder ein unechter Bruch?",
+   "optionen": [
+    "unechter Bruch",
+    "echter Bruch"
+   ],
+   "antwort": "unechter Bruch",
+   "erklaerung": "14 > 8: Zähler größer als Nenner → unechter Bruch. Arbeitsblatt „Bruchzahlen“ c/d.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Echt oder unecht?",
+   "frage": "Ist 10/6 ein echter oder ein unechter Bruch?",
+   "optionen": [
+    "unechter Bruch",
+    "echter Bruch"
+   ],
+   "antwort": "unechter Bruch",
+   "erklaerung": "10 > 6: Zähler größer als Nenner → unechter Bruch. Arbeitsblatt „Bruchzahlen“ c/d.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Echt oder unecht?",
+   "frage": "Ist 3/5 ein echter oder ein unechter Bruch?",
+   "optionen": [
+    "echter Bruch",
+    "unechter Bruch"
+   ],
+   "antwort": "echter Bruch",
+   "erklaerung": "3 < 5: Zähler kleiner als Nenner → echter Bruch. Arbeitsblatt „Bruchzahlen“ c/d.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Echt oder unecht?",
+   "frage": "Ist 7/6 ein echter oder ein unechter Bruch?",
+   "optionen": [
+    "echter Bruch",
+    "unechter Bruch"
+   ],
+   "antwort": "unechter Bruch",
+   "erklaerung": "7 > 6: Zähler größer als Nenner → unechter Bruch. Arbeitsblatt „Bruchzahlen“ c/d.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Echt oder unecht?",
+   "frage": "Ist 6/4 ein echter oder ein unechter Bruch?",
+   "optionen": [
+    "echter Bruch",
+    "unechter Bruch"
+   ],
+   "antwort": "unechter Bruch",
+   "erklaerung": "6 > 4: Zähler größer als Nenner → unechter Bruch. Arbeitsblatt „Bruchzahlen“ c/d.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Echt oder unecht?",
+   "frage": "Ist 4/15 ein echter oder ein unechter Bruch?",
+   "optionen": [
+    "echter Bruch",
+    "unechter Bruch"
+   ],
+   "antwort": "echter Bruch",
+   "erklaerung": "4 < 15: Zähler kleiner als Nenner → echter Bruch. Arbeitsblatt „Bruchzahlen“ c/d.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Echt oder unecht?",
+   "frage": "Ist 15/12 ein echter oder ein unechter Bruch?",
+   "optionen": [
+    "echter Bruch",
+    "unechter Bruch"
+   ],
+   "antwort": "unechter Bruch",
+   "erklaerung": "15 > 12: Zähler größer als Nenner → unechter Bruch. Arbeitsblatt „Bruchzahlen“ c/d.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Echt oder unecht?",
+   "frage": "Ist 13/7 ein echter oder ein unechter Bruch?",
+   "optionen": [
+    "echter Bruch",
+    "unechter Bruch"
+   ],
+   "antwort": "unechter Bruch",
+   "erklaerung": "13 > 7: Zähler größer als Nenner → unechter Bruch. Arbeitsblatt „Bruchzahlen“ c/d.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Mit 1 vergleichen",
+   "frage": "Setze < oder > richtig ein:  3/8  ☐  1",
+   "optionen": [
+    "<",
+    ">"
+   ],
+   "antwort": "<",
+   "erklaerung": "3/8 ist kleiner als ein Ganzes. Arbeitsblatt „Bruchzahlen“ c/d, Aufgabe c.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Mit 1 vergleichen",
+   "frage": "Setze < oder > richtig ein:  1/6  ☐  1",
+   "optionen": [
+    ">",
+    "<"
+   ],
+   "antwort": "<",
+   "erklaerung": "1/6 ist kleiner als ein Ganzes. Arbeitsblatt „Bruchzahlen“ c/d, Aufgabe c.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Mit 1 vergleichen",
+   "frage": "Setze < oder > richtig ein:  4/3  ☐  1",
+   "optionen": [
+    ">",
+    "<"
+   ],
+   "antwort": ">",
+   "erklaerung": "4/3 ist größer als ein Ganzes. Arbeitsblatt „Bruchzahlen“ c/d, Aufgabe c.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Mit 1 vergleichen",
+   "frage": "Setze < oder > richtig ein:  3/2  ☐  1",
+   "optionen": [
+    ">",
+    "<"
+   ],
+   "antwort": ">",
+   "erklaerung": "3/2 ist größer als ein Ganzes. Arbeitsblatt „Bruchzahlen“ c/d, Aufgabe c.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Begriffe",
+   "frage": "Ein Bruch, dessen Wert kleiner als 1 ist, heißt …",
+   "optionen": [
+    "Kürzungszahl",
+    "unechter Bruch",
+    "gemischte Zahl",
+    "echter Bruch"
+   ],
+   "antwort": "echter Bruch",
+   "erklaerung": "Arbeitsblatt „Bruchzahlen“ c/d, grüner Kasten.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Begriffe",
+   "frage": "Ein Bruch, dessen Wert größer als 1 ist, heißt …",
+   "optionen": [
+    "unechter Bruch",
+    "Stammbruch",
+    "echter Bruch",
+    "Nenner"
+   ],
+   "antwort": "unechter Bruch",
+   "erklaerung": "Arbeitsblatt „Bruchzahlen“ c/d, grüner Kasten.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Regel",
+   "frage": "a/b ist ein unechter Bruch, wenn …",
+   "optionen": [
+    "a < b",
+    "a > b",
+    "b = 1",
+    "a = 0"
+   ],
+   "antwort": "a > b",
+   "erklaerung": "Kurz: a/b ist ein unechter Bruch, wenn a > b (Zähler größer als Nenner).",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Regel",
+   "frage": "a/b ist ein echter Bruch, wenn …",
+   "optionen": [
+    "a = b + 1",
+    "a > b",
+    "b < a",
+    "a < b"
+   ],
+   "antwort": "a < b",
+   "erklaerung": "Kurz: a/b ist ein echter Bruch, wenn a < b (Zähler kleiner als Nenner).",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Beschreibe allgemein, wie man einem Bruch a/b ansieht, ob er echt oder unecht ist.",
+   "kern": [
+    {
+     "t": "echt: Zähler kleiner als Nenner",
+     "w": [
+      "echt.*(zähler|a).*(kleiner|<)",
+      "(kleiner|<).*echt"
+     ]
+    },
+    {
+     "t": "unecht: Zähler größer als Nenner",
+     "w": [
+      "unecht.*(zähler|a).*(größer|grösser|>)",
+      "(größer|grösser|>).*unecht"
+     ]
+    }
+   ],
+   "mindest": 2,
+   "muster": "a/b ist ein echter Bruch, wenn der Zähler a kleiner als der Nenner b ist. a/b ist ein unechter Bruch, wenn der Zähler a größer als der Nenner b ist.",
+   "antwort": "a/b ist ein echter Bruch, wenn der Zähler a kleiner als der Nenner b ist. a/b ist ein unechter Bruch, wenn der Zähler a größer als der Nenner b ist.",
+   "erklaerung": "",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Ein Fünfeck ist in 5 gleiche Dreiecke geteilt, 2 davon sind blau gefärbt.\nWelche Bruchzahl ist markiert? (z. B. 2/5)",
+   "antwort": [
+    "2/5",
+    "2 / 5"
+   ],
+   "erklaerung": "Nenner = Teile pro Ganzem (5), Zähler = gefärbte Teile (2) → 2/5. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Ein Fünfeck ist in 5 gleiche Dreiecke geteilt, 2 davon sind blau gefärbt.\nWie heißt der Nenner der markierten Bruchzahl?",
+   "antwort": [
+    "5"
+   ],
+   "erklaerung": "In 5 gleiche Teile geteilt → Nenner 5. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Ein Fünfeck ist in 5 gleiche Dreiecke geteilt, 2 davon sind blau gefärbt.\nWie heißt der Zähler der markierten Bruchzahl?",
+   "antwort": [
+    "2"
+   ],
+   "erklaerung": "2 Teile gefärbt → Zähler 2. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bild ablesen",
+   "frage": "Ein Fünfeck ist in 5 gleiche Dreiecke geteilt, 2 davon sind blau gefärbt.\nEchter oder unechter Bruch?",
+   "optionen": [
+    "unechter Bruch",
+    "echter Bruch"
+   ],
+   "antwort": "echter Bruch",
+   "erklaerung": "2/5: Zähler < Nenner → echt. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Ein Fünfeck ist in 5 gleiche Dreiecke geteilt, 3 davon sind blau gefärbt.\nWelche Bruchzahl ist markiert? (z. B. 2/5)",
+   "antwort": [
+    "3/5",
+    "3 / 5"
+   ],
+   "erklaerung": "Nenner = Teile pro Ganzem (5), Zähler = gefärbte Teile (3) → 3/5. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Ein Fünfeck ist in 5 gleiche Dreiecke geteilt, 3 davon sind blau gefärbt.\nWie heißt der Nenner der markierten Bruchzahl?",
+   "antwort": [
+    "5"
+   ],
+   "erklaerung": "In 5 gleiche Teile geteilt → Nenner 5. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Ein Fünfeck ist in 5 gleiche Dreiecke geteilt, 3 davon sind blau gefärbt.\nWie heißt der Zähler der markierten Bruchzahl?",
+   "antwort": [
+    "3"
+   ],
+   "erklaerung": "3 Teile gefärbt → Zähler 3. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bild ablesen",
+   "frage": "Ein Fünfeck ist in 5 gleiche Dreiecke geteilt, 3 davon sind blau gefärbt.\nEchter oder unechter Bruch?",
+   "optionen": [
+    "echter Bruch",
+    "unechter Bruch"
+   ],
+   "antwort": "echter Bruch",
+   "erklaerung": "3/5: Zähler < Nenner → echt. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Zwei Dreiecke sind jeweils in 3 gleiche Teile geteilt. Im ersten sind alle 3, im zweiten 1 Teil gefärbt.\nWelche Bruchzahl ist markiert? (z. B. 2/5)",
+   "antwort": [
+    "4/3",
+    "4 / 3"
+   ],
+   "erklaerung": "Nenner = Teile pro Ganzem (3), Zähler = gefärbte Teile (4) → 4/3. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Zwei Dreiecke sind jeweils in 3 gleiche Teile geteilt. Im ersten sind alle 3, im zweiten 1 Teil gefärbt.\nWie heißt der Nenner der markierten Bruchzahl?",
+   "antwort": [
+    "3"
+   ],
+   "erklaerung": "In 3 gleiche Teile geteilt → Nenner 3. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Zwei Dreiecke sind jeweils in 3 gleiche Teile geteilt. Im ersten sind alle 3, im zweiten 1 Teil gefärbt.\nWie heißt der Zähler der markierten Bruchzahl?",
+   "antwort": [
+    "4"
+   ],
+   "erklaerung": "4 Teile gefärbt → Zähler 4. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bild ablesen",
+   "frage": "Zwei Dreiecke sind jeweils in 3 gleiche Teile geteilt. Im ersten sind alle 3, im zweiten 1 Teil gefärbt.\nEchter oder unechter Bruch?",
+   "optionen": [
+    "unechter Bruch",
+    "echter Bruch"
+   ],
+   "antwort": "unechter Bruch",
+   "erklaerung": "4/3: Zähler > Nenner → unecht (mehr als ein Ganzes). Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Zwei Rechtecke sind jeweils in 6 gleiche Streifen geteilt. Das erste ist ganz gefärbt (6), im zweiten sind 4 Streifen gefärbt.\nWelche Bruchzahl ist markiert? (z. B. 2/5)",
+   "antwort": [
+    "10/6",
+    "10 / 6"
+   ],
+   "erklaerung": "Nenner = Teile pro Ganzem (6), Zähler = gefärbte Teile (10) → 10/6. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Zwei Rechtecke sind jeweils in 6 gleiche Streifen geteilt. Das erste ist ganz gefärbt (6), im zweiten sind 4 Streifen gefärbt.\nWie heißt der Nenner der markierten Bruchzahl?",
+   "antwort": [
+    "6"
+   ],
+   "erklaerung": "In 6 gleiche Teile geteilt → Nenner 6. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Zwei Rechtecke sind jeweils in 6 gleiche Streifen geteilt. Das erste ist ganz gefärbt (6), im zweiten sind 4 Streifen gefärbt.\nWie heißt der Zähler der markierten Bruchzahl?",
+   "antwort": [
+    "10"
+   ],
+   "erklaerung": "10 Teile gefärbt → Zähler 10. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bild ablesen",
+   "frage": "Zwei Rechtecke sind jeweils in 6 gleiche Streifen geteilt. Das erste ist ganz gefärbt (6), im zweiten sind 4 Streifen gefärbt.\nEchter oder unechter Bruch?",
+   "optionen": [
+    "echter Bruch",
+    "unechter Bruch"
+   ],
+   "antwort": "unechter Bruch",
+   "erklaerung": "10/6: Zähler > Nenner → unecht (mehr als ein Ganzes). Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Zwei Quadrate sind jeweils in 8 gleiche Dreiecke geteilt. Das erste ist ganz gefärbt (8), im zweiten sind 6 Teile gefärbt.\nWelche Bruchzahl ist markiert? (z. B. 2/5)",
+   "antwort": [
+    "14/8",
+    "14 / 8"
+   ],
+   "erklaerung": "Nenner = Teile pro Ganzem (8), Zähler = gefärbte Teile (14) → 14/8. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Zwei Quadrate sind jeweils in 8 gleiche Dreiecke geteilt. Das erste ist ganz gefärbt (8), im zweiten sind 6 Teile gefärbt.\nWie heißt der Nenner der markierten Bruchzahl?",
+   "antwort": [
+    "8"
+   ],
+   "erklaerung": "In 8 gleiche Teile geteilt → Nenner 8. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Zwei Quadrate sind jeweils in 8 gleiche Dreiecke geteilt. Das erste ist ganz gefärbt (8), im zweiten sind 6 Teile gefärbt.\nWie heißt der Zähler der markierten Bruchzahl?",
+   "antwort": [
+    "14"
+   ],
+   "erklaerung": "14 Teile gefärbt → Zähler 14. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bild ablesen",
+   "frage": "Zwei Quadrate sind jeweils in 8 gleiche Dreiecke geteilt. Das erste ist ganz gefärbt (8), im zweiten sind 6 Teile gefärbt.\nEchter oder unechter Bruch?",
+   "optionen": [
+    "echter Bruch",
+    "unechter Bruch"
+   ],
+   "antwort": "unechter Bruch",
+   "erklaerung": "14/8: Zähler > Nenner → unecht (mehr als ein Ganzes). Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Ein Quadrat ist in 8 gleiche Dreiecke geteilt, 5 davon sind gelb gefärbt.\nWelche Bruchzahl ist markiert? (z. B. 2/5)",
+   "antwort": [
+    "5/8",
+    "5 / 8"
+   ],
+   "erklaerung": "Nenner = Teile pro Ganzem (8), Zähler = gefärbte Teile (5) → 5/8. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Ein Quadrat ist in 8 gleiche Dreiecke geteilt, 5 davon sind gelb gefärbt.\nWie heißt der Nenner der markierten Bruchzahl?",
+   "antwort": [
+    "8"
+   ],
+   "erklaerung": "In 8 gleiche Teile geteilt → Nenner 8. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild ablesen",
+   "frage": "Ein Quadrat ist in 8 gleiche Dreiecke geteilt, 5 davon sind gelb gefärbt.\nWie heißt der Zähler der markierten Bruchzahl?",
+   "antwort": [
+    "5"
+   ],
+   "erklaerung": "5 Teile gefärbt → Zähler 5. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bild ablesen",
+   "frage": "Ein Quadrat ist in 8 gleiche Dreiecke geteilt, 5 davon sind gelb gefärbt.\nEchter oder unechter Bruch?",
+   "optionen": [
+    "unechter Bruch",
+    "echter Bruch"
+   ],
+   "antwort": "echter Bruch",
+   "erklaerung": "5/8: Zähler < Nenner → echt. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bild ablesen",
+   "frage": "Ein Halbkreis besteht aus 4 Achtel-Tortenstücken. Welcher Bruch ist das?",
+   "optionen": [
+    "8/4",
+    "4/4",
+    "1/8",
+    "4/8"
+   ],
+   "antwort": "4/8",
+   "erklaerung": "4 Stück zu je 1/8 → 4/8. Arbeitsblatt „Kürzen“, Aufgabe 1.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bild ablesen",
+   "frage": "Ein Kreisstück besteht aus 8 Zwölftel-Tortenstücken. Welcher Bruch ist das?",
+   "optionen": [
+    "8/12",
+    "12/8",
+    "8/8",
+    "1/12"
+   ],
+   "antwort": "8/12",
+   "erklaerung": "8 Stück zu je 1/12 → 8/12. Arbeitsblatt „Kürzen“, Aufgabe 1.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In gemischte Zahl",
+   "frage": "Verwandle 13/7 in eine gemischte Zahl. Wie viele GANZE sind es?",
+   "antwort": [
+    "1"
+   ],
+   "erklaerung": "13/7 = 1 6/7: 1·7 = 7, Rest 6. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In gemischte Zahl",
+   "frage": "13/7 = 1 ?/7. Welcher Zähler fehlt?",
+   "antwort": [
+    "6"
+   ],
+   "erklaerung": "13 − 7 = 6 → 13/7 = 1 6/7. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "In gemischte Zahl",
+   "frage": "Welche gemischte Zahl ist gleich 13/7?",
+   "optionen": [
+    "1 6/7",
+    "1 7/7",
+    "2 6/7",
+    "6 1/7"
+   ],
+   "antwort": "1 6/7",
+   "erklaerung": "13/7 = 1 Ganzes und 6/7. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 1 6/7 in einen unechten Bruch. Wie heißt der Zähler? (Nenner bleibt 7)",
+   "antwort": [
+    "13"
+   ],
+   "erklaerung": "1·7 + 6 = 13 → 13/7. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In gemischte Zahl",
+   "frage": "Verwandle 7/6 in eine gemischte Zahl. Wie viele GANZE sind es?",
+   "antwort": [
+    "1"
+   ],
+   "erklaerung": "7/6 = 1 1/6: 1·6 = 6, Rest 1. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In gemischte Zahl",
+   "frage": "7/6 = 1 ?/6. Welcher Zähler fehlt?",
+   "antwort": [
+    "1"
+   ],
+   "erklaerung": "7 − 6 = 1 → 7/6 = 1 1/6. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "In gemischte Zahl",
+   "frage": "Welche gemischte Zahl ist gleich 7/6?",
+   "optionen": [
+    "1 2/6",
+    "2 1/6",
+    "1 1/6"
+   ],
+   "antwort": "1 1/6",
+   "erklaerung": "7/6 = 1 Ganzes und 1/6. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 1 1/6 in einen unechten Bruch. Wie heißt der Zähler? (Nenner bleibt 6)",
+   "antwort": [
+    "7"
+   ],
+   "erklaerung": "1·6 + 1 = 7 → 7/6. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In gemischte Zahl",
+   "frage": "Verwandle 6/4 in eine gemischte Zahl. Wie viele GANZE sind es?",
+   "antwort": [
+    "1"
+   ],
+   "erklaerung": "6/4 = 1 2/4: 1·4 = 4, Rest 2. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In gemischte Zahl",
+   "frage": "6/4 = 1 ?/4. Welcher Zähler fehlt?",
+   "antwort": [
+    "2"
+   ],
+   "erklaerung": "6 − 4 = 2 → 6/4 = 1 2/4. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "In gemischte Zahl",
+   "frage": "Welche gemischte Zahl ist gleich 6/4?",
+   "optionen": [
+    "2 1/4",
+    "1 2/4",
+    "1 3/4",
+    "2 2/4"
+   ],
+   "antwort": "1 2/4",
+   "erklaerung": "6/4 = 1 Ganzes und 2/4. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 1 2/4 in einen unechten Bruch. Wie heißt der Zähler? (Nenner bleibt 4)",
+   "antwort": [
+    "6"
+   ],
+   "erklaerung": "1·4 + 2 = 6 → 6/4. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In gemischte Zahl",
+   "frage": "Verwandle 15/12 in eine gemischte Zahl. Wie viele GANZE sind es?",
+   "antwort": [
+    "1"
+   ],
+   "erklaerung": "15/12 = 1 3/12: 1·12 = 12, Rest 3. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In gemischte Zahl",
+   "frage": "15/12 = 1 ?/12. Welcher Zähler fehlt?",
+   "antwort": [
+    "3"
+   ],
+   "erklaerung": "15 − 12 = 3 → 15/12 = 1 3/12. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "In gemischte Zahl",
+   "frage": "Welche gemischte Zahl ist gleich 15/12?",
+   "optionen": [
+    "3 1/12",
+    "1 4/12",
+    "2 3/12",
+    "1 3/12"
+   ],
+   "antwort": "1 3/12",
+   "erklaerung": "15/12 = 1 Ganzes und 3/12. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 1 3/12 in einen unechten Bruch. Wie heißt der Zähler? (Nenner bleibt 12)",
+   "antwort": [
+    "15"
+   ],
+   "erklaerung": "1·12 + 3 = 15 → 15/12. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In gemischte Zahl",
+   "frage": "Verwandle 10/6 in eine gemischte Zahl. Wie viele GANZE sind es?",
+   "antwort": [
+    "1"
+   ],
+   "erklaerung": "10/6 = 1 4/6: 1·6 = 6, Rest 4. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In gemischte Zahl",
+   "frage": "10/6 = 1 ?/6. Welcher Zähler fehlt?",
+   "antwort": [
+    "4"
+   ],
+   "erklaerung": "10 − 6 = 4 → 10/6 = 1 4/6. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "In gemischte Zahl",
+   "frage": "Welche gemischte Zahl ist gleich 10/6?",
+   "optionen": [
+    "1 4/6",
+    "2 4/6",
+    "1 5/6",
+    "4 1/6"
+   ],
+   "antwort": "1 4/6",
+   "erklaerung": "10/6 = 1 Ganzes und 4/6. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 1 4/6 in einen unechten Bruch. Wie heißt der Zähler? (Nenner bleibt 6)",
+   "antwort": [
+    "10"
+   ],
+   "erklaerung": "1·6 + 4 = 10 → 10/6. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In gemischte Zahl",
+   "frage": "Verwandle 7/4 in eine gemischte Zahl. Wie viele GANZE sind es?",
+   "antwort": [
+    "1"
+   ],
+   "erklaerung": "7/4 = 1 3/4: 1·4 = 4, Rest 3. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In gemischte Zahl",
+   "frage": "7/4 = 1 ?/4. Welcher Zähler fehlt?",
+   "antwort": [
+    "3"
+   ],
+   "erklaerung": "7 − 4 = 3 → 7/4 = 1 3/4. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "In gemischte Zahl",
+   "frage": "Welche gemischte Zahl ist gleich 7/4?",
+   "optionen": [
+    "3 1/4",
+    "1 4/4",
+    "1 3/4",
+    "2 3/4"
+   ],
+   "antwort": "1 3/4",
+   "erklaerung": "7/4 = 1 Ganzes und 3/4. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 1 3/4 in einen unechten Bruch. Wie heißt der Zähler? (Nenner bleibt 4)",
+   "antwort": [
+    "7"
+   ],
+   "erklaerung": "1·4 + 3 = 7 → 7/4. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In gemischte Zahl",
+   "frage": "Verwandle 5/3 in eine gemischte Zahl. Wie viele GANZE sind es?",
+   "antwort": [
+    "1"
+   ],
+   "erklaerung": "5/3 = 1 2/3: 1·3 = 3, Rest 2. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In gemischte Zahl",
+   "frage": "5/3 = 1 ?/3. Welcher Zähler fehlt?",
+   "antwort": [
+    "2"
+   ],
+   "erklaerung": "5 − 3 = 2 → 5/3 = 1 2/3. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "In gemischte Zahl",
+   "frage": "Welche gemischte Zahl ist gleich 5/3?",
+   "optionen": [
+    "1 3/3",
+    "2 1/3",
+    "1 2/3",
+    "2 2/3"
+   ],
+   "antwort": "1 2/3",
+   "erklaerung": "5/3 = 1 Ganzes und 2/3. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 1 2/3 in einen unechten Bruch. Wie heißt der Zähler? (Nenner bleibt 3)",
+   "antwort": [
+    "5"
+   ],
+   "erklaerung": "1·3 + 2 = 5 → 5/3. Arbeitsblatt „Gemischte Zahlen“.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Gemischte Zahlen",
+   "frage": "Welche dieser Brüche kann man als gemischte Zahl anschreiben? 5/8, 7/6, 6/4, 4/15, 15/12",
+   "optionen": [
+    "5/8 und 4/15",
+    "nur 15/12",
+    "7/6, 6/4 und 15/12",
+    "alle fünf"
+   ],
+   "antwort": "7/6, 6/4 und 15/12",
+   "erklaerung": "Nur unechte Brüche (Zähler > Nenner) sind mehr als ein Ganzes. Arbeitsblatt „Gemischte Zahlen“, Aufgabe a.",
+   "stoff": 3,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Gemischte Zahlen",
+   "frage": "Kann man 5/8 als gemischte Zahl anschreiben?",
+   "optionen": [
+    "Nein, er ist kleiner als 1",
+    "Ja"
+   ],
+   "antwort": "Nein, er ist kleiner als 1",
+   "erklaerung": "5/8 ist ein echter Bruch, es gibt kein Ganzes. Arbeitsblatt „Gemischte Zahlen“, Aufgabe a.",
+   "stoff": 3,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Gemischte Zahlen",
+   "frage": "Kann man 4/15 als gemischte Zahl anschreiben?",
+   "optionen": [
+    "Ja",
+    "Nein, er ist kleiner als 1"
+   ],
+   "antwort": "Nein, er ist kleiner als 1",
+   "erklaerung": "4/15 ist ein echter Bruch, es gibt kein Ganzes. Arbeitsblatt „Gemischte Zahlen“, Aufgabe a.",
+   "stoff": 3,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "Was bedeutet 2 4/5?",
+   "optionen": [
+    "zwei Ganze und vier Fünftel",
+    "zwei mal vier Fünftel",
+    "vierundzwanzig Fünftel",
+    "zwei Fünftel und vier Ganze"
+   ],
+   "antwort": "zwei Ganze und vier Fünftel",
+   "erklaerung": "Arbeitsblatt „Gemischte Zahlen“: 2 4/5 sind zwei Ganze und vier Fünftel.",
+   "stoff": 3,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "Was bedeutet 5 7/11?",
+   "optionen": [
+    "sieben Ganze und fünf Elftel",
+    "fünf Elftel",
+    "fünf Ganze und sieben Elftel",
+    "fünf mal sieben Elftel"
+   ],
+   "antwort": "fünf Ganze und sieben Elftel",
+   "erklaerung": "Arbeitsblatt „Gemischte Zahlen“: 5 7/11 sind fünf Ganze und sieben Elftel.",
+   "stoff": 3,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bedeutung",
+   "frage": "Bei der gemischten Zahl a b/c gibt a … an.",
+   "optionen": [
+    "die Anzahl der Ganzen",
+    "den Zähler",
+    "den Nenner",
+    "die Kürzungszahl"
+   ],
+   "antwort": "die Anzahl der Ganzen",
+   "erklaerung": "Arbeitsblatt „Gemischte Zahlen“, grüner Kasten: a gibt die Anzahl der Ganzen an.",
+   "stoff": 3,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "2 4/5 als unechter Bruch: Wie heißt der Zähler? (Nenner 5)",
+   "antwort": [
+    "14"
+   ],
+   "erklaerung": "2·5 + 4 = 14 → 14/5.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "5 7/11 als unechter Bruch: Wie heißt der Zähler? (Nenner 11)",
+   "antwort": [
+    "62"
+   ],
+   "erklaerung": "5·11 + 7 = 62 → 62/11.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Gemischte Zahlen",
+   "frage": "Was stimmt laut Arbeitsblatt?",
+   "optionen": [
+    "Gemischte Zahlen können in unechte Brüche umgewandelt werden – und umgekehrt",
+    "Nur echte Brüche kann man umwandeln",
+    "Gemischte Zahlen haben keinen Nenner",
+    "Gemischte Zahlen sind immer kleiner als 1"
+   ],
+   "antwort": "Gemischte Zahlen können in unechte Brüche umgewandelt werden – und umgekehrt",
+   "erklaerung": "Arbeitsblatt „Gemischte Zahlen“, grüner Kasten.",
+   "stoff": 3,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Bild",
+   "frage": "Ein ganzer Kreis (4 Viertel) und 3/4 werden gelegt. Wie viele Viertel sind das zusammen?",
+   "antwort": [
+    "7"
+   ],
+   "erklaerung": "1 3/4 = 4/4 + 3/4 = 7/4. Arbeitsblatt „Gemischte Zahlen“, Beispiel im Kasten.",
+   "stoff": 3,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Ergänze den Satz vom Arbeitsblatt: „Um den Bruch 13/7 in eine gemischte Zahl zu verwandeln, muss man …“",
+   "kern": [
+    {
+     "t": "schauen, wie oft der Nenner (7) hineinpasst / Ganze bilden",
+     "w": [
+      "ganze",
+      "wie ?oft",
+      "7 (passt|geht)",
+      "durch 7",
+      "dividier|teil"
+     ]
+    },
+    {
+     "t": "der Rest bleibt als Bruch übrig",
+     "w": [
+      "rest",
+      "übrig",
+      "6/7",
+      "sechs ?siebtel"
+     ]
+    }
+   ],
+   "mindest": 2,
+   "muster": "Um den Bruch 13/7 in eine gemischte Zahl zu verwandeln, muss man schauen, wie oft 7 Siebtel (ein Ganzes) in 13 Siebtel hineinpassen. Das ist 1 Ganzes, übrig bleiben 6/7. Also 13/7 = 1 6/7.",
+   "antwort": "Um den Bruch 13/7 in eine gemischte Zahl zu verwandeln, muss man schauen, wie oft 7 Siebtel (ein Ganzes) in 13 Siebtel hineinpassen. Das ist 1 Ganzes, übrig bleiben 6/7. Also 13/7 = 1 6/7.",
+   "erklaerung": "",
+   "stoff": 3,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Beschreibe, was du tun musst, um 1 2/3 in einen unechten Bruch umzuwandeln.",
+   "kern": [
+    {
+     "t": "das Ganze in Drittel umwandeln (1 = 3/3)",
+     "w": [
+      "3/3",
+      "drei ?drittel",
+      "ganze?.*drittel",
+      "1 ?(·|x|\\*|mal) ?3"
+     ]
+    },
+    {
+     "t": "die 2 Drittel dazuzählen",
+     "w": [
+      "dazu|plus|\\+|addier"
+     ]
+    },
+    {
+     "t": "Ergebnis 5/3",
+     "w": [
+      "5/3",
+      "fünf ?drittel"
+     ]
+    }
+   ],
+   "mindest": 2,
+   "muster": "Ich verwandle das Ganze in Drittel: 1 = 3/3. Dann zähle ich die 2/3 dazu: 3/3 + 2/3 = 5/3. Also 1 2/3 = 5/3.",
+   "antwort": "Ich verwandle das Ganze in Drittel: 1 = 3/3. Dann zähle ich die 2/3 dazu: 3/3 + 2/3 = 5/3. Also 1 2/3 = 5/3.",
+   "erklaerung": "",
+   "stoff": 3,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Ordnungskette",
+   "frage": "Ordne der Größe nach (links der kleinste): 3/4, 3/2, 3/8, 3/6",
+   "optionen": [
+    "3/8 < 3/6 < 3/4 < 3/2",
+    "3/2 < 3/4 < 3/6 < 3/8",
+    "3/6 < 3/8 < 3/4 < 3/2"
+   ],
+   "antwort": "3/8 < 3/6 < 3/4 < 3/2",
+   "erklaerung": "gleicher Zähler → größerer Nenner = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kleinster Bruch",
+   "frage": "Welcher Bruch ist der kleinste? 3/4, 3/2, 3/8, 3/6",
+   "antwort": [
+    "3/8",
+    "3 / 8"
+   ],
+   "erklaerung": "gleicher Zähler → größerer Nenner = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Größter Bruch",
+   "frage": "Welcher Bruch ist der größte? 3/4, 3/2, 3/8, 3/6",
+   "antwort": [
+    "3/2",
+    "3 / 2"
+   ],
+   "erklaerung": "gleicher Zähler → größerer Nenner = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Ordnungskette",
+   "frage": "Ordne der Größe nach (links der kleinste): 4/12, 5/12, 1/12, 10/12, 7/12",
+   "optionen": [
+    "1/12 < 4/12 < 5/12 < 7/12 < 10/12",
+    "4/12 < 1/12 < 5/12 < 7/12 < 10/12",
+    "10/12 < 7/12 < 5/12 < 4/12 < 1/12"
+   ],
+   "antwort": "1/12 < 4/12 < 5/12 < 7/12 < 10/12",
+   "erklaerung": "gleicher Nenner → kleinerer Zähler = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kleinster Bruch",
+   "frage": "Welcher Bruch ist der kleinste? 4/12, 5/12, 1/12, 10/12, 7/12",
+   "antwort": [
+    "1/12",
+    "1 / 12"
+   ],
+   "erklaerung": "gleicher Nenner → kleinerer Zähler = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Größter Bruch",
+   "frage": "Welcher Bruch ist der größte? 4/12, 5/12, 1/12, 10/12, 7/12",
+   "antwort": [
+    "10/12",
+    "10 / 12"
+   ],
+   "erklaerung": "gleicher Nenner → kleinerer Zähler = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Ordnungskette",
+   "frage": "Ordne der Größe nach (links der kleinste): 2/10, 2/6, 2/8, 2/3",
+   "optionen": [
+    "2/3 < 2/6 < 2/8 < 2/10",
+    "2/8 < 2/10 < 2/6 < 2/3",
+    "2/10 < 2/8 < 2/6 < 2/3"
+   ],
+   "antwort": "2/10 < 2/8 < 2/6 < 2/3",
+   "erklaerung": "gleicher Zähler → größerer Nenner = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kleinster Bruch",
+   "frage": "Welcher Bruch ist der kleinste? 2/10, 2/6, 2/8, 2/3",
+   "antwort": [
+    "2/10",
+    "2 / 10"
+   ],
+   "erklaerung": "gleicher Zähler → größerer Nenner = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Größter Bruch",
+   "frage": "Welcher Bruch ist der größte? 2/10, 2/6, 2/8, 2/3",
+   "antwort": [
+    "2/3",
+    "2 / 3"
+   ],
+   "erklaerung": "gleicher Zähler → größerer Nenner = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Ordnungskette",
+   "frage": "Ordne der Größe nach (links der kleinste): 3/8, 1/8, 4/8, 7/8",
+   "optionen": [
+    "7/8 < 4/8 < 3/8 < 1/8",
+    "3/8 < 1/8 < 4/8 < 7/8",
+    "1/8 < 3/8 < 4/8 < 7/8"
+   ],
+   "antwort": "1/8 < 3/8 < 4/8 < 7/8",
+   "erklaerung": "gleicher Nenner → kleinerer Zähler = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kleinster Bruch",
+   "frage": "Welcher Bruch ist der kleinste? 3/8, 1/8, 4/8, 7/8",
+   "antwort": [
+    "1/8",
+    "1 / 8"
+   ],
+   "erklaerung": "gleicher Nenner → kleinerer Zähler = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Größter Bruch",
+   "frage": "Welcher Bruch ist der größte? 3/8, 1/8, 4/8, 7/8",
+   "antwort": [
+    "7/8",
+    "7 / 8"
+   ],
+   "erklaerung": "gleicher Nenner → kleinerer Zähler = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Ordnungskette",
+   "frage": "Ordne der Größe nach (links der kleinste): 4/6, 1/6, 5/6, 2/6",
+   "optionen": [
+    "5/6 < 4/6 < 2/6 < 1/6",
+    "2/6 < 1/6 < 4/6 < 5/6",
+    "1/6 < 2/6 < 4/6 < 5/6"
+   ],
+   "antwort": "1/6 < 2/6 < 4/6 < 5/6",
+   "erklaerung": "gleicher Nenner → kleinerer Zähler = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kleinster Bruch",
+   "frage": "Welcher Bruch ist der kleinste? 4/6, 1/6, 5/6, 2/6",
+   "antwort": [
+    "1/6",
+    "1 / 6"
+   ],
+   "erklaerung": "gleicher Nenner → kleinerer Zähler = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Größter Bruch",
+   "frage": "Welcher Bruch ist der größte? 4/6, 1/6, 5/6, 2/6",
+   "antwort": [
+    "5/6",
+    "5 / 6"
+   ],
+   "erklaerung": "gleicher Nenner → kleinerer Zähler = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Ordnungskette",
+   "frage": "Ordne der Größe nach (links der kleinste): 3/9, 3/4, 3/15, 3/2",
+   "optionen": [
+    "3/2 < 3/4 < 3/9 < 3/15",
+    "3/15 < 3/9 < 3/4 < 3/2",
+    "3/9 < 3/15 < 3/4 < 3/2"
+   ],
+   "antwort": "3/15 < 3/9 < 3/4 < 3/2",
+   "erklaerung": "gleicher Zähler → größerer Nenner = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kleinster Bruch",
+   "frage": "Welcher Bruch ist der kleinste? 3/9, 3/4, 3/15, 3/2",
+   "antwort": [
+    "3/15",
+    "3 / 15"
+   ],
+   "erklaerung": "gleicher Zähler → größerer Nenner = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Größter Bruch",
+   "frage": "Welcher Bruch ist der größte? 3/9, 3/4, 3/15, 3/2",
+   "antwort": [
+    "3/2",
+    "3 / 2"
+   ],
+   "erklaerung": "gleicher Zähler → größerer Nenner = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Ordnungskette",
+   "frage": "Ordne der Größe nach (links der kleinste): 3/4, 1/4, 5/4",
+   "optionen": [
+    "3/4 < 1/4 < 5/4",
+    "5/4 < 3/4 < 1/4",
+    "1/4 < 3/4 < 5/4"
+   ],
+   "antwort": "1/4 < 3/4 < 5/4",
+   "erklaerung": "gleicher Nenner → kleinerer Zähler = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kleinster Bruch",
+   "frage": "Welcher Bruch ist der kleinste? 3/4, 1/4, 5/4",
+   "antwort": [
+    "1/4",
+    "1 / 4"
+   ],
+   "erklaerung": "gleicher Nenner → kleinerer Zähler = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Größter Bruch",
+   "frage": "Welcher Bruch ist der größte? 3/4, 1/4, 5/4",
+   "antwort": [
+    "5/4",
+    "5 / 4"
+   ],
+   "erklaerung": "gleicher Nenner → kleinerer Zähler = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Vergleichen",
+   "frage": "Setze < oder > ein:  3/4  ☐  3/8",
+   "optionen": [
+    ">",
+    "<"
+   ],
+   "antwort": ">",
+   "erklaerung": "Gleicher Zähler: der größere Nenner ist kleiner. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Vergleichen",
+   "frage": "Setze < oder > ein:  3/6  ☐  3/2",
+   "optionen": [
+    "<",
+    ">"
+   ],
+   "antwort": "<",
+   "erklaerung": "Gleicher Zähler: der größere Nenner ist kleiner. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Vergleichen",
+   "frage": "Setze < oder > ein:  2/10  ☐  2/3",
+   "optionen": [
+    "<",
+    ">"
+   ],
+   "antwort": "<",
+   "erklaerung": "Gleicher Zähler: der größere Nenner ist kleiner. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Vergleichen",
+   "frage": "Setze < oder > ein:  3/15  ☐  3/9",
+   "optionen": [
+    ">",
+    "<"
+   ],
+   "antwort": "<",
+   "erklaerung": "Gleicher Zähler: der größere Nenner ist kleiner. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Vergleichen",
+   "frage": "Setze < oder > ein:  4/12  ☐  7/12",
+   "optionen": [
+    ">",
+    "<"
+   ],
+   "antwort": "<",
+   "erklaerung": "Gleicher Nenner: der kleinere Zähler ist kleiner. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Vergleichen",
+   "frage": "Setze < oder > ein:  10/12  ☐  5/12",
+   "optionen": [
+    "<",
+    ">"
+   ],
+   "antwort": ">",
+   "erklaerung": "Gleicher Nenner: der kleinere Zähler ist kleiner. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Vergleichen",
+   "frage": "Setze < oder > ein:  1/8  ☐  7/8",
+   "optionen": [
+    "<",
+    ">"
+   ],
+   "antwort": "<",
+   "erklaerung": "Gleicher Nenner: der kleinere Zähler ist kleiner. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Vergleichen",
+   "frage": "Setze < oder > ein:  5/6  ☐  4/6",
+   "optionen": [
+    "<",
+    ">"
+   ],
+   "antwort": ">",
+   "erklaerung": "Gleicher Nenner: der kleinere Zähler ist kleiner. Arbeitsblatt „Brüche vergleichen“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Regel",
+   "frage": "Zwei Brüche haben den gleichen Zähler. Welcher ist kleiner?",
+   "optionen": [
+    "Kann man nicht sagen",
+    "Der mit dem größeren Nenner",
+    "Beide sind gleich",
+    "Der mit dem kleineren Nenner"
+   ],
+   "antwort": "Der mit dem größeren Nenner",
+   "erklaerung": "Das Ganze wurde in mehr Teile geteilt → die Teile sind kleiner. Arbeitsblatt „Brüche vergleichen“, grüner Kasten.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Regel",
+   "frage": "Zwei Brüche haben den gleichen Nenner. Welcher ist kleiner?",
+   "optionen": [
+    "Der mit dem kleineren Zähler",
+    "Der mit dem größeren Zähler",
+    "Der mit dem größeren Nenner",
+    "Beide sind gleich"
+   ],
+   "antwort": "Der mit dem kleineren Zähler",
+   "erklaerung": "Der Zähler gibt die Anzahl an Teilen an. Arbeitsblatt „Brüche vergleichen“, grüner Kasten.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Regel",
+   "frage": "Warum ist 3/8 kleiner als 3/4?",
+   "optionen": [
+    "Bei Achteln wurde das Ganze in mehr Teile geteilt, die Teile sind kleiner",
+    "Weil die Zähler verschieden sind",
+    "Weil 8 größer als 4 ist, ist 3/8 größer",
+    "Weil 3/8 ein unechter Bruch ist"
+   ],
+   "antwort": "Bei Achteln wurde das Ganze in mehr Teile geteilt, die Teile sind kleiner",
+   "erklaerung": "Arbeitsblatt „Brüche vergleichen“, Kasten „gleicher Zähler“.",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Erkläre, woran man erkennt, welcher von zwei Brüchen mit gleichem Zähler der kleinere ist – und warum.",
+   "kern": [
+    {
+     "t": "der mit dem größeren Nenner ist kleiner",
+     "w": [
+      "größere?n? nenner",
+      "grössere?n? nenner",
+      "nenner.*größer",
+      "nenner.*grösser"
+     ]
+    },
+    {
+     "t": "weil das Ganze in mehr Teile geteilt wurde",
+     "w": [
+      "mehr teile",
+      "kleinere teile",
+      "mehr stücke"
+     ]
+    }
+   ],
+   "mindest": 2,
+   "muster": "Bei gleichem Zähler muss man die Nenner betrachten. Der Bruch mit dem größeren Nenner ist kleiner, weil das Ganze in mehr Teile geteilt wurde.",
+   "antwort": "Bei gleichem Zähler muss man die Nenner betrachten. Der Bruch mit dem größeren Nenner ist kleiner, weil das Ganze in mehr Teile geteilt wurde.",
+   "erklaerung": "",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Erkläre, woran man erkennt, welcher von zwei Brüchen mit gleichem Nenner der größere ist.",
+   "kern": [
+    {
+     "t": "der mit dem größeren Zähler ist größer",
+     "w": [
+      "größere?n? zähler",
+      "grössere?n? zähler",
+      "zähler.*größer",
+      "zähler.*grösser"
+     ]
+    },
+    {
+     "t": "Zähler = Anzahl der Teile",
+     "w": [
+      "anzahl",
+      "mehr teile",
+      "wie ?viele"
+     ]
+    }
+   ],
+   "mindest": 2,
+   "muster": "Bei gleichem Nenner muss man die Zähler betrachten. Der Bruch mit dem größeren Zähler ist größer, da der Zähler die Anzahl an Teilen angibt.",
+   "antwort": "Bei gleichem Nenner muss man die Zähler betrachten. Der Bruch mit dem größeren Zähler ist größer, da der Zähler die Anzahl an Teilen angibt.",
+   "erklaerung": "",
+   "stoff": 4,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Ergänzen",
+   "frage": "Ergänze den fehlenden Nenner: 5/3 = 15/?",
+   "antwort": [
+    "9"
+   ],
+   "erklaerung": "Erweiterungszahl 3 (5·3 = 15) → Nenner 3·3 = 9. Arbeitsblatt „Erweitern und Kürzen“, Aufgabe b.",
+   "stoff": 5,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweiterungszahl",
+   "frage": "5/3 = 15/9. Mit welcher Zahl wurde erweitert?",
+   "antwort": [
+    "3"
+   ],
+   "erklaerung": "5·3 = 15 und 3·3 = 9. Arbeitsblatt „Erweitern und Kürzen“.",
+   "stoff": 5,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Ergänzen",
+   "frage": "Ergänze den fehlenden Nenner: 6/13 = 18/?",
+   "antwort": [
+    "39"
+   ],
+   "erklaerung": "Erweiterungszahl 3 (6·3 = 18) → Nenner 13·3 = 39. Arbeitsblatt „Erweitern und Kürzen“, Aufgabe b.",
+   "stoff": 5,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweiterungszahl",
+   "frage": "6/13 = 18/39. Mit welcher Zahl wurde erweitert?",
+   "antwort": [
+    "3"
+   ],
+   "erklaerung": "6·3 = 18 und 13·3 = 39. Arbeitsblatt „Erweitern und Kürzen“.",
+   "stoff": 5,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Ergänzen",
+   "frage": "Ergänze den fehlenden Zähler: 2/9 = ?/81",
+   "antwort": [
+    "18"
+   ],
+   "erklaerung": "Erweiterungszahl 9 (9·9 = 81) → Zähler 2·9 = 18. Arbeitsblatt „Erweitern und Kürzen“, Aufgabe b.",
+   "stoff": 5,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweiterungszahl",
+   "frage": "2/9 = 18/81. Mit welcher Zahl wurde erweitert?",
+   "antwort": [
+    "9"
+   ],
+   "erklaerung": "2·9 = 18 und 9·9 = 81. Arbeitsblatt „Erweitern und Kürzen“.",
+   "stoff": 5,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Ergänzen",
+   "frage": "Ergänze den fehlenden Nenner: 5/7 = 55/?",
+   "antwort": [
+    "77"
+   ],
+   "erklaerung": "Erweiterungszahl 11 (5·11 = 55) → Nenner 7·11 = 77. Arbeitsblatt „Erweitern und Kürzen“, Aufgabe b.",
+   "stoff": 5,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweiterungszahl",
+   "frage": "5/7 = 55/77. Mit welcher Zahl wurde erweitert?",
+   "antwort": [
+    "11"
+   ],
+   "erklaerung": "5·11 = 55 und 7·11 = 77. Arbeitsblatt „Erweitern und Kürzen“.",
+   "stoff": 5,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Ergänzen",
+   "frage": "Ergänze den fehlenden Zähler: 3/4 = ?/16",
+   "antwort": [
+    "12"
+   ],
+   "erklaerung": "Erweiterungszahl 4 (4·4 = 16) → Zähler 3·4 = 12. Arbeitsblatt „Erweitern und Kürzen“, Aufgabe b.",
+   "stoff": 5,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweiterungszahl",
+   "frage": "3/4 = 12/16. Mit welcher Zahl wurde erweitert?",
+   "antwort": [
+    "4"
+   ],
+   "erklaerung": "3·4 = 12 und 4·4 = 16. Arbeitsblatt „Erweitern und Kürzen“.",
+   "stoff": 5,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Ergänzen",
+   "frage": "Ergänze den fehlenden Zähler: 4/12 = ?/120",
+   "antwort": [
+    "40"
+   ],
+   "erklaerung": "Erweiterungszahl 10 (12·10 = 120) → Zähler 4·10 = 40. Arbeitsblatt „Erweitern und Kürzen“, Aufgabe b.",
+   "stoff": 5,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweiterungszahl",
+   "frage": "4/12 = 40/120. Mit welcher Zahl wurde erweitert?",
+   "antwort": [
+    "10"
+   ],
+   "erklaerung": "4·10 = 40 und 12·10 = 120. Arbeitsblatt „Erweitern und Kürzen“.",
+   "stoff": 5,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Ergänzen",
+   "frage": "Ergänze den fehlenden Nenner: 7/6 = 42/?",
+   "antwort": [
+    "36"
+   ],
+   "erklaerung": "Erweiterungszahl 6 (7·6 = 42) → Nenner 6·6 = 36. Arbeitsblatt „Erweitern und Kürzen“, Aufgabe b.",
+   "stoff": 5,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweiterungszahl",
+   "frage": "7/6 = 42/36. Mit welcher Zahl wurde erweitert?",
+   "antwort": [
+    "6"
+   ],
+   "erklaerung": "7·6 = 42 und 6·6 = 36. Arbeitsblatt „Erweitern und Kürzen“.",
+   "stoff": 5,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit 3",
+   "frage": "Erweitere 5/7 mit 3.",
+   "antwort": [
+    "15/21",
+    "15 / 21"
+   ],
+   "erklaerung": "Zähler und Nenner mal 3: 5·3 = 15, 7·3 = 21. Arbeitsblatt „Erweitern und Kürzen“, Aufgabe c.",
+   "stoff": 5,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit 3",
+   "frage": "Erweitere 2/6 mit 3.",
+   "antwort": [
+    "6/18",
+    "6 / 18"
+   ],
+   "erklaerung": "Zähler und Nenner mal 3: 2·3 = 6, 6·3 = 18. Arbeitsblatt „Erweitern und Kürzen“, Aufgabe c.",
+   "stoff": 5,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit 3",
+   "frage": "Erweitere 7/10 mit 3.",
+   "antwort": [
+    "21/30",
+    "21 / 30"
+   ],
+   "erklaerung": "Zähler und Nenner mal 3: 7·3 = 21, 10·3 = 30. Arbeitsblatt „Erweitern und Kürzen“, Aufgabe c.",
+   "stoff": 5,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit 3",
+   "frage": "Erweitere 9/8 mit 3.",
+   "antwort": [
+    "27/24",
+    "27 / 24"
+   ],
+   "erklaerung": "Zähler und Nenner mal 3: 9·3 = 27, 8·3 = 24. Arbeitsblatt „Erweitern und Kürzen“, Aufgabe c.",
+   "stoff": 5,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit 5",
+   "frage": "Erweitere 3/9 mit 5.",
+   "antwort": [
+    "15/45",
+    "15 / 45"
+   ],
+   "erklaerung": "Zähler und Nenner mal 5: 3·5 = 15, 9·5 = 45. Arbeitsblatt „Erweitern und Kürzen“, Aufgabe c.",
+   "stoff": 5,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit 5",
+   "frage": "Erweitere 5/8 mit 5.",
+   "antwort": [
+    "25/40",
+    "25 / 40"
+   ],
+   "erklaerung": "Zähler und Nenner mal 5: 5·5 = 25, 8·5 = 40. Arbeitsblatt „Erweitern und Kürzen“, Aufgabe c.",
+   "stoff": 5,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit 5",
+   "frage": "Erweitere 2/4 mit 5.",
+   "antwort": [
+    "10/20",
+    "10 / 20"
+   ],
+   "erklaerung": "Zähler und Nenner mal 5: 2·5 = 10, 4·5 = 20. Arbeitsblatt „Erweitern und Kürzen“, Aufgabe c.",
+   "stoff": 5,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit 5",
+   "frage": "Erweitere 4/7 mit 5.",
+   "antwort": [
+    "20/35",
+    "20 / 35"
+   ],
+   "erklaerung": "Zähler und Nenner mal 5: 4·5 = 20, 7·5 = 35. Arbeitsblatt „Erweitern und Kürzen“, Aufgabe c.",
+   "stoff": 5,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Regel",
+   "frage": "Was passiert beim Erweitern?",
+   "optionen": [
+    "Zum Zähler wird etwas dazugezählt",
+    "Zähler und Nenner werden durch dieselbe Zahl dividiert",
+    "Nur der Zähler wird multipliziert",
+    "Zähler und Nenner werden mit derselben Zahl multipliziert"
+   ],
+   "antwort": "Zähler und Nenner werden mit derselben Zahl multipliziert",
+   "erklaerung": "Arbeitsblatt „Erweitern und Kürzen“, grüner Kasten „Erweitern“.",
+   "stoff": 5,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Regel",
+   "frage": "Wie heißt die Zahl, mit der man beim Erweitern multipliziert?",
+   "optionen": [
+    "Kürzungszahl",
+    "Nenner",
+    "Bruchstrich",
+    "Erweiterungszahl"
+   ],
+   "antwort": "Erweiterungszahl",
+   "erklaerung": "Arbeitsblatt „Erweitern und Kürzen“, grüner Kasten.",
+   "stoff": 5,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Regel",
+   "frage": "Welche Zahl darf die Erweiterungszahl NICHT sein?",
+   "optionen": [
+    "2",
+    "0",
+    "10",
+    "1"
+   ],
+   "antwort": "0",
+   "erklaerung": "„… mit derselben Zahl, die nicht 0 sein darf, multipliziert.“ Arbeitsblatt „Erweitern und Kürzen“.",
+   "stoff": 5,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Regel",
+   "frage": "Was passiert beim Erweitern mit der Einteilung des Ganzen?",
+   "optionen": [
+    "Sie bleibt gleich",
+    "Das Ganze wird größer",
+    "Sie wird gröber (größere Teile)",
+    "Sie wird feiner (kleinere Teile)"
+   ],
+   "antwort": "Sie wird feiner (kleinere Teile)",
+   "erklaerung": "Erweitern: Bruchteile werden in kleinere Teile unterteilt, die Einteilung wird verfeinert. Arbeitsblatt „Erweitern und Kürzen“.",
+   "stoff": 5,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Pizza",
+   "frage": "Eine Pizza wird auf 4 Personen aufgeteilt (jeder 1/4). Dann wird jedes Stück nochmals durchgeschnitten. Welchen Bruchteil bekommt jetzt jeder?",
+   "optionen": [
+    "1/8",
+    "2/4",
+    "1/2",
+    "2/8"
+   ],
+   "antwort": "2/8",
+   "erklaerung": "1/4 mit 2 erweitert = 2/8 (jeder hat 2 Achtel). Arbeitsblatt „Erweitern und Kürzen“, Pizza-Aufgabe.",
+   "stoff": 5,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Beispiel",
+   "frage": "Beispiel im Kasten: 2/4 mit 2 erweitert = ?",
+   "antwort": [
+    "4/8",
+    "4 / 8"
+   ],
+   "erklaerung": "2·2 = 4, 4·2 = 8 → 4/8. Arbeitsblatt „Erweitern und Kürzen“.",
+   "stoff": 5,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wert",
+   "frage": "Ist 2/4 gleich viel wie 4/8?",
+   "optionen": [
+    "Nein, 4/8 ist mehr",
+    "Ja, der Wert bleibt gleich",
+    "Nein, 4/8 ist weniger"
+   ],
+   "antwort": "Ja, der Wert bleibt gleich",
+   "erklaerung": "Erweitern ändert nur die Einteilung, nicht den Wert. Arbeitsblatt „Erweitern und Kürzen“.",
+   "stoff": 5,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Erkläre, was man beim Erweitern eines Bruches macht.",
+   "kern": [
+    {
+     "t": "Zähler und Nenner",
+     "w": [
+      "zähler.*nenner",
+      "nenner.*zähler"
+     ]
+    },
+    {
+     "t": "mit derselben Zahl multiplizieren",
+     "w": [
+      "multipli",
+      "mal ",
+      "malnehmen"
+     ]
+    },
+    {
+     "t": "Zahl nicht 0 / Erweiterungszahl / Einteilung feiner",
+     "w": [
+      "nicht ?0",
+      "nicht null",
+      "erweiterungszahl",
+      "feiner",
+      "kleinere teile"
+     ]
+    }
+   ],
+   "mindest": 2,
+   "muster": "Beim Erweitern werden der Zähler und der Nenner mit derselben Zahl multipliziert, die nicht 0 sein darf. Diese Zahl heißt Erweiterungszahl. Die Einteilung des Ganzen wird feiner, der Wert bleibt gleich.",
+   "antwort": "Beim Erweitern werden der Zähler und der Nenner mit derselben Zahl multipliziert, die nicht 0 sein darf. Diese Zahl heißt Erweiterungszahl. Die Einteilung des Ganzen wird feiner, der Wert bleibt gleich.",
+   "erklaerung": "",
+   "stoff": 5,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzungszahl",
+   "frage": "81/90 = 9/10. Gib die Kürzungszahl an.",
+   "antwort": [
+    "9"
+   ],
+   "erklaerung": "81 : 9 = 9 und 90 : 9 = 10. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe e.",
+   "stoff": 6,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzungszahl",
+   "frage": "4/16 = 1/4. Gib die Kürzungszahl an.",
+   "antwort": [
+    "4"
+   ],
+   "erklaerung": "4 : 4 = 1 und 16 : 4 = 4. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe e.",
+   "stoff": 6,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzungszahl",
+   "frage": "9/24 = 3/8. Gib die Kürzungszahl an.",
+   "antwort": [
+    "3"
+   ],
+   "erklaerung": "9 : 3 = 3 und 24 : 3 = 8. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe e.",
+   "stoff": 6,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Ergänzen",
+   "frage": "Ergänze den fehlenden Zähler: 10/12 = ?/6",
+   "antwort": [
+    "5"
+   ],
+   "erklaerung": "Kürzungszahl 2 (12 : 2 = 6) → 10 : 2 = 5. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe f.",
+   "stoff": 6,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Ergänzen",
+   "frage": "Ergänze den fehlenden Nenner: 25/30 = 5/?",
+   "antwort": [
+    "6"
+   ],
+   "erklaerung": "Kürzungszahl 5 (25 : 5 = 5) → 30 : 5 = 6. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe f.",
+   "stoff": 6,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Ergänzen",
+   "frage": "Ergänze den fehlenden Nenner: 6/18 = 2/?",
+   "antwort": [
+    "6"
+   ],
+   "erklaerung": "Kürzungszahl 3 (6 : 3 = 2) → 18 : 3 = 6. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe f.",
+   "stoff": 6,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Ergänzen",
+   "frage": "Ergänze den fehlenden Zähler: 21/28 = ?/4",
+   "antwort": [
+    "3"
+   ],
+   "erklaerung": "Kürzungszahl 7 (28 : 7 = 4) → 21 : 7 = 3. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe f.",
+   "stoff": 6,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Ergänzen",
+   "frage": "Ergänze den fehlenden Nenner: 48/50 = 24/?",
+   "antwort": [
+    "25"
+   ],
+   "erklaerung": "Kürzungszahl 2 (48 : 2 = 24) → 50 : 2 = 25. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe f.",
+   "stoff": 6,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Ergänzen",
+   "frage": "Ergänze den fehlenden Zähler: 9/45 = ?/5",
+   "antwort": [
+    "1"
+   ],
+   "erklaerung": "Kürzungszahl 9 (45 : 9 = 5) → 9 : 9 = 1. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe f.",
+   "stoff": 6,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Ergänzen",
+   "frage": "Ergänze den fehlenden Nenner: 15/60 = 3/?",
+   "antwort": [
+    "12"
+   ],
+   "erklaerung": "Kürzungszahl 5 (15 : 5 = 3) → 60 : 5 = 12. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe f.",
+   "stoff": 6,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Ergänzen",
+   "frage": "Ergänze den fehlenden Zähler: 180/1000 = ?/100",
+   "antwort": [
+    "18"
+   ],
+   "erklaerung": "Kürzungszahl 10 (1000 : 10 = 100) → 180 : 10 = 18. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe f.",
+   "stoff": 6,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzen mit 3",
+   "frage": "Kürze 6/9 mit 3.",
+   "antwort": [
+    "2/3",
+    "2 / 3"
+   ],
+   "erklaerung": "Zähler und Nenner durch 3: 6 : 3 = 2, 9 : 3 = 3. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe g.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzen mit 3",
+   "frage": "Kürze 9/15 mit 3.",
+   "antwort": [
+    "3/5",
+    "3 / 5"
+   ],
+   "erklaerung": "Zähler und Nenner durch 3: 9 : 3 = 3, 15 : 3 = 5. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe g.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzen mit 3",
+   "frage": "Kürze 21/30 mit 3.",
+   "antwort": [
+    "7/10",
+    "7 / 10"
+   ],
+   "erklaerung": "Zähler und Nenner durch 3: 21 : 3 = 7, 30 : 3 = 10. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe g.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzen mit 3",
+   "frage": "Kürze 33/39 mit 3.",
+   "antwort": [
+    "11/13",
+    "11 / 13"
+   ],
+   "erklaerung": "Zähler und Nenner durch 3: 33 : 3 = 11, 39 : 3 = 13. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe g.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzen mit 5",
+   "frage": "Kürze 5/15 mit 5.",
+   "antwort": [
+    "1/3",
+    "1 / 3"
+   ],
+   "erklaerung": "Zähler und Nenner durch 5: 5 : 5 = 1, 15 : 5 = 3. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe g.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzen mit 5",
+   "frage": "Kürze 25/30 mit 5.",
+   "antwort": [
+    "5/6",
+    "5 / 6"
+   ],
+   "erklaerung": "Zähler und Nenner durch 5: 25 : 5 = 5, 30 : 5 = 6. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe g.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzen mit 5",
+   "frage": "Kürze 35/45 mit 5.",
+   "antwort": [
+    "7/9",
+    "7 / 9"
+   ],
+   "erklaerung": "Zähler und Nenner durch 5: 35 : 5 = 7, 45 : 5 = 9. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe g.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzen mit 5",
+   "frage": "Kürze 50/55 mit 5.",
+   "antwort": [
+    "10/11",
+    "10 / 11"
+   ],
+   "erklaerung": "Zähler und Nenner durch 5: 50 : 5 = 10, 55 : 5 = 11. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe g.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Regel",
+   "frage": "Was passiert beim Kürzen?",
+   "optionen": [
+    "Zähler und Nenner werden mit derselben Zahl multipliziert",
+    "Zähler und Nenner werden durch dieselbe Zahl dividiert",
+    "Man streicht eine Ziffer weg",
+    "Nur der Nenner wird kleiner"
+   ],
+   "antwort": "Zähler und Nenner werden durch dieselbe Zahl dividiert",
+   "erklaerung": "Arbeitsblatt „Kürzen von Brüchen“, grüner Kasten.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Regel",
+   "frage": "Wie heißt die Zahl, durch die man beim Kürzen dividiert?",
+   "optionen": [
+    "Zähler",
+    "Erweiterungszahl",
+    "Ganze",
+    "Kürzungszahl"
+   ],
+   "antwort": "Kürzungszahl",
+   "erklaerung": "Arbeitsblatt „Kürzen von Brüchen“, grüner Kasten.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Regel",
+   "frage": "Was passiert beim Kürzen mit der Einteilung des Ganzen?",
+   "optionen": [
+    "Sie wird gröber",
+    "Sie verdoppelt sich",
+    "Sie verschwindet",
+    "Sie wird feiner"
+   ],
+   "antwort": "Sie wird gröber",
+   "erklaerung": "Im Gegensatz zum Erweitern wird die Einteilung gröber. Arbeitsblatt „Kürzen von Brüchen“.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Regel",
+   "frage": "Was passiert mit dem Wert des Bruches beim Kürzen?",
+   "optionen": [
+    "Er bleibt gleich",
+    "Er wird kleiner",
+    "Er wird 0",
+    "Er wird größer"
+   ],
+   "antwort": "Er bleibt gleich",
+   "erklaerung": "„Der Wert des Bruches bleibt beim Kürzen gleich!“ Arbeitsblatt „Kürzen von Brüchen“.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Regel",
+   "frage": "Welche Zahl darf die Kürzungszahl nicht sein?",
+   "optionen": [
+    "2",
+    "3",
+    "0",
+    "5"
+   ],
+   "antwort": "0",
+   "erklaerung": "„… durch dieselbe Zahl, die nicht 0 sein darf, dividiert.“ Arbeitsblatt „Kürzen von Brüchen“.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Beispiel",
+   "frage": "Beispiel im Kasten: 4/8 gekürzt mit 2 = ?",
+   "antwort": [
+    "2/4",
+    "2 / 4"
+   ],
+   "erklaerung": "4 : 2 = 2, 8 : 2 = 4 → 2/4. Arbeitsblatt „Kürzen von Brüchen“.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wasser",
+   "frage": "Anke trinkt 6-mal 1/8 L, also 6/8 L. Peter trinkt 3/4 L. Wer trinkt mehr?",
+   "optionen": [
+    "Beide gleich viel",
+    "Peter",
+    "Anke"
+   ],
+   "antwort": "Beide gleich viel",
+   "erklaerung": "6/8 mit 2 gekürzt = 3/4. Arbeitsblatt „Kürzen von Brüchen“, Anke-und-Peter-Aufgabe.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Wasser",
+   "frage": "Anke trinkt 6/8 L Wasser. Kürze mit 2: Wie viele Viertel Liter sind das?",
+   "antwort": [
+    "3"
+   ],
+   "erklaerung": "6 : 2 = 3, 8 : 2 = 4 → 3/4 L.",
+   "stoff": 6,
+   "zahl": true,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bild",
+   "frage": "Ein Halbkreis aus 4 Achteln (4/8). Wie kann man ihn einfacher darstellen?",
+   "optionen": [
+    "2/4 oder 1/2",
+    "8/4",
+    "4/4",
+    "1/8"
+   ],
+   "antwort": "2/4 oder 1/2",
+   "erklaerung": "4/8 mit 2 gekürzt = 2/4, mit 4 gekürzt = 1/2. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe 1.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Bild",
+   "frage": "Ein Kreisstück aus 8 Zwölfteln (8/12). Wie kann man es einfacher darstellen?",
+   "optionen": [
+    "8/6",
+    "1/12",
+    "4/12",
+    "4/6 oder 2/3"
+   ],
+   "antwort": "4/6 oder 2/3",
+   "erklaerung": "8/12 mit 2 gekürzt = 4/6, mit 4 gekürzt = 2/3. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe 1.",
+   "stoff": 6,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Erkläre, was man beim Kürzen eines Bruches macht und was dabei mit dem Wert passiert.",
+   "kern": [
+    {
+     "t": "Zähler und Nenner durch dieselbe Zahl dividieren",
+     "w": [
+      "dividier",
+      "durch ",
+      "teil"
+     ]
+    },
+    {
+     "t": "Wert bleibt gleich",
+     "w": [
+      "wert.*gleich",
+      "gleich ?viel",
+      "bleibt gleich"
+     ]
+    },
+    {
+     "t": "Einteilung wird gröber / Kürzungszahl",
+     "w": [
+      "gröber",
+      "kürzungszahl",
+      "größere teile"
+     ]
+    }
+   ],
+   "mindest": 2,
+   "muster": "Beim Kürzen werden Zähler und Nenner durch dieselbe Zahl dividiert, die nicht 0 sein darf (Kürzungszahl). Die Einteilung des Ganzen wird gröber, der Wert des Bruches bleibt gleich.",
+   "antwort": "Beim Kürzen werden Zähler und Nenner durch dieselbe Zahl dividiert, die nicht 0 sein darf (Kürzungszahl). Die Einteilung des Ganzen wird gröber, der Wert des Bruches bleibt gleich.",
+   "erklaerung": "",
+   "stoff": 6,
+   "sprache": "de-AT"
+  }
+ ],
+ "test": {
+  "titel": "Test Bruchzahlen",
+  "fragen": [
+   {
+    "typ": "auswahl",
+    "art": "Bruch lesen",
+    "frage": "Wie spricht man den Bruch 3/8?",
+    "optionen": [
+     "drei Halbe",
+     "ein Sechstel",
+     "drei Achtel",
+     "vier Drittel"
+    ],
+    "antwort": "drei Achtel",
+    "erklaerung": "3/8 = drei Achtel. Arbeitsblatt „Bruchzahlen“, Aufgabe a.",
+    "stoff": 0,
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "eingabe",
+    "art": "Zähler",
+    "frage": "Wie heißt der Zähler von 1/6?",
+    "antwort": [
+     "1"
+    ],
+    "erklaerung": "Der Zähler steht oberhalb des Bruchstrichs: 1. Arbeitsblatt „Bruchzahlen“, grüner Kasten.",
+    "stoff": 0,
+    "zahl": true,
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "auswahl",
+    "art": "Echt oder unecht?",
+    "frage": "Ist 1/6 ein echter oder ein unechter Bruch?",
+    "optionen": [
+     "unechter Bruch",
+     "echter Bruch"
+    ],
+    "antwort": "echter Bruch",
+    "erklaerung": "1 < 6: Zähler kleiner als Nenner → echter Bruch. Arbeitsblatt „Bruchzahlen“ c/d.",
+    "stoff": 1,
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "auswahl",
+    "art": "Echt oder unecht?",
+    "frage": "Ist 14/8 ein echter oder ein unechter Bruch?",
+    "optionen": [
+     "unechter Bruch",
+     "echter Bruch"
+    ],
+    "antwort": "unechter Bruch",
+    "erklaerung": "14 > 8: Zähler größer als Nenner → unechter Bruch. Arbeitsblatt „Bruchzahlen“ c/d.",
+    "stoff": 1,
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "eingabe",
+    "art": "Bild ablesen",
+    "frage": "Ein Fünfeck ist in 5 gleiche Dreiecke geteilt, 2 davon sind blau gefärbt.\nWie heißt der Nenner der markierten Bruchzahl?",
+    "antwort": [
+     "5"
+    ],
+    "erklaerung": "In 5 gleiche Teile geteilt → Nenner 5. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+    "stoff": 2,
+    "zahl": true,
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "eingabe",
+    "art": "Bild ablesen",
+    "frage": "Ein Fünfeck ist in 5 gleiche Dreiecke geteilt, 3 davon sind blau gefärbt.\nWie heißt der Zähler der markierten Bruchzahl?",
+    "antwort": [
+     "3"
+    ],
+    "erklaerung": "3 Teile gefärbt → Zähler 3. Arbeitsblatt „Bruchzahlen“, Aufgabe e.",
+    "stoff": 2,
+    "zahl": true,
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "eingabe",
+    "art": "In gemischte Zahl",
+    "frage": "13/7 = 1 ?/7. Welcher Zähler fehlt?",
+    "antwort": [
+     "6"
+    ],
+    "erklaerung": "13 − 7 = 6 → 13/7 = 1 6/7. Arbeitsblatt „Gemischte Zahlen“.",
+    "stoff": 3,
+    "zahl": true,
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "auswahl",
+    "art": "In gemischte Zahl",
+    "frage": "Welche gemischte Zahl ist gleich 7/6?",
+    "optionen": [
+     "1 2/6",
+     "2 1/6",
+     "1 1/6"
+    ],
+    "antwort": "1 1/6",
+    "erklaerung": "7/6 = 1 Ganzes und 1/6. Arbeitsblatt „Gemischte Zahlen“.",
+    "stoff": 3,
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "eingabe",
+    "art": "Kleinster Bruch",
+    "frage": "Welcher Bruch ist der kleinste? 3/4, 3/2, 3/8, 3/6",
+    "antwort": [
+     "3/8",
+     "3 / 8"
+    ],
+    "erklaerung": "gleicher Zähler → größerer Nenner = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+    "stoff": 4,
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "auswahl",
+    "art": "Ordnungskette",
+    "frage": "Ordne der Größe nach (links der kleinste): 2/10, 2/6, 2/8, 2/3",
+    "optionen": [
+     "2/3 < 2/6 < 2/8 < 2/10",
+     "2/8 < 2/10 < 2/6 < 2/3",
+     "2/10 < 2/8 < 2/6 < 2/3"
+    ],
+    "antwort": "2/10 < 2/8 < 2/6 < 2/3",
+    "erklaerung": "gleicher Zähler → größerer Nenner = kleinerer Bruch. Arbeitsblatt „Brüche vergleichen“.",
+    "stoff": 4,
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "eingabe",
+    "art": "Erweiterungszahl",
+    "frage": "5/3 = 15/9. Mit welcher Zahl wurde erweitert?",
+    "antwort": [
+     "3"
+    ],
+    "erklaerung": "5·3 = 15 und 3·3 = 9. Arbeitsblatt „Erweitern und Kürzen“.",
+    "stoff": 5,
+    "zahl": true,
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "eingabe",
+    "art": "Ergänzen",
+    "frage": "Ergänze den fehlenden Nenner: 5/7 = 55/?",
+    "antwort": [
+     "77"
+    ],
+    "erklaerung": "Erweiterungszahl 11 (5·11 = 55) → Nenner 7·11 = 77. Arbeitsblatt „Erweitern und Kürzen“, Aufgabe b.",
+    "stoff": 5,
+    "zahl": true,
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "eingabe",
+    "art": "Kürzungszahl",
+    "frage": "4/16 = 1/4. Gib die Kürzungszahl an.",
+    "antwort": [
+     "4"
+    ],
+    "erklaerung": "4 : 4 = 1 und 16 : 4 = 4. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe e.",
+    "stoff": 6,
+    "zahl": true,
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "eingabe",
+    "art": "Ergänzen",
+    "frage": "Ergänze den fehlenden Zähler: 21/28 = ?/4",
+    "antwort": [
+     "3"
+    ],
+    "erklaerung": "Kürzungszahl 7 (28 : 7 = 4) → 21 : 7 = 3. Arbeitsblatt „Kürzen von Brüchen“, Aufgabe f.",
+    "stoff": 6,
+    "zahl": true,
+    "sprache": "de-AT"
+   }
+  ]
+ },
+ "wissen": [
+  {
+   "titel": "1 · Zähler, Bruchstrich, Nenner",
+   "kurz": "Woraus ein Bruch besteht",
+   "problem": "Arbeitsblatt „Bruchzahlen“, Aufgabe a und grüner Kasten: Jeder Bruch besteht aus Zähler, Bruchstrich und Nenner.",
+   "text": [
+    "Jeder Bruch besteht aus drei Teilen: dem Zähler, dem Bruchstrich und dem Nenner.",
+    "Der Zähler ist die (natürliche) Zahl oberhalb des Bruchstrichs. Der Nenner ist die (natürliche) Zahl unter dem Bruchstrich.",
+    "Der Nenner gibt an, in wie viele gleiche Teile das Ganze geteilt wurde. Der Zähler gibt die Anzahl an Teilen an.",
+    "Beispiele vom Blatt: drei Achtel = 3/8, ein Sechstel = 1/6, vier Drittel = 4/3, drei Halbe = 3/2.",
+    "Gelegt werden Brüche mit Kreissektoren („Tortenstücken“). Nie übereinander legen – ist ein Kreis voll, rechts daneben einen neuen Kreis beginnen."
+   ],
+   "schritte": [
+    "Zahl unten = Nenner: in so viele Teile ist das Ganze geteilt.",
+    "Zahl oben = Zähler: so viele Teile nimmst du.",
+    "Beim Lesen: Zähler + Nenner als „-tel“ (Achtel, Sechstel, Drittel, Halbe)."
+   ],
+   "beispiel": "3/8: Zähler 3, Nenner 8 → das Ganze ist in 8 gleiche Teile geteilt, 3 davon werden genommen.",
+   "fehler": [
+    "Zähler und Nenner verwechseln: oben = Zähler, unten = Nenner."
+   ],
+   "merke": "Zähler oben, Nenner unten – der Nenner nennt die Teile-Art, der Zähler zählt sie.",
+   "video": "Bruch Zähler Nenner einfach erklärt",
+   "stichworte": [
+    "zähler",
+    "nenner",
+    "bruchstrich",
+    "achtel|sechstel|drittel|halbe"
+   ]
+  },
+  {
+   "titel": "2 · Echte und unechte Brüche",
+   "kurz": "Kleiner oder größer als 1",
+   "problem": "Arbeitsblatt „Bruchzahlen“ c und d: Vergleiche jede Bruchzahl mit einem Ganzen; Beschreibe, wie man echte und unechte Brüche erkennt.",
+   "text": [
+    "Ein Bruch, dessen Wert kleiner als 1 ist, heißt echter Bruch. Ein Bruch, dessen Wert größer als 1 ist, heißt unechter Bruch.",
+    "a/b ist ein echter Bruch, wenn der Zähler a kleiner als der Nenner b ist (kurz: a < b).",
+    "a/b ist ein unechter Bruch, wenn der Zähler a größer als der Nenner b ist (kurz: a > b).",
+    "Vom Blatt: 3/8 < 1 und 1/6 < 1 (echt), 4/3 > 1 und 3/2 > 1 (unecht)."
+   ],
+   "schritte": [
+    "Zähler und Nenner vergleichen.",
+    "Zähler kleiner → echt (< 1).",
+    "Zähler größer → unecht (> 1)."
+   ],
+   "beispiel": "4/3: 4 > 3 → unechter Bruch, mehr als ein Ganzes.",
+   "fehler": [
+    "Nur auf den Nenner schauen – es kommt auf den Vergleich Zähler/Nenner an."
+   ],
+   "merke": "Echt: oben kleiner. Unecht: oben größer.",
+   "video": "echte und unechte Brüche",
+   "stichworte": [
+    "echt",
+    "unecht",
+    "größer als 1|kleiner als 1"
+   ]
+  },
+  {
+   "titel": "3 · Bruchteile aus Bildern ablesen",
+   "kurz": "Markierte Teile als Bruch",
+   "problem": "Arbeitsblatt „Bruchzahlen“, Aufgabe e: Gib an, welche Bruchzahl farbig markiert wurde, gib Zähler und Nenner an und ob es ein echter oder unechter Bruch ist.",
+   "text": [
+    "Zuerst zählst du, in wie viele gleiche Teile EINE Figur geteilt ist – das ist der Nenner.",
+    "Dann zählst du alle gefärbten Teile – auch in der zweiten Figur. Das ist der Zähler.",
+    "Beispiele vom Blatt: Fünfeck in 5 Teile, 2 blau → 2/5 (echt). Zwei Dreiecke zu je 3 Teilen, 4 gefärbt → 4/3 (unecht). Zwei Rechtecke zu je 6 Streifen, 10 gefärbt → 10/6 (unecht). Zwei Quadrate zu je 8 Teilen, 14 gefärbt → 14/8 (unecht)."
+   ],
+   "schritte": [
+    "Teile EINER Figur zählen → Nenner.",
+    "Alle gefärbten Teile zählen → Zähler.",
+    "Zähler größer als Nenner? → unecht."
+   ],
+   "beispiel": "Zwei Quadrate, je in 8 Dreiecke geteilt, 14 gefärbt → 14/8, unechter Bruch.",
+   "fehler": [
+    "Bei zwei Figuren die Teile beider Figuren als Nenner zählen – falsch! Der Nenner kommt von EINER Figur."
+   ],
+   "merke": "Nenner aus einer Figur, Zähler aus allen gefärbten Teilen.",
+   "video": "Bruchteile ablesen Bilder",
+   "stichworte": [
+    "gefärbt|markiert",
+    "figur|kreis|fünfeck"
+   ]
+  },
+  {
+   "titel": "4 · Gemischte Zahlen",
+   "kurz": "Ganze und Bruch zusammen",
+   "problem": "Arbeitsblatt „Gemischte Zahlen“: Ausdrücke wie 2 4/5 oder 5 7/11 heißen gemischte Zahlen. Umwandeln in unechte Brüche und umgekehrt.",
+   "text": [
+    "2 4/5 sind zwei Ganze und vier Fünftel. 5 7/11 sind fünf Ganze und sieben Elftel.",
+    "Bei a b/c gibt a die Anzahl der Ganzen an.",
+    "Gemischte Zahlen können in unechte Brüche umgewandelt werden (und umgekehrt): 1 3/4 = 7/4 und 10/6 = 1 4/6.",
+    "Nur unechte Brüche kann man als gemischte Zahl schreiben: von 5/8, 7/6, 6/4, 4/15, 15/12 sind das 7/6, 6/4 und 15/12.",
+    "Beispiel vom Blatt: 13/7 = 1 6/7. Und 1 2/3 = 5/3."
+   ],
+   "schritte": [
+    "Unecht → gemischt: Wie oft passt der Nenner in den Zähler? Das sind die Ganzen. Der Rest bleibt im Zähler.",
+    "Gemischt → unecht: Ganze mal Nenner, plus Zähler. Der Nenner bleibt."
+   ],
+   "beispiel": "13/7: 7 passt 1-mal hinein, Rest 6 → 1 6/7. Zurück: 1·7 + 6 = 13 → 13/7.",
+   "fehler": [
+    "Den Nenner beim Umwandeln verändern – er bleibt gleich!",
+    "Ganze und Rest vertauschen."
+   ],
+   "merke": "Ganze · Nenner + Zähler = neuer Zähler.",
+   "video": "gemischte Zahlen umwandeln unechter Bruch",
+   "stichworte": [
+    "gemischt",
+    "ganze",
+    "unecht"
+   ]
+  },
+  {
+   "titel": "5 · Brüche vergleichen und ordnen",
+   "kurz": "Gleicher Zähler oder gleicher Nenner",
+   "problem": "Arbeitsblatt „Welcher von mehreren Brüchen hat den größeren Wert?“: Brüche ordnen und als Ordnungskette schreiben.",
+   "text": [
+    "Gleicher Zähler: Man muss die Nenner betrachten. Der Bruch mit dem größeren Nenner ist kleiner, da das Ganze in mehr Teile geteilt wurde. Beispiel: 3/8 < 3/6 < 3/4 < 3/2.",
+    "Gleicher Nenner: Man muss die Zähler betrachten. Der Bruch mit dem kleineren Zähler ist kleiner, da der Zähler die Anzahl an Teilen angibt. Beispiel: 1/12 < 4/12 < 5/12 < 7/12 < 10/12.",
+    "Ordnungskette: links der kleinste Bruch, dazwischen <. Beispiel vom Blatt: 3/4, 1/4, 5/4 → 1/4 < 3/4 < 5/4."
+   ],
+   "schritte": [
+    "Prüfen: gleicher Zähler oder gleicher Nenner?",
+    "Gleicher Zähler → nach Nenner ordnen (großer Nenner = klein).",
+    "Gleicher Nenner → nach Zähler ordnen.",
+    "Als Kette mit < schreiben, links der kleinste."
+   ],
+   "beispiel": "2/10, 2/6, 2/8, 2/3 → 2/10 < 2/8 < 2/6 < 2/3.",
+   "fehler": [
+    "Bei gleichem Zähler denken: größerer Nenner = größerer Bruch. Falsch!"
+   ],
+   "merke": "Mehr Teile = kleinere Teile.",
+   "video": "Brüche vergleichen gleicher Zähler gleicher Nenner",
+   "stichworte": [
+    "vergleich|ordn",
+    "gleiche[mn]? (zähler|nenner)",
+    "<|>"
+   ]
+  },
+  {
+   "titel": "6 · Erweitern",
+   "kurz": "Mal derselben Zahl",
+   "problem": "Arbeitsblatt „Erweitern und Kürzen von Brüchen“ – Erweitern (Pizza-Aufgabe, Aufgaben b und c).",
+   "text": [
+    "Bruchteile können in kleinere Teile unterteilt werden. Dabei wird die Einteilung des Ganzen verfeinert. Das nennt man Erweitern.",
+    "Beim Erweitern werden Zähler und Nenner mit derselben Zahl, die nicht 0 sein darf, multipliziert. Diese Zahl heißt Erweiterungszahl.",
+    "Beispiel: 2/4 mit 2 erweitert = 4/8.",
+    "Pizza: 4 Personen bekommen je 1/4. Wird jedes Stück nochmals durchgeschnitten, hat jeder 2/8."
+   ],
+   "schritte": [
+    "Erweiterungszahl finden (bei Lückenaufgaben: bekannte Zahl : alte Zahl).",
+    "Zähler mal Erweiterungszahl.",
+    "Nenner mal Erweiterungszahl."
+   ],
+   "beispiel": "3/4 = ?/16: 4·4 = 16, also Erweiterungszahl 4 → 3·4 = 12 → 12/16.",
+   "fehler": [
+    "Nur Zähler oder nur Nenner multiplizieren.",
+    "Etwas dazuzählen statt multiplizieren."
+   ],
+   "merke": "Erweitern: oben UND unten mal dieselbe Zahl (nicht 0).",
+   "video": "Brüche erweitern",
+   "stichworte": [
+    "erweiter"
+   ]
+  },
+  {
+   "titel": "7 · Kürzen",
+   "kurz": "Durch dieselbe Zahl",
+   "problem": "Arbeitsblatt „Kürzen von Brüchen“ (Aufgabe 1, Anke und Peter, Aufgaben e, f, g).",
+   "text": [
+    "Im Gegensatz zum Erweitern wird beim Kürzen die Einteilung des Ganzen gröber.",
+    "Zähler und Nenner werden durch dieselbe Zahl, die nicht 0 sein darf, dividiert. Diese Zahl nennt man Kürzungszahl.",
+    "Der Wert des Bruches bleibt beim Kürzen gleich!",
+    "Beispiel: 4/8 gekürzt mit 2 = 2/4.",
+    "Anke trinkt 6/8 L, Peter 3/4 L: 6/8 gekürzt mit 2 = 3/4 → beide trinken gleich viel."
+   ],
+   "schritte": [
+    "Eine Zahl suchen, durch die Zähler UND Nenner teilbar sind.",
+    "Zähler durch diese Zahl.",
+    "Nenner durch diese Zahl."
+   ],
+   "beispiel": "21/30 mit 3 gekürzt: 21 : 3 = 7, 30 : 3 = 10 → 7/10.",
+   "fehler": [
+    "Nur den Nenner dividieren.",
+    "Durch eine Zahl kürzen, durch die nicht beide teilbar sind."
+   ],
+   "merke": "Kürzen: oben UND unten durch dieselbe Zahl – der Wert bleibt gleich.",
+   "video": "Brüche kürzen",
+   "stichworte": [
+    "kürz"
+   ]
+  }
+ ],
+ "podcast": {
+  "titel": "Bruchzahlen – Podcast",
+  "kurz": "Sieben kurze Folgen zu deinen Arbeitsblättern über Brüche.",
+  "kapitel": [
+   {
+    "titel": "Folge 1 · Zähler, Bruchstrich, Nenner",
+    "text": "Hallo Valentin! Heute geht es um Bruchzahlen.\nStell dir eine Torte vor. Sie wird in gleich große Stücke geschnitten.\nGenau so arbeitet ihr mit euren Tortenstücken aus Papier.\nJeder Bruch hat drei Teile. Oben steht der Zähler. In der Mitte ist der Bruchstrich. Unten steht der Nenner.\nDer Nenner sagt dir, in wie viele gleiche Teile das Ganze geteilt ist.\nDer Zähler zählt, wie viele solche Teile du hast.\nDrei Achtel heißt also: Die Torte hat acht Stücke. Du nimmst drei davon.\nEin Sechstel: sechs Stücke, eins davon.\nVier Drittel und drei Halbe gibt es auch. Dazu gleich mehr.\nNoch ein Tipp zum Legen. Leg die Stücke nie übereinander.\nIst ein Kreis voll, fang rechts daneben einen neuen an.\nMerksatz: Zähler oben, Nenner unten."
+   },
+   {
+    "titel": "Folge 2 · Echt oder unecht?",
+    "text": "Jetzt vergleichen wir jeden Bruch mit einem Ganzen.\nDrei Achtel. Ist das mehr oder weniger als eine ganze Torte?\nWeniger! Es fehlen ja noch fünf Achtel.\nSo ein Bruch heißt echter Bruch. Sein Wert ist kleiner als eins.\nVier Drittel dagegen. Drei Drittel sind schon eine ganze Torte.\nDann kommt noch ein Drittel dazu. Das ist mehr als eins.\nSo ein Bruch heißt unechter Bruch.\nUnd wie erkennst du das ganz schnell? Schau auf Zähler und Nenner.\nIst der Zähler kleiner als der Nenner, ist der Bruch echt.\nIst der Zähler größer als der Nenner, ist er unecht.\nAchtung, Falle! Es kommt nicht auf eine Zahl allein an. Du musst immer beide vergleichen.\nDrei Halbe? Drei ist größer als zwei. Also unecht."
+   },
+   {
+    "titel": "Folge 3 · Bilder lesen",
+    "text": "Auf deinem Blatt gibt es viele bunte Figuren.\nKreise, Fünfecke, Dreiecke, Rechtecke und Quadrate.\nDeine Aufgabe: Welcher Bruch ist gefärbt?\nSo gehst du vor. Zuerst zählst du die Teile von einer einzigen Figur. Das ist der Nenner.\nDann zählst du alle gefärbten Teile. Das ist der Zähler.\nEin Fünfeck mit fünf Teilen, zwei sind blau. Das sind zwei Fünftel.\nJetzt wird es spannend. Zwei Dreiecke, jedes in drei Teile geteilt.\nDas erste ist ganz gefärbt, beim zweiten ein Teil. Zusammen vier Teile.\nDer Nenner bleibt drei, denn eine Figur hat drei Teile. Also vier Drittel. Unecht!\nAchtung, Falle! Zähl beim Nenner nie die Teile von beiden Figuren zusammen.\nZwei Quadrate mit je acht Teilen und vierzehn gefärbt? Vierzehn Achtel."
+   },
+   {
+    "titel": "Folge 4 · Gemischte Zahlen",
+    "text": "Unechte Brüche kann man auch anders schreiben.\nZum Beispiel zwei vier Fünftel. Das heißt: zwei Ganze und vier Fünftel.\nSo etwas nennt man gemischte Zahl.\nDie große Zahl vorne zählt die Ganzen.\nWie kommst du von einem unechten Bruch zur gemischten Zahl?\nNimm dreizehn Siebtel. Sieben Siebtel sind ein Ganzes.\nWie oft passt sieben in dreizehn? Einmal. Es bleiben sechs übrig.\nAlso ein Ganzes und sechs Siebtel.\nUnd zurück? Eins zwei Drittel. Das Ganze sind drei Drittel. Dazu zwei Drittel. Macht fünf Drittel.\nDer Trick: Ganze mal Nenner, plus Zähler. Der Nenner bleibt gleich.\nDenk mal mit: Kann man fünf Achtel als gemischte Zahl schreiben?\nNein! Fünf Achtel ist kleiner als eins. Da gibt es kein Ganzes."
+   },
+   {
+    "titel": "Folge 5 · Wer ist größer?",
+    "text": "Jetzt vergleichen wir Brüche miteinander.\nFall eins: gleicher Zähler. Drei Viertel und drei Achtel.\nWelcher ist kleiner? Viele sagen: Acht ist mehr, also drei Achtel ist mehr. Falsch!\nBei Achteln wird die Torte in mehr Stücke geschnitten. Die Stücke sind kleiner.\nAlso: Bei gleichem Zähler ist der Bruch mit dem größeren Nenner kleiner.\nFall zwei: gleicher Nenner. Vier Zwölftel und zehn Zwölftel.\nDie Stücke sind gleich groß. Wer mehr Stücke hat, hat mehr.\nAlso: Bei gleichem Nenner ist der Bruch mit dem kleineren Zähler kleiner.\nZum Schluss schreibst du eine Ordnungskette. Links der kleinste, dazwischen das Kleiner-Zeichen.\nEin Viertel ist kleiner als drei Viertel, und das ist kleiner als fünf Viertel."
+   },
+   {
+    "titel": "Folge 6 · Erweitern",
+    "text": "Stell dir vor: Eine Pizza wird auf vier Personen aufgeteilt.\nJeder bekommt ein Viertel.\nDann wird jedes Stück noch einmal durchgeschnitten.\nWie viel hat jetzt jeder? Zwei Achtel. Aber gleich viel Pizza wie vorher!\nDas nennt man Erweitern. Die Einteilung wird feiner.\nBeim Erweitern nimmst du Zähler und Nenner mal dieselbe Zahl.\nDiese Zahl heißt Erweiterungszahl. Und sie darf nie null sein.\nBeispiel: zwei Viertel, erweitert mit zwei. Zwei mal zwei ist vier. Vier mal zwei ist acht. Vier Achtel.\nBei Lückenaufgaben suchst du zuerst die Erweiterungszahl.\nDrei Viertel gleich wie viel Sechzehntel? Vier mal vier ist sechzehn. Also auch oben mal vier. Zwölf Sechzehntel.\nAchtung, Falle! Immer oben und unten multiplizieren."
+   },
+   {
+    "titel": "Folge 7 · Kürzen und Zusammenfassung",
+    "text": "Kürzen ist das Gegenteil von Erweitern.\nDie Einteilung wird gröber.\nDu teilst Zähler und Nenner durch dieselbe Zahl. Sie heißt Kürzungszahl.\nGanz wichtig: Der Wert des Bruches bleibt beim Kürzen gleich!\nBeispiel: vier Achtel, gekürzt mit zwei. Das sind zwei Viertel.\nAnke trinkt sechs Achtel Liter Wasser. Peter trinkt drei Viertel Liter. Wer trinkt mehr?\nKürze sechs Achtel mit zwei. Du bekommst drei Viertel. Beide trinken gleich viel!\nNoch eine Übung: einundzwanzig Dreißigstel, gekürzt mit drei. Sieben Zehntel.\nZum Schluss alles kurz zusammen.\nZähler oben, Nenner unten. Echt heißt kleiner als eins, unecht heißt größer.\nGemischte Zahlen bestehen aus Ganzen und einem Bruch.\nGleicher Zähler: großer Nenner heißt kleiner Bruch.\nErweitern heißt mal, Kürzen heißt durch. Immer oben und unten.\nJetzt bist du bereit. Probier gleich den Test Bruchzahlen!"
+   }
+  ]
+ }
+}
