@@ -1,0 +1,7723 @@
+{
+ "paket": "valentin-geo-regionen",
+ "kapitel": "Wiederholung Ost-, West- und Mitteleuropa",
+ "datum": "2026-12-08",
+ "quelle": "Europa-Wiederholung vom 23.11. (Länder, Hauptstädte, Regionen) und Europakarte der App",
+ "teststoff": {
+  "termin": "2026-12-11",
+  "titel": "Wiederholung Ost-, West- und Mitteleuropa",
+  "quelle": "Angabe von Papa (8.12.)",
+  "punkte": [
+   "Osteuropa (mit Baltikum): Länder, Lage und Hauptstädte",
+   "Westeuropa: Länder, Lage und Hauptstädte",
+   "Mitteleuropa: Länder, Lage und Hauptstädte"
+  ]
+ },
+ "bereichstests": [
+  {
+   "titel": "Test: Osteuropa",
+   "stoff": [
+    0
+   ],
+   "n": 10
+  },
+  {
+   "titel": "Test: Westeuropa",
+   "stoff": [
+    1
+   ],
+   "n": 10
+  },
+  {
+   "titel": "Test: Mitteleuropa",
+   "stoff": [
+    2
+   ],
+   "n": 10
+  }
+ ],
+ "fragen": [
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "643",
+   "frage": "Tippe auf der Karte auf: Russland",
+   "antwort": "Russland",
+   "erklaerung": "Russland liegt in Osteuropa – Hauptstadt Moskau.",
+   "stoff": 0,
+   "thema": "Russland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "643",
+   "frage": "Tippe auf das Land mit der Hauptstadt Moskau.",
+   "antwort": "Russland",
+   "erklaerung": "Moskau ist die Hauptstadt von Russland.",
+   "stoff": 0,
+   "thema": "Russland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "643",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Russland",
+    "Moldau",
+    "Estland",
+    "Lettland"
+   ],
+   "antwort": "Russland",
+   "erklaerung": "Das ist Russland (Hauptstadt Moskau).",
+   "stoff": 0,
+   "thema": "Russland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "643",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Russland"
+   ],
+   "erklaerung": "Das ist Russland (Hauptstadt Moskau).",
+   "stoff": 0,
+   "thema": "Russland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "643",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Chișinău",
+    "Riga",
+    "Moskau",
+    "Kiew"
+   ],
+   "antwort": "Moskau",
+   "erklaerung": "Markiert ist Russland – Hauptstadt Moskau.",
+   "stoff": 0,
+   "thema": "Russland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "643",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Moskau",
+    "Moskwa"
+   ],
+   "erklaerung": "Markiert ist Russland – Hauptstadt Moskau.",
+   "stoff": 0,
+   "thema": "Russland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Russland?",
+   "antwort": [
+    "Moskau",
+    "Moskwa"
+   ],
+   "erklaerung": "Die Hauptstadt von Russland ist Moskau.",
+   "stoff": 0,
+   "thema": "Russland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Russland?",
+   "optionen": [
+    "Chișinău",
+    "Moskau",
+    "Tallinn",
+    "Minsk"
+   ],
+   "antwort": "Moskau",
+   "erklaerung": "Die Hauptstadt von Russland ist Moskau.",
+   "stoff": 0,
+   "thema": "Russland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Moskau?",
+   "optionen": [
+    "Estland",
+    "Belarus",
+    "Litauen",
+    "Russland"
+   ],
+   "antwort": "Russland",
+   "erklaerung": "Moskau ist die Hauptstadt von Russland.",
+   "stoff": 0,
+   "thema": "Russland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Moskau ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Russland"
+   ],
+   "erklaerung": "Moskau ist die Hauptstadt von Russland.",
+   "stoff": 0,
+   "thema": "Russland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Moskau ist die Hauptstadt von Russland.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Moskau ist die Hauptstadt von Russland.",
+   "stoff": 0,
+   "thema": "Russland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Vilnius ist die Hauptstadt von Russland.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Russland ist Moskau.",
+   "stoff": 0,
+   "thema": "Russland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Kiew ist die Hauptstadt von Russland.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Russland ist Moskau.",
+   "stoff": 0,
+   "thema": "Russland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört Russland?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Osteuropa",
+   "erklaerung": "Russland gehört zu Osteuropa.",
+   "stoff": 0,
+   "thema": "Russland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Russland gehört zu Westeuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Russland gehört zu Osteuropa.",
+   "stoff": 0,
+   "thema": "Russland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Russland?",
+   "optionen": [
+    "Finnland",
+    "Rumänien",
+    "Ungarn",
+    "Slowakei"
+   ],
+   "antwort": "Finnland",
+   "erklaerung": "Finnland ist ein Nachbarland von Russland. Alle Nachbarn: Finnland, Norwegen, Estland, Lettland, Belarus, Ukraine.",
+   "stoff": 0,
+   "thema": "Russland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Russland?",
+   "optionen": [
+    "Moldau",
+    "Norwegen",
+    "Ungarn",
+    "Rumänien"
+   ],
+   "antwort": "Norwegen",
+   "erklaerung": "Norwegen ist ein Nachbarland von Russland. Alle Nachbarn: Finnland, Norwegen, Estland, Lettland, Belarus, Ukraine.",
+   "stoff": 0,
+   "thema": "Russland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Russland?",
+   "optionen": [
+    "Estland",
+    "Ungarn",
+    "Rumänien",
+    "Moldau"
+   ],
+   "antwort": "Estland",
+   "erklaerung": "Estland ist ein Nachbarland von Russland. Alle Nachbarn: Finnland, Norwegen, Estland, Lettland, Belarus, Ukraine.",
+   "stoff": 0,
+   "thema": "Russland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Russland?",
+   "optionen": [
+    "Rumänien",
+    "Slowakei",
+    "Moldau",
+    "Lettland"
+   ],
+   "antwort": "Lettland",
+   "erklaerung": "Lettland ist ein Nachbarland von Russland. Alle Nachbarn: Finnland, Norwegen, Estland, Lettland, Belarus, Ukraine.",
+   "stoff": 0,
+   "thema": "Russland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches Land grenzt NICHT an Russland?",
+   "optionen": [
+    "Lettland",
+    "Rumänien",
+    "Ukraine",
+    "Norwegen"
+   ],
+   "antwort": "Rumänien",
+   "erklaerung": "Rumänien ist kein Nachbar von Russland. Die Nachbarn sind: Finnland, Norwegen, Estland, Lettland, Belarus, Ukraine.",
+   "stoff": 0,
+   "thema": "Russland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "804",
+   "frage": "Tippe auf der Karte auf: Ukraine",
+   "antwort": "Ukraine",
+   "erklaerung": "Die Ukraine liegt in Osteuropa – Hauptstadt Kiew.",
+   "stoff": 0,
+   "thema": "Ukraine · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "804",
+   "frage": "Tippe auf das Land mit der Hauptstadt Kiew.",
+   "antwort": "Ukraine",
+   "erklaerung": "Kiew ist die Hauptstadt von der Ukraine.",
+   "stoff": 0,
+   "thema": "Ukraine · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "804",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Russland",
+    "Ukraine",
+    "Belarus",
+    "Lettland"
+   ],
+   "antwort": "Ukraine",
+   "erklaerung": "Das ist die Ukraine (Hauptstadt Kiew).",
+   "stoff": 0,
+   "thema": "Ukraine · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "804",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Ukraine"
+   ],
+   "erklaerung": "Das ist die Ukraine (Hauptstadt Kiew).",
+   "stoff": 0,
+   "thema": "Ukraine · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "804",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Tallinn",
+    "Vilnius",
+    "Kiew",
+    "Riga"
+   ],
+   "antwort": "Kiew",
+   "erklaerung": "Markiert ist die Ukraine – Hauptstadt Kiew.",
+   "stoff": 0,
+   "thema": "Ukraine · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "804",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Kiew",
+    "Kyjiw",
+    "Kiev"
+   ],
+   "erklaerung": "Markiert ist die Ukraine – Hauptstadt Kiew.",
+   "stoff": 0,
+   "thema": "Ukraine · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von der Ukraine?",
+   "antwort": [
+    "Kiew",
+    "Kyjiw",
+    "Kiev"
+   ],
+   "erklaerung": "Die Hauptstadt von der Ukraine ist Kiew.",
+   "stoff": 0,
+   "thema": "Ukraine · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von der Ukraine?",
+   "optionen": [
+    "Moskau",
+    "Chișinău",
+    "Minsk",
+    "Kiew"
+   ],
+   "antwort": "Kiew",
+   "erklaerung": "Die Hauptstadt von der Ukraine ist Kiew.",
+   "stoff": 0,
+   "thema": "Ukraine · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Kiew?",
+   "optionen": [
+    "Estland",
+    "Belarus",
+    "Ukraine",
+    "Moldau"
+   ],
+   "antwort": "Ukraine",
+   "erklaerung": "Kiew ist die Hauptstadt von der Ukraine.",
+   "stoff": 0,
+   "thema": "Ukraine · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Kiew ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Ukraine"
+   ],
+   "erklaerung": "Kiew ist die Hauptstadt von der Ukraine.",
+   "stoff": 0,
+   "thema": "Ukraine · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Kiew ist die Hauptstadt von der Ukraine.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Kiew ist die Hauptstadt von der Ukraine.",
+   "stoff": 0,
+   "thema": "Ukraine · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Tallinn ist die Hauptstadt von der Ukraine.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von der Ukraine ist Kiew.",
+   "stoff": 0,
+   "thema": "Ukraine · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Minsk ist die Hauptstadt von der Ukraine.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von der Ukraine ist Kiew.",
+   "stoff": 0,
+   "thema": "Ukraine · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört die Ukraine?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Osteuropa",
+   "erklaerung": "Die Ukraine gehört zu Osteuropa.",
+   "stoff": 0,
+   "thema": "Ukraine · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Die Ukraine gehört zu Westeuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Ukraine gehört zu Osteuropa.",
+   "stoff": 0,
+   "thema": "Ukraine · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an die Ukraine?",
+   "optionen": [
+    "Russland",
+    "Lettland",
+    "Serbien",
+    "Slowenien"
+   ],
+   "antwort": "Russland",
+   "erklaerung": "Russland ist ein Nachbarland von der Ukraine. Alle Nachbarn: Russland, Belarus, Polen, Slowakei, Ungarn, Rumänien, Moldau.",
+   "stoff": 0,
+   "thema": "Ukraine · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an die Ukraine?",
+   "optionen": [
+    "Kroatien",
+    "Belarus",
+    "Lettland",
+    "Finnland"
+   ],
+   "antwort": "Belarus",
+   "erklaerung": "Belarus ist ein Nachbarland von der Ukraine. Alle Nachbarn: Russland, Belarus, Polen, Slowakei, Ungarn, Rumänien, Moldau.",
+   "stoff": 0,
+   "thema": "Ukraine · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an die Ukraine?",
+   "optionen": [
+    "Estland",
+    "Polen",
+    "Litauen",
+    "Finnland"
+   ],
+   "antwort": "Polen",
+   "erklaerung": "Polen ist ein Nachbarland von der Ukraine. Alle Nachbarn: Russland, Belarus, Polen, Slowakei, Ungarn, Rumänien, Moldau.",
+   "stoff": 0,
+   "thema": "Ukraine · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an die Ukraine?",
+   "optionen": [
+    "Tschechien",
+    "Litauen",
+    "Slowakei",
+    "Kroatien"
+   ],
+   "antwort": "Slowakei",
+   "erklaerung": "Die Slowakei ist ein Nachbarland von der Ukraine. Alle Nachbarn: Russland, Belarus, Polen, Slowakei, Ungarn, Rumänien, Moldau.",
+   "stoff": 0,
+   "thema": "Ukraine · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches Land grenzt NICHT an die Ukraine?",
+   "optionen": [
+    "Rumänien",
+    "Belarus",
+    "Estland",
+    "Ungarn"
+   ],
+   "antwort": "Estland",
+   "erklaerung": "Estland ist kein Nachbar von der Ukraine. Die Nachbarn sind: Russland, Belarus, Polen, Slowakei, Ungarn, Rumänien, Moldau.",
+   "stoff": 0,
+   "thema": "Ukraine · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "112",
+   "frage": "Tippe auf der Karte auf: Belarus",
+   "antwort": "Belarus",
+   "erklaerung": "Belarus liegt in Osteuropa – Hauptstadt Minsk.",
+   "stoff": 0,
+   "thema": "Belarus · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "112",
+   "frage": "Tippe auf das Land mit der Hauptstadt Minsk.",
+   "antwort": "Belarus",
+   "erklaerung": "Minsk ist die Hauptstadt von Belarus.",
+   "stoff": 0,
+   "thema": "Belarus · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "112",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Lettland",
+    "Estland",
+    "Ukraine",
+    "Belarus"
+   ],
+   "antwort": "Belarus",
+   "erklaerung": "Das ist Belarus (Hauptstadt Minsk).",
+   "stoff": 0,
+   "thema": "Belarus · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "112",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Belarus",
+    "Weißrussland",
+    "Weissrussland"
+   ],
+   "erklaerung": "Das ist Belarus (Hauptstadt Minsk).",
+   "stoff": 0,
+   "thema": "Belarus · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "112",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Minsk",
+    "Vilnius",
+    "Tallinn",
+    "Moskau"
+   ],
+   "antwort": "Minsk",
+   "erklaerung": "Markiert ist Belarus – Hauptstadt Minsk.",
+   "stoff": 0,
+   "thema": "Belarus · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "112",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Minsk"
+   ],
+   "erklaerung": "Markiert ist Belarus – Hauptstadt Minsk.",
+   "stoff": 0,
+   "thema": "Belarus · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Belarus?",
+   "antwort": [
+    "Minsk"
+   ],
+   "erklaerung": "Die Hauptstadt von Belarus ist Minsk.",
+   "stoff": 0,
+   "thema": "Belarus · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Belarus?",
+   "optionen": [
+    "Minsk",
+    "Riga",
+    "Vilnius",
+    "Tallinn"
+   ],
+   "antwort": "Minsk",
+   "erklaerung": "Die Hauptstadt von Belarus ist Minsk.",
+   "stoff": 0,
+   "thema": "Belarus · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Minsk?",
+   "optionen": [
+    "Litauen",
+    "Ukraine",
+    "Belarus",
+    "Lettland"
+   ],
+   "antwort": "Belarus",
+   "erklaerung": "Minsk ist die Hauptstadt von Belarus.",
+   "stoff": 0,
+   "thema": "Belarus · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Minsk ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Belarus",
+    "Weißrussland",
+    "Weissrussland"
+   ],
+   "erklaerung": "Minsk ist die Hauptstadt von Belarus.",
+   "stoff": 0,
+   "thema": "Belarus · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Minsk ist die Hauptstadt von Belarus.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Minsk ist die Hauptstadt von Belarus.",
+   "stoff": 0,
+   "thema": "Belarus · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Vilnius ist die Hauptstadt von Belarus.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Belarus ist Minsk.",
+   "stoff": 0,
+   "thema": "Belarus · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Moskau ist die Hauptstadt von Belarus.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Belarus ist Minsk.",
+   "stoff": 0,
+   "thema": "Belarus · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört Belarus?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Osteuropa",
+   "erklaerung": "Belarus gehört zu Osteuropa.",
+   "stoff": 0,
+   "thema": "Belarus · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Belarus gehört zu Mitteleuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Belarus gehört zu Osteuropa.",
+   "stoff": 0,
+   "thema": "Belarus · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Belarus?",
+   "optionen": [
+    "Tschechien",
+    "Russland",
+    "Ungarn",
+    "Norwegen"
+   ],
+   "antwort": "Russland",
+   "erklaerung": "Russland ist ein Nachbarland von Belarus. Alle Nachbarn: Russland, Ukraine, Polen, Litauen, Lettland.",
+   "stoff": 0,
+   "thema": "Belarus · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Belarus?",
+   "optionen": [
+    "Ukraine",
+    "Slowakei",
+    "Rumänien",
+    "Deutschland"
+   ],
+   "antwort": "Ukraine",
+   "erklaerung": "Die Ukraine ist ein Nachbarland von Belarus. Alle Nachbarn: Russland, Ukraine, Polen, Litauen, Lettland.",
+   "stoff": 0,
+   "thema": "Belarus · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Belarus?",
+   "optionen": [
+    "Finnland",
+    "Polen",
+    "Norwegen",
+    "Slowakei"
+   ],
+   "antwort": "Polen",
+   "erklaerung": "Polen ist ein Nachbarland von Belarus. Alle Nachbarn: Russland, Ukraine, Polen, Litauen, Lettland.",
+   "stoff": 0,
+   "thema": "Belarus · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Belarus?",
+   "optionen": [
+    "Litauen",
+    "Moldau",
+    "Tschechien",
+    "Rumänien"
+   ],
+   "antwort": "Litauen",
+   "erklaerung": "Litauen ist ein Nachbarland von Belarus. Alle Nachbarn: Russland, Ukraine, Polen, Litauen, Lettland.",
+   "stoff": 0,
+   "thema": "Belarus · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches Land grenzt NICHT an Belarus?",
+   "optionen": [
+    "Polen",
+    "Ukraine",
+    "Litauen",
+    "Moldau"
+   ],
+   "antwort": "Moldau",
+   "erklaerung": "Moldau ist kein Nachbar von Belarus. Die Nachbarn sind: Russland, Ukraine, Polen, Litauen, Lettland.",
+   "stoff": 0,
+   "thema": "Belarus · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "498",
+   "frage": "Tippe auf der Karte auf: Moldau",
+   "antwort": "Moldau",
+   "erklaerung": "Moldau liegt in Osteuropa – Hauptstadt Chișinău.",
+   "stoff": 0,
+   "thema": "Moldau · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "498",
+   "frage": "Tippe auf das Land mit der Hauptstadt Chișinău.",
+   "antwort": "Moldau",
+   "erklaerung": "Chișinău ist die Hauptstadt von Moldau.",
+   "stoff": 0,
+   "thema": "Moldau · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "498",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Estland",
+    "Moldau",
+    "Ukraine",
+    "Russland"
+   ],
+   "antwort": "Moldau",
+   "erklaerung": "Das ist Moldau (Hauptstadt Chișinău).",
+   "stoff": 0,
+   "thema": "Moldau · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "498",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Moldau",
+    "Moldawien",
+    "Moldova",
+    "Republik Moldau"
+   ],
+   "erklaerung": "Das ist Moldau (Hauptstadt Chișinău).",
+   "stoff": 0,
+   "thema": "Moldau · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "498",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Moskau",
+    "Tallinn",
+    "Riga",
+    "Chișinău"
+   ],
+   "antwort": "Chișinău",
+   "erklaerung": "Markiert ist Moldau – Hauptstadt Chișinău.",
+   "stoff": 0,
+   "thema": "Moldau · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "498",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Chișinău",
+    "Chisinau",
+    "Kischinau",
+    "Kischinjow"
+   ],
+   "erklaerung": "Markiert ist Moldau – Hauptstadt Chișinău.",
+   "stoff": 0,
+   "thema": "Moldau · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Moldau?",
+   "antwort": [
+    "Chișinău",
+    "Chisinau",
+    "Kischinau",
+    "Kischinjow"
+   ],
+   "erklaerung": "Die Hauptstadt von Moldau ist Chișinău.",
+   "stoff": 0,
+   "thema": "Moldau · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Moldau?",
+   "optionen": [
+    "Riga",
+    "Tallinn",
+    "Kiew",
+    "Chișinău"
+   ],
+   "antwort": "Chișinău",
+   "erklaerung": "Die Hauptstadt von Moldau ist Chișinău.",
+   "stoff": 0,
+   "thema": "Moldau · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Chișinău?",
+   "optionen": [
+    "Estland",
+    "Russland",
+    "Lettland",
+    "Moldau"
+   ],
+   "antwort": "Moldau",
+   "erklaerung": "Chișinău ist die Hauptstadt von Moldau.",
+   "stoff": 0,
+   "thema": "Moldau · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Chișinău ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Moldau",
+    "Moldawien",
+    "Moldova",
+    "Republik Moldau"
+   ],
+   "erklaerung": "Chișinău ist die Hauptstadt von Moldau.",
+   "stoff": 0,
+   "thema": "Moldau · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Chișinău ist die Hauptstadt von Moldau.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Chișinău ist die Hauptstadt von Moldau.",
+   "stoff": 0,
+   "thema": "Moldau · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Minsk ist die Hauptstadt von Moldau.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Moldau ist Chișinău.",
+   "stoff": 0,
+   "thema": "Moldau · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Riga ist die Hauptstadt von Moldau.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Moldau ist Chișinău.",
+   "stoff": 0,
+   "thema": "Moldau · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört Moldau?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Osteuropa",
+   "erklaerung": "Moldau gehört zu Osteuropa.",
+   "stoff": 0,
+   "thema": "Moldau · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Moldau gehört zu Westeuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Moldau gehört zu Osteuropa.",
+   "stoff": 0,
+   "thema": "Moldau · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Moldau?",
+   "optionen": [
+    "Ungarn",
+    "Ukraine",
+    "Estland",
+    "Litauen"
+   ],
+   "antwort": "Ukraine",
+   "erklaerung": "Die Ukraine ist ein Nachbarland von Moldau. Alle Nachbarn: Ukraine, Rumänien.",
+   "stoff": 0,
+   "thema": "Moldau · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Moldau?",
+   "optionen": [
+    "Ungarn",
+    "Belarus",
+    "Rumänien",
+    "Lettland"
+   ],
+   "antwort": "Rumänien",
+   "erklaerung": "Rumänien ist ein Nachbarland von Moldau. Alle Nachbarn: Ukraine, Rumänien.",
+   "stoff": 0,
+   "thema": "Moldau · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "233",
+   "frage": "Tippe auf der Karte auf: Estland",
+   "antwort": "Estland",
+   "erklaerung": "Estland – Hauptstadt Tallinn. Baltikum.",
+   "stoff": 0,
+   "thema": "Estland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "233",
+   "frage": "Tippe auf das Land mit der Hauptstadt Tallinn.",
+   "antwort": "Estland",
+   "erklaerung": "Tallinn ist die Hauptstadt von Estland.",
+   "stoff": 0,
+   "thema": "Estland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "233",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Moldau",
+    "Russland",
+    "Belarus",
+    "Estland"
+   ],
+   "antwort": "Estland",
+   "erklaerung": "Das ist Estland (Hauptstadt Tallinn).",
+   "stoff": 0,
+   "thema": "Estland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "233",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Estland"
+   ],
+   "erklaerung": "Das ist Estland (Hauptstadt Tallinn).",
+   "stoff": 0,
+   "thema": "Estland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "233",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Minsk",
+    "Chișinău",
+    "Tallinn",
+    "Moskau"
+   ],
+   "antwort": "Tallinn",
+   "erklaerung": "Markiert ist Estland – Hauptstadt Tallinn.",
+   "stoff": 0,
+   "thema": "Estland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "233",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Tallinn"
+   ],
+   "erklaerung": "Markiert ist Estland – Hauptstadt Tallinn.",
+   "stoff": 0,
+   "thema": "Estland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Estland?",
+   "antwort": [
+    "Tallinn"
+   ],
+   "erklaerung": "Die Hauptstadt von Estland ist Tallinn.",
+   "stoff": 0,
+   "thema": "Estland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Estland?",
+   "optionen": [
+    "Tallinn",
+    "Kiew",
+    "Chișinău",
+    "Moskau"
+   ],
+   "antwort": "Tallinn",
+   "erklaerung": "Die Hauptstadt von Estland ist Tallinn.",
+   "stoff": 0,
+   "thema": "Estland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Tallinn?",
+   "optionen": [
+    "Estland",
+    "Belarus",
+    "Lettland",
+    "Russland"
+   ],
+   "antwort": "Estland",
+   "erklaerung": "Tallinn ist die Hauptstadt von Estland.",
+   "stoff": 0,
+   "thema": "Estland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Tallinn ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Estland"
+   ],
+   "erklaerung": "Tallinn ist die Hauptstadt von Estland.",
+   "stoff": 0,
+   "thema": "Estland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Tallinn ist die Hauptstadt von Estland.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Tallinn ist die Hauptstadt von Estland.",
+   "stoff": 0,
+   "thema": "Estland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Minsk ist die Hauptstadt von Estland.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Estland ist Tallinn.",
+   "stoff": 0,
+   "thema": "Estland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Vilnius ist die Hauptstadt von Estland.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Estland ist Tallinn.",
+   "stoff": 0,
+   "thema": "Estland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Estland?",
+   "optionen": [
+    "Norwegen",
+    "Russland",
+    "Finnland",
+    "Moldau"
+   ],
+   "antwort": "Russland",
+   "erklaerung": "Russland ist ein Nachbarland von Estland. Alle Nachbarn: Russland, Lettland.",
+   "stoff": 0,
+   "thema": "Estland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Estland?",
+   "optionen": [
+    "Norwegen",
+    "Finnland",
+    "Ukraine",
+    "Lettland"
+   ],
+   "antwort": "Lettland",
+   "erklaerung": "Lettland ist ein Nachbarland von Estland. Alle Nachbarn: Russland, Lettland.",
+   "stoff": 0,
+   "thema": "Estland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "428",
+   "frage": "Tippe auf der Karte auf: Lettland",
+   "antwort": "Lettland",
+   "erklaerung": "Lettland – Hauptstadt Riga. Baltikum.",
+   "stoff": 0,
+   "thema": "Lettland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "428",
+   "frage": "Tippe auf das Land mit der Hauptstadt Riga.",
+   "antwort": "Lettland",
+   "erklaerung": "Riga ist die Hauptstadt von Lettland.",
+   "stoff": 0,
+   "thema": "Lettland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "428",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Estland",
+    "Ukraine",
+    "Lettland",
+    "Moldau"
+   ],
+   "antwort": "Lettland",
+   "erklaerung": "Das ist Lettland (Hauptstadt Riga).",
+   "stoff": 0,
+   "thema": "Lettland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "428",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Lettland"
+   ],
+   "erklaerung": "Das ist Lettland (Hauptstadt Riga).",
+   "stoff": 0,
+   "thema": "Lettland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "428",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Kiew",
+    "Riga",
+    "Minsk",
+    "Moskau"
+   ],
+   "antwort": "Riga",
+   "erklaerung": "Markiert ist Lettland – Hauptstadt Riga.",
+   "stoff": 0,
+   "thema": "Lettland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "428",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Riga"
+   ],
+   "erklaerung": "Markiert ist Lettland – Hauptstadt Riga.",
+   "stoff": 0,
+   "thema": "Lettland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Lettland?",
+   "antwort": [
+    "Riga"
+   ],
+   "erklaerung": "Die Hauptstadt von Lettland ist Riga.",
+   "stoff": 0,
+   "thema": "Lettland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Lettland?",
+   "optionen": [
+    "Kiew",
+    "Moskau",
+    "Chișinău",
+    "Riga"
+   ],
+   "antwort": "Riga",
+   "erklaerung": "Die Hauptstadt von Lettland ist Riga.",
+   "stoff": 0,
+   "thema": "Lettland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Riga?",
+   "optionen": [
+    "Lettland",
+    "Estland",
+    "Litauen",
+    "Belarus"
+   ],
+   "antwort": "Lettland",
+   "erklaerung": "Riga ist die Hauptstadt von Lettland.",
+   "stoff": 0,
+   "thema": "Lettland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Riga ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Lettland"
+   ],
+   "erklaerung": "Riga ist die Hauptstadt von Lettland.",
+   "stoff": 0,
+   "thema": "Lettland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Riga ist die Hauptstadt von Lettland.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Riga ist die Hauptstadt von Lettland.",
+   "stoff": 0,
+   "thema": "Lettland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Chișinău ist die Hauptstadt von Lettland.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Lettland ist Riga.",
+   "stoff": 0,
+   "thema": "Lettland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Vilnius ist die Hauptstadt von Lettland.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Lettland ist Riga.",
+   "stoff": 0,
+   "thema": "Lettland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Lettland?",
+   "optionen": [
+    "Estland",
+    "Polen",
+    "Finnland",
+    "Norwegen"
+   ],
+   "antwort": "Estland",
+   "erklaerung": "Estland ist ein Nachbarland von Lettland. Alle Nachbarn: Estland, Litauen, Russland, Belarus.",
+   "stoff": 0,
+   "thema": "Lettland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Lettland?",
+   "optionen": [
+    "Moldau",
+    "Polen",
+    "Litauen",
+    "Norwegen"
+   ],
+   "antwort": "Litauen",
+   "erklaerung": "Litauen ist ein Nachbarland von Lettland. Alle Nachbarn: Estland, Litauen, Russland, Belarus.",
+   "stoff": 0,
+   "thema": "Lettland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Lettland?",
+   "optionen": [
+    "Russland",
+    "Finnland",
+    "Polen",
+    "Moldau"
+   ],
+   "antwort": "Russland",
+   "erklaerung": "Russland ist ein Nachbarland von Lettland. Alle Nachbarn: Estland, Litauen, Russland, Belarus.",
+   "stoff": 0,
+   "thema": "Lettland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Lettland?",
+   "optionen": [
+    "Ukraine",
+    "Norwegen",
+    "Belarus",
+    "Finnland"
+   ],
+   "antwort": "Belarus",
+   "erklaerung": "Belarus ist ein Nachbarland von Lettland. Alle Nachbarn: Estland, Litauen, Russland, Belarus.",
+   "stoff": 0,
+   "thema": "Lettland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches Land grenzt NICHT an Lettland?",
+   "optionen": [
+    "Litauen",
+    "Ukraine",
+    "Russland",
+    "Estland"
+   ],
+   "antwort": "Ukraine",
+   "erklaerung": "Die Ukraine ist kein Nachbar von Lettland. Die Nachbarn sind: Estland, Litauen, Russland, Belarus.",
+   "stoff": 0,
+   "thema": "Lettland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "440",
+   "frage": "Tippe auf der Karte auf: Litauen",
+   "antwort": "Litauen",
+   "erklaerung": "Litauen – Hauptstadt Vilnius. Baltikum.",
+   "stoff": 0,
+   "thema": "Litauen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "440",
+   "frage": "Tippe auf das Land mit der Hauptstadt Vilnius.",
+   "antwort": "Litauen",
+   "erklaerung": "Vilnius ist die Hauptstadt von Litauen.",
+   "stoff": 0,
+   "thema": "Litauen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "440",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Belarus",
+    "Ukraine",
+    "Russland",
+    "Litauen"
+   ],
+   "antwort": "Litauen",
+   "erklaerung": "Das ist Litauen (Hauptstadt Vilnius).",
+   "stoff": 0,
+   "thema": "Litauen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "440",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Litauen"
+   ],
+   "erklaerung": "Das ist Litauen (Hauptstadt Vilnius).",
+   "stoff": 0,
+   "thema": "Litauen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "440",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Tallinn",
+    "Moskau",
+    "Vilnius",
+    "Kiew"
+   ],
+   "antwort": "Vilnius",
+   "erklaerung": "Markiert ist Litauen – Hauptstadt Vilnius.",
+   "stoff": 0,
+   "thema": "Litauen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "440",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Vilnius",
+    "Wilna"
+   ],
+   "erklaerung": "Markiert ist Litauen – Hauptstadt Vilnius.",
+   "stoff": 0,
+   "thema": "Litauen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Litauen?",
+   "antwort": [
+    "Vilnius",
+    "Wilna"
+   ],
+   "erklaerung": "Die Hauptstadt von Litauen ist Vilnius.",
+   "stoff": 0,
+   "thema": "Litauen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Litauen?",
+   "optionen": [
+    "Minsk",
+    "Chișinău",
+    "Riga",
+    "Vilnius"
+   ],
+   "antwort": "Vilnius",
+   "erklaerung": "Die Hauptstadt von Litauen ist Vilnius.",
+   "stoff": 0,
+   "thema": "Litauen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Vilnius?",
+   "optionen": [
+    "Litauen",
+    "Estland",
+    "Moldau",
+    "Belarus"
+   ],
+   "antwort": "Litauen",
+   "erklaerung": "Vilnius ist die Hauptstadt von Litauen.",
+   "stoff": 0,
+   "thema": "Litauen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Vilnius ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Litauen"
+   ],
+   "erklaerung": "Vilnius ist die Hauptstadt von Litauen.",
+   "stoff": 0,
+   "thema": "Litauen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Vilnius ist die Hauptstadt von Litauen.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Vilnius ist die Hauptstadt von Litauen.",
+   "stoff": 0,
+   "thema": "Litauen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Moskau ist die Hauptstadt von Litauen.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Litauen ist Vilnius.",
+   "stoff": 0,
+   "thema": "Litauen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Chișinău ist die Hauptstadt von Litauen.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Litauen ist Vilnius.",
+   "stoff": 0,
+   "thema": "Litauen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Litauen?",
+   "optionen": [
+    "Deutschland",
+    "Slowakei",
+    "Lettland",
+    "Moldau"
+   ],
+   "antwort": "Lettland",
+   "erklaerung": "Lettland ist ein Nachbarland von Litauen. Alle Nachbarn: Lettland, Belarus, Polen.",
+   "stoff": 0,
+   "thema": "Litauen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Litauen?",
+   "optionen": [
+    "Belarus",
+    "Moldau",
+    "Deutschland",
+    "Estland"
+   ],
+   "antwort": "Belarus",
+   "erklaerung": "Belarus ist ein Nachbarland von Litauen. Alle Nachbarn: Lettland, Belarus, Polen.",
+   "stoff": 0,
+   "thema": "Litauen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Litauen?",
+   "optionen": [
+    "Slowakei",
+    "Deutschland",
+    "Polen",
+    "Moldau"
+   ],
+   "antwort": "Polen",
+   "erklaerung": "Polen ist ein Nachbarland von Litauen. Alle Nachbarn: Lettland, Belarus, Polen.",
+   "stoff": 0,
+   "thema": "Litauen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches Land grenzt NICHT an Litauen?",
+   "optionen": [
+    "Belarus",
+    "Deutschland",
+    "Polen",
+    "Lettland"
+   ],
+   "antwort": "Deutschland",
+   "erklaerung": "Deutschland ist kein Nachbar von Litauen. Die Nachbarn sind: Lettland, Belarus, Polen.",
+   "stoff": 0,
+   "thema": "Litauen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Osteuropa?",
+   "optionen": [
+    "Belarus",
+    "Schweiz",
+    "Russland",
+    "Ukraine"
+   ],
+   "antwort": "Schweiz",
+   "erklaerung": "Die Schweiz gehört zu Mitteleuropa. Russland, Ukraine, Belarus gehören zu Osteuropa.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Osteuropa?",
+   "optionen": [
+    "Belarus",
+    "Moldau",
+    "Belgien",
+    "Ukraine"
+   ],
+   "antwort": "Belgien",
+   "erklaerung": "Belgien gehört zu Westeuropa. Ukraine, Belarus, Moldau gehören zu Osteuropa.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Osteuropa?",
+   "optionen": [
+    "Island",
+    "Belarus",
+    "Russland",
+    "Moldau"
+   ],
+   "antwort": "Island",
+   "erklaerung": "Island gehört zu Nordeuropa. Russland, Belarus, Moldau gehören zu Osteuropa.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Osteuropa?",
+   "optionen": [
+    "Moldau",
+    "Russland",
+    "Ukraine",
+    "Dänemark"
+   ],
+   "antwort": "Dänemark",
+   "erklaerung": "Dänemark gehört zu Nordeuropa. Russland, Ukraine, Moldau gehören zu Osteuropa.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Welches dieser Länder liegt in Osteuropa?",
+   "optionen": [
+    "Polen",
+    "Ukraine",
+    "Slowakei",
+    "Ungarn"
+   ],
+   "antwort": "Ukraine",
+   "erklaerung": "Die Ukraine gehört zu Osteuropa. Polen: Mitteleuropa. Slowakei: Mitteleuropa. Ungarn: Mitteleuropa.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Welches dieser Länder liegt in Osteuropa?",
+   "optionen": [
+    "Tschechien",
+    "Schweden",
+    "Russland",
+    "Frankreich"
+   ],
+   "antwort": "Russland",
+   "erklaerung": "Russland gehört zu Osteuropa. Tschechien: Mitteleuropa. Schweden: Nordeuropa. Frankreich: Westeuropa.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Welches dieser Länder liegt in Osteuropa?",
+   "optionen": [
+    "Luxemburg",
+    "Island",
+    "Moldau",
+    "Norwegen"
+   ],
+   "antwort": "Moldau",
+   "erklaerung": "Moldau gehört zu Osteuropa. Luxemburg: Westeuropa. Island: Nordeuropa. Norwegen: Nordeuropa.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Welches dieser Länder liegt in Osteuropa?",
+   "optionen": [
+    "Liechtenstein",
+    "Finnland",
+    "Deutschland",
+    "Belarus"
+   ],
+   "antwort": "Belarus",
+   "erklaerung": "Belarus gehört zu Osteuropa. Liechtenstein: Mitteleuropa. Finnland: Nordeuropa. Deutschland: Mitteleuropa.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche dieser Hauptstädte liegt in Osteuropa?",
+   "optionen": [
+    "Paris",
+    "Dublin",
+    "Bratislava",
+    "Kiew"
+   ],
+   "antwort": "Kiew",
+   "erklaerung": "Kiew ist die Hauptstadt von der Ukraine (Osteuropa).",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche dieser Hauptstädte liegt in Osteuropa?",
+   "optionen": [
+    "Riga",
+    "Oslo",
+    "Vaduz",
+    "Bern"
+   ],
+   "antwort": "Riga",
+   "erklaerung": "Riga ist die Hauptstadt von Lettland (Osteuropa).",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche dieser Hauptstädte liegt in Osteuropa?",
+   "optionen": [
+    "Luxemburg",
+    "Bratislava",
+    "Moskau",
+    "Kopenhagen"
+   ],
+   "antwort": "Moskau",
+   "erklaerung": "Moskau ist die Hauptstadt von Russland (Osteuropa).",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche dieser Hauptstädte liegt in Osteuropa?",
+   "optionen": [
+    "Brüssel",
+    "Chișinău",
+    "Warschau",
+    "Reykjavík"
+   ],
+   "antwort": "Chișinău",
+   "erklaerung": "Chișinău ist die Hauptstadt von Moldau (Osteuropa).",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche dieser Hauptstädte liegt in Osteuropa?",
+   "optionen": [
+    "Brüssel",
+    "Paris",
+    "Tallinn",
+    "Bratislava"
+   ],
+   "antwort": "Tallinn",
+   "erklaerung": "Tallinn ist die Hauptstadt von Estland (Osteuropa).",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Nenne die Länder von Osteuropa (mit dem Baltikum).",
+   "kern": [
+    {
+     "t": "Russland",
+     "w": [
+      "russla"
+     ]
+    },
+    {
+     "t": "Ukraine",
+     "w": [
+      "ukrain"
+     ]
+    },
+    {
+     "t": "Belarus",
+     "w": [
+      "belarus|weißrussland|weissrussland"
+     ]
+    },
+    {
+     "t": "Moldau",
+     "w": [
+      "moldau|moldawien|moldova"
+     ]
+    },
+    {
+     "t": "Estland",
+     "w": [
+      "estlan"
+     ]
+    },
+    {
+     "t": "Lettland",
+     "w": [
+      "lettla"
+     ]
+    },
+    {
+     "t": "Litauen",
+     "w": [
+      "litaue"
+     ]
+    }
+   ],
+   "mindest": 5,
+   "muster": "Russland, Ukraine, Belarus, Moldau, Estland, Lettland und Litauen.",
+   "antwort": "Russland, Ukraine, Belarus, Moldau, Estland, Lettland und Litauen.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Nenne die Hauptstädte der Länder von Osteuropa (mit dem Baltikum).",
+   "kern": [
+    {
+     "t": "Moskau (Russland)",
+     "w": [
+      "moskau|moskwa"
+     ]
+    },
+    {
+     "t": "Kiew (Ukraine)",
+     "w": [
+      "kiew|kyjiw|kiev"
+     ]
+    },
+    {
+     "t": "Minsk (Belarus)",
+     "w": [
+      "minsk"
+     ]
+    },
+    {
+     "t": "Chișinău (Moldau)",
+     "w": [
+      "chișinău|chisinau|kischinau|kischinjow"
+     ]
+    },
+    {
+     "t": "Tallinn (Estland)",
+     "w": [
+      "tallinn"
+     ]
+    },
+    {
+     "t": "Riga (Lettland)",
+     "w": [
+      "riga"
+     ]
+    },
+    {
+     "t": "Vilnius (Litauen)",
+     "w": [
+      "vilnius|wilna"
+     ]
+    }
+   ],
+   "mindest": 5,
+   "muster": "Russland: Moskau, Ukraine: Kiew, Belarus: Minsk, Moldau: Chișinău, Estland: Tallinn, Lettland: Riga, Litauen: Vilnius.",
+   "antwort": "Russland: Moskau, Ukraine: Kiew, Belarus: Minsk, Moldau: Chișinău, Estland: Tallinn, Lettland: Riga, Litauen: Vilnius.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Nenne mindestens 4 Nachbarländer von Russland.",
+   "kern": [
+    {
+     "t": "Finnland",
+     "w": [
+      "finnla"
+     ]
+    },
+    {
+     "t": "Norwegen",
+     "w": [
+      "norweg"
+     ]
+    },
+    {
+     "t": "Estland",
+     "w": [
+      "estlan"
+     ]
+    },
+    {
+     "t": "Lettland",
+     "w": [
+      "lettla"
+     ]
+    },
+    {
+     "t": "Belarus",
+     "w": [
+      "belarus|weißrussland|weissrussland"
+     ]
+    },
+    {
+     "t": "Ukraine",
+     "w": [
+      "ukrain"
+     ]
+    }
+   ],
+   "mindest": 4,
+   "muster": "Russland grenzt an Finnland, Norwegen, Estland, Lettland, Belarus und Ukraine.",
+   "antwort": "Russland grenzt an Finnland, Norwegen, Estland, Lettland, Belarus und Ukraine.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Nenne mindestens 5 Nachbarländer von der Ukraine.",
+   "kern": [
+    {
+     "t": "Russland",
+     "w": [
+      "russla"
+     ]
+    },
+    {
+     "t": "Belarus",
+     "w": [
+      "belarus|weißrussland|weissrussland"
+     ]
+    },
+    {
+     "t": "Polen",
+     "w": [
+      "polen"
+     ]
+    },
+    {
+     "t": "Slowakei",
+     "w": [
+      "slowak"
+     ]
+    },
+    {
+     "t": "Ungarn",
+     "w": [
+      "ungarn"
+     ]
+    },
+    {
+     "t": "Rumänien",
+     "w": [
+      "rumäni"
+     ]
+    },
+    {
+     "t": "Moldau",
+     "w": [
+      "moldau|moldawien|moldova"
+     ]
+    }
+   ],
+   "mindest": 5,
+   "muster": "Die Ukraine grenzt an Russland, Belarus, Polen, Slowakei, Ungarn, Rumänien und Moldau.",
+   "antwort": "Die Ukraine grenzt an Russland, Belarus, Polen, Slowakei, Ungarn, Rumänien und Moldau.",
+   "stoff": 0,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "826",
+   "frage": "Tippe auf der Karte auf: Vereinigtes Königreich",
+   "antwort": "Vereinigtes Königreich",
+   "erklaerung": "Das Vereinigte Königreich liegt in Westeuropa – Hauptstadt London.",
+   "stoff": 1,
+   "thema": "Vereinigtes Königreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "826",
+   "frage": "Tippe auf das Land mit der Hauptstadt London.",
+   "antwort": "Vereinigtes Königreich",
+   "erklaerung": "London ist die Hauptstadt vom Vereinigten Königreich.",
+   "stoff": 1,
+   "thema": "Vereinigtes Königreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "826",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Irland",
+    "Belgien",
+    "Vereinigtes Königreich",
+    "Luxemburg"
+   ],
+   "antwort": "Vereinigtes Königreich",
+   "erklaerung": "Das ist das Vereinigte Königreich (Hauptstadt London).",
+   "stoff": 1,
+   "thema": "Vereinigtes Königreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "826",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Vereinigtes Königreich",
+    "Großbritannien",
+    "Grossbritannien",
+    "UK",
+    "England"
+   ],
+   "erklaerung": "Das ist das Vereinigte Königreich (Hauptstadt London).",
+   "stoff": 1,
+   "thema": "Vereinigtes Königreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "826",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Brüssel",
+    "Paris",
+    "London",
+    "Dublin"
+   ],
+   "antwort": "London",
+   "erklaerung": "Markiert ist das Vereinigte Königreich – Hauptstadt London.",
+   "stoff": 1,
+   "thema": "Vereinigtes Königreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "826",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "London"
+   ],
+   "erklaerung": "Markiert ist das Vereinigte Königreich – Hauptstadt London.",
+   "stoff": 1,
+   "thema": "Vereinigtes Königreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt vom Vereinigten Königreich?",
+   "antwort": [
+    "London"
+   ],
+   "erklaerung": "Die Hauptstadt vom Vereinigten Königreich ist London.",
+   "stoff": 1,
+   "thema": "Vereinigtes Königreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt vom Vereinigten Königreich?",
+   "optionen": [
+    "Amsterdam",
+    "London",
+    "Dublin",
+    "Paris"
+   ],
+   "antwort": "London",
+   "erklaerung": "Die Hauptstadt vom Vereinigten Königreich ist London.",
+   "stoff": 1,
+   "thema": "Vereinigtes Königreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt London?",
+   "optionen": [
+    "Vereinigtes Königreich",
+    "Irland",
+    "Belgien",
+    "Niederlande"
+   ],
+   "antwort": "Vereinigtes Königreich",
+   "erklaerung": "London ist die Hauptstadt vom Vereinigten Königreich.",
+   "stoff": 1,
+   "thema": "Vereinigtes Königreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "London ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Vereinigtes Königreich",
+    "Großbritannien",
+    "Grossbritannien",
+    "UK",
+    "England"
+   ],
+   "erklaerung": "London ist die Hauptstadt vom Vereinigten Königreich.",
+   "stoff": 1,
+   "thema": "Vereinigtes Königreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? London ist die Hauptstadt vom Vereinigten Königreich.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: London ist die Hauptstadt vom Vereinigten Königreich.",
+   "stoff": 1,
+   "thema": "Vereinigtes Königreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Amsterdam ist die Hauptstadt vom Vereinigten Königreich.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt vom Vereinigten Königreich ist London.",
+   "stoff": 1,
+   "thema": "Vereinigtes Königreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Brüssel ist die Hauptstadt vom Vereinigten Königreich.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt vom Vereinigten Königreich ist London.",
+   "stoff": 1,
+   "thema": "Vereinigtes Königreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört das Vereinigte Königreich?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Westeuropa",
+   "erklaerung": "Das Vereinigte Königreich gehört zu Westeuropa.",
+   "stoff": 1,
+   "thema": "Vereinigtes Königreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Das Vereinigte Königreich gehört zu Mitteleuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Das Vereinigte Königreich gehört zu Westeuropa.",
+   "stoff": 1,
+   "thema": "Vereinigtes Königreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an das Vereinigte Königreich?",
+   "optionen": [
+    "Frankreich",
+    "Irland",
+    "Belgien",
+    "Luxemburg"
+   ],
+   "antwort": "Irland",
+   "erklaerung": "Irland ist ein Nachbarland vom Vereinigten Königreich. Alle Nachbarn: Irland.",
+   "stoff": 1,
+   "thema": "Vereinigtes Königreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "372",
+   "frage": "Tippe auf der Karte auf: Irland",
+   "antwort": "Irland",
+   "erklaerung": "Irland liegt in Westeuropa – Hauptstadt Dublin.",
+   "stoff": 1,
+   "thema": "Irland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "372",
+   "frage": "Tippe auf das Land mit der Hauptstadt Dublin.",
+   "antwort": "Irland",
+   "erklaerung": "Dublin ist die Hauptstadt von Irland.",
+   "stoff": 1,
+   "thema": "Irland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "372",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Belgien",
+    "Vereinigtes Königreich",
+    "Niederlande",
+    "Irland"
+   ],
+   "antwort": "Irland",
+   "erklaerung": "Das ist Irland (Hauptstadt Dublin).",
+   "stoff": 1,
+   "thema": "Irland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "372",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Irland"
+   ],
+   "erklaerung": "Das ist Irland (Hauptstadt Dublin).",
+   "stoff": 1,
+   "thema": "Irland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "372",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "London",
+    "Paris",
+    "Dublin",
+    "Amsterdam"
+   ],
+   "antwort": "Dublin",
+   "erklaerung": "Markiert ist Irland – Hauptstadt Dublin.",
+   "stoff": 1,
+   "thema": "Irland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "372",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Dublin"
+   ],
+   "erklaerung": "Markiert ist Irland – Hauptstadt Dublin.",
+   "stoff": 1,
+   "thema": "Irland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Irland?",
+   "antwort": [
+    "Dublin"
+   ],
+   "erklaerung": "Die Hauptstadt von Irland ist Dublin.",
+   "stoff": 1,
+   "thema": "Irland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Irland?",
+   "optionen": [
+    "London",
+    "Luxemburg",
+    "Dublin",
+    "Paris"
+   ],
+   "antwort": "Dublin",
+   "erklaerung": "Die Hauptstadt von Irland ist Dublin.",
+   "stoff": 1,
+   "thema": "Irland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Dublin?",
+   "optionen": [
+    "Niederlande",
+    "Frankreich",
+    "Irland",
+    "Luxemburg"
+   ],
+   "antwort": "Irland",
+   "erklaerung": "Dublin ist die Hauptstadt von Irland.",
+   "stoff": 1,
+   "thema": "Irland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Dublin ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Irland"
+   ],
+   "erklaerung": "Dublin ist die Hauptstadt von Irland.",
+   "stoff": 1,
+   "thema": "Irland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Dublin ist die Hauptstadt von Irland.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Dublin ist die Hauptstadt von Irland.",
+   "stoff": 1,
+   "thema": "Irland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Luxemburg ist die Hauptstadt von Irland.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Irland ist Dublin.",
+   "stoff": 1,
+   "thema": "Irland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Brüssel ist die Hauptstadt von Irland.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Irland ist Dublin.",
+   "stoff": 1,
+   "thema": "Irland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört Irland?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Westeuropa",
+   "erklaerung": "Irland gehört zu Westeuropa.",
+   "stoff": 1,
+   "thema": "Irland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Irland gehört zu Osteuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Irland gehört zu Westeuropa.",
+   "stoff": 1,
+   "thema": "Irland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Irland?",
+   "optionen": [
+    "Niederlande",
+    "Frankreich",
+    "Vereinigtes Königreich",
+    "Luxemburg"
+   ],
+   "antwort": "Vereinigtes Königreich",
+   "erklaerung": "Das Vereinigte Königreich ist ein Nachbarland von Irland. Alle Nachbarn: Vereinigtes Königreich.",
+   "stoff": 1,
+   "thema": "Irland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "250",
+   "frage": "Tippe auf der Karte auf: Frankreich",
+   "antwort": "Frankreich",
+   "erklaerung": "Frankreich liegt in Westeuropa – Hauptstadt Paris.",
+   "stoff": 1,
+   "thema": "Frankreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "250",
+   "frage": "Tippe auf das Land mit der Hauptstadt Paris.",
+   "antwort": "Frankreich",
+   "erklaerung": "Paris ist die Hauptstadt von Frankreich.",
+   "stoff": 1,
+   "thema": "Frankreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "250",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Frankreich",
+    "Belgien",
+    "Niederlande",
+    "Vereinigtes Königreich"
+   ],
+   "antwort": "Frankreich",
+   "erklaerung": "Das ist Frankreich (Hauptstadt Paris).",
+   "stoff": 1,
+   "thema": "Frankreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "250",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Frankreich"
+   ],
+   "erklaerung": "Das ist Frankreich (Hauptstadt Paris).",
+   "stoff": 1,
+   "thema": "Frankreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "250",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "London",
+    "Paris",
+    "Luxemburg",
+    "Amsterdam"
+   ],
+   "antwort": "Paris",
+   "erklaerung": "Markiert ist Frankreich – Hauptstadt Paris.",
+   "stoff": 1,
+   "thema": "Frankreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "250",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Paris"
+   ],
+   "erklaerung": "Markiert ist Frankreich – Hauptstadt Paris.",
+   "stoff": 1,
+   "thema": "Frankreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Frankreich?",
+   "antwort": [
+    "Paris"
+   ],
+   "erklaerung": "Die Hauptstadt von Frankreich ist Paris.",
+   "stoff": 1,
+   "thema": "Frankreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Frankreich?",
+   "optionen": [
+    "Paris",
+    "Brüssel",
+    "Dublin",
+    "Luxemburg"
+   ],
+   "antwort": "Paris",
+   "erklaerung": "Die Hauptstadt von Frankreich ist Paris.",
+   "stoff": 1,
+   "thema": "Frankreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Paris?",
+   "optionen": [
+    "Belgien",
+    "Frankreich",
+    "Niederlande",
+    "Irland"
+   ],
+   "antwort": "Frankreich",
+   "erklaerung": "Paris ist die Hauptstadt von Frankreich.",
+   "stoff": 1,
+   "thema": "Frankreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Paris ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Frankreich"
+   ],
+   "erklaerung": "Paris ist die Hauptstadt von Frankreich.",
+   "stoff": 1,
+   "thema": "Frankreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Paris ist die Hauptstadt von Frankreich.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Paris ist die Hauptstadt von Frankreich.",
+   "stoff": 1,
+   "thema": "Frankreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Dublin ist die Hauptstadt von Frankreich.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Frankreich ist Paris.",
+   "stoff": 1,
+   "thema": "Frankreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? London ist die Hauptstadt von Frankreich.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Frankreich ist Paris.",
+   "stoff": 1,
+   "thema": "Frankreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört Frankreich?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Westeuropa",
+   "erklaerung": "Frankreich gehört zu Westeuropa.",
+   "stoff": 1,
+   "thema": "Frankreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Frankreich gehört zu Mitteleuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Frankreich gehört zu Westeuropa.",
+   "stoff": 1,
+   "thema": "Frankreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Frankreich?",
+   "optionen": [
+    "Dänemark",
+    "Österreich",
+    "Belgien",
+    "Vereinigtes Königreich"
+   ],
+   "antwort": "Belgien",
+   "erklaerung": "Belgien ist ein Nachbarland von Frankreich. Alle Nachbarn: Belgien, Luxemburg, Deutschland, Schweiz, Italien, Spanien.",
+   "stoff": 1,
+   "thema": "Frankreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Frankreich?",
+   "optionen": [
+    "Polen",
+    "Luxemburg",
+    "Irland",
+    "Vereinigtes Königreich"
+   ],
+   "antwort": "Luxemburg",
+   "erklaerung": "Luxemburg ist ein Nachbarland von Frankreich. Alle Nachbarn: Belgien, Luxemburg, Deutschland, Schweiz, Italien, Spanien.",
+   "stoff": 1,
+   "thema": "Frankreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Frankreich?",
+   "optionen": [
+    "Deutschland",
+    "Polen",
+    "Liechtenstein",
+    "Vereinigtes Königreich"
+   ],
+   "antwort": "Deutschland",
+   "erklaerung": "Deutschland ist ein Nachbarland von Frankreich. Alle Nachbarn: Belgien, Luxemburg, Deutschland, Schweiz, Italien, Spanien.",
+   "stoff": 1,
+   "thema": "Frankreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Frankreich?",
+   "optionen": [
+    "Tschechien",
+    "Niederlande",
+    "Schweiz",
+    "Österreich"
+   ],
+   "antwort": "Schweiz",
+   "erklaerung": "Die Schweiz ist ein Nachbarland von Frankreich. Alle Nachbarn: Belgien, Luxemburg, Deutschland, Schweiz, Italien, Spanien.",
+   "stoff": 1,
+   "thema": "Frankreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches Land grenzt NICHT an Frankreich?",
+   "optionen": [
+    "Schweiz",
+    "Belgien",
+    "Spanien",
+    "Vereinigtes Königreich"
+   ],
+   "antwort": "Vereinigtes Königreich",
+   "erklaerung": "Das Vereinigte Königreich ist kein Nachbar von Frankreich. Die Nachbarn sind: Belgien, Luxemburg, Deutschland, Schweiz, Italien, Spanien.",
+   "stoff": 1,
+   "thema": "Frankreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "056",
+   "frage": "Tippe auf der Karte auf: Belgien",
+   "antwort": "Belgien",
+   "erklaerung": "Belgien liegt in Westeuropa – Hauptstadt Brüssel.",
+   "stoff": 1,
+   "thema": "Belgien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "056",
+   "frage": "Tippe auf das Land mit der Hauptstadt Brüssel.",
+   "antwort": "Belgien",
+   "erklaerung": "Brüssel ist die Hauptstadt von Belgien.",
+   "stoff": 1,
+   "thema": "Belgien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "056",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Vereinigtes Königreich",
+    "Luxemburg",
+    "Belgien",
+    "Frankreich"
+   ],
+   "antwort": "Belgien",
+   "erklaerung": "Das ist Belgien (Hauptstadt Brüssel).",
+   "stoff": 1,
+   "thema": "Belgien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "056",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Belgien"
+   ],
+   "erklaerung": "Das ist Belgien (Hauptstadt Brüssel).",
+   "stoff": 1,
+   "thema": "Belgien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "056",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Luxemburg",
+    "Dublin",
+    "Brüssel",
+    "Paris"
+   ],
+   "antwort": "Brüssel",
+   "erklaerung": "Markiert ist Belgien – Hauptstadt Brüssel.",
+   "stoff": 1,
+   "thema": "Belgien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "056",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Brüssel",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "erklaerung": "Markiert ist Belgien – Hauptstadt Brüssel.",
+   "stoff": 1,
+   "thema": "Belgien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Belgien?",
+   "antwort": [
+    "Brüssel",
+    "Bruxelles",
+    "Brussel"
+   ],
+   "erklaerung": "Die Hauptstadt von Belgien ist Brüssel.",
+   "stoff": 1,
+   "thema": "Belgien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Belgien?",
+   "optionen": [
+    "London",
+    "Paris",
+    "Brüssel",
+    "Amsterdam"
+   ],
+   "antwort": "Brüssel",
+   "erklaerung": "Die Hauptstadt von Belgien ist Brüssel.",
+   "stoff": 1,
+   "thema": "Belgien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Brüssel?",
+   "optionen": [
+    "Luxemburg",
+    "Irland",
+    "Frankreich",
+    "Belgien"
+   ],
+   "antwort": "Belgien",
+   "erklaerung": "Brüssel ist die Hauptstadt von Belgien.",
+   "stoff": 1,
+   "thema": "Belgien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Brüssel ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Belgien"
+   ],
+   "erklaerung": "Brüssel ist die Hauptstadt von Belgien.",
+   "stoff": 1,
+   "thema": "Belgien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Brüssel ist die Hauptstadt von Belgien.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Brüssel ist die Hauptstadt von Belgien.",
+   "stoff": 1,
+   "thema": "Belgien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Paris ist die Hauptstadt von Belgien.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Belgien ist Brüssel.",
+   "stoff": 1,
+   "thema": "Belgien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Luxemburg ist die Hauptstadt von Belgien.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Belgien ist Brüssel.",
+   "stoff": 1,
+   "thema": "Belgien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört Belgien?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Westeuropa",
+   "erklaerung": "Belgien gehört zu Westeuropa.",
+   "stoff": 1,
+   "thema": "Belgien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Belgien gehört zu Osteuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Belgien gehört zu Westeuropa.",
+   "stoff": 1,
+   "thema": "Belgien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Belgien?",
+   "optionen": [
+    "Spanien",
+    "Österreich",
+    "Frankreich",
+    "Tschechien"
+   ],
+   "antwort": "Frankreich",
+   "erklaerung": "Frankreich ist ein Nachbarland von Belgien. Alle Nachbarn: Frankreich, Luxemburg, Deutschland, Niederlande.",
+   "stoff": 1,
+   "thema": "Belgien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Belgien?",
+   "optionen": [
+    "Vereinigtes Königreich",
+    "Schweiz",
+    "Luxemburg",
+    "Dänemark"
+   ],
+   "antwort": "Luxemburg",
+   "erklaerung": "Luxemburg ist ein Nachbarland von Belgien. Alle Nachbarn: Frankreich, Luxemburg, Deutschland, Niederlande.",
+   "stoff": 1,
+   "thema": "Belgien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Belgien?",
+   "optionen": [
+    "Dänemark",
+    "Schweiz",
+    "Deutschland",
+    "Spanien"
+   ],
+   "antwort": "Deutschland",
+   "erklaerung": "Deutschland ist ein Nachbarland von Belgien. Alle Nachbarn: Frankreich, Luxemburg, Deutschland, Niederlande.",
+   "stoff": 1,
+   "thema": "Belgien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Belgien?",
+   "optionen": [
+    "Spanien",
+    "Tschechien",
+    "Polen",
+    "Niederlande"
+   ],
+   "antwort": "Niederlande",
+   "erklaerung": "Die Niederlande sind ein Nachbarland von Belgien. Alle Nachbarn: Frankreich, Luxemburg, Deutschland, Niederlande.",
+   "stoff": 1,
+   "thema": "Belgien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches Land grenzt NICHT an Belgien?",
+   "optionen": [
+    "Frankreich",
+    "Luxemburg",
+    "Dänemark",
+    "Deutschland"
+   ],
+   "antwort": "Dänemark",
+   "erklaerung": "Dänemark ist kein Nachbar von Belgien. Die Nachbarn sind: Frankreich, Luxemburg, Deutschland, Niederlande.",
+   "stoff": 1,
+   "thema": "Belgien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "528",
+   "frage": "Tippe auf der Karte auf: Niederlande",
+   "antwort": "Niederlande",
+   "erklaerung": "Die Niederlande liegen in Westeuropa – Hauptstadt Amsterdam.",
+   "stoff": 1,
+   "thema": "Niederlande · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "528",
+   "frage": "Tippe auf das Land mit der Hauptstadt Amsterdam.",
+   "antwort": "Niederlande",
+   "erklaerung": "Amsterdam ist die Hauptstadt von den Niederlanden.",
+   "stoff": 1,
+   "thema": "Niederlande · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "528",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Irland",
+    "Niederlande",
+    "Frankreich",
+    "Vereinigtes Königreich"
+   ],
+   "antwort": "Niederlande",
+   "erklaerung": "Das sind die Niederlande (Hauptstadt Amsterdam).",
+   "stoff": 1,
+   "thema": "Niederlande · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "528",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Niederlande",
+    "Holland"
+   ],
+   "erklaerung": "Das sind die Niederlande (Hauptstadt Amsterdam).",
+   "stoff": 1,
+   "thema": "Niederlande · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "528",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Dublin",
+    "Amsterdam",
+    "London",
+    "Brüssel"
+   ],
+   "antwort": "Amsterdam",
+   "erklaerung": "Markiert sind die Niederlande – Hauptstadt Amsterdam.",
+   "stoff": 1,
+   "thema": "Niederlande · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "528",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Amsterdam"
+   ],
+   "erklaerung": "Markiert sind die Niederlande – Hauptstadt Amsterdam.",
+   "stoff": 1,
+   "thema": "Niederlande · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von den Niederlanden?",
+   "antwort": [
+    "Amsterdam"
+   ],
+   "erklaerung": "Die Hauptstadt von den Niederlanden ist Amsterdam.",
+   "stoff": 1,
+   "thema": "Niederlande · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von den Niederlanden?",
+   "optionen": [
+    "Luxemburg",
+    "Paris",
+    "Brüssel",
+    "Amsterdam"
+   ],
+   "antwort": "Amsterdam",
+   "erklaerung": "Die Hauptstadt von den Niederlanden ist Amsterdam.",
+   "stoff": 1,
+   "thema": "Niederlande · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Amsterdam?",
+   "optionen": [
+    "Irland",
+    "Vereinigtes Königreich",
+    "Niederlande",
+    "Frankreich"
+   ],
+   "antwort": "Niederlande",
+   "erklaerung": "Amsterdam ist die Hauptstadt von den Niederlanden.",
+   "stoff": 1,
+   "thema": "Niederlande · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Amsterdam ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Niederlande",
+    "Holland"
+   ],
+   "erklaerung": "Amsterdam ist die Hauptstadt von den Niederlanden.",
+   "stoff": 1,
+   "thema": "Niederlande · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Amsterdam ist die Hauptstadt von den Niederlanden.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Amsterdam ist die Hauptstadt von den Niederlanden.",
+   "stoff": 1,
+   "thema": "Niederlande · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Luxemburg ist die Hauptstadt von den Niederlanden.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von den Niederlanden ist Amsterdam.",
+   "stoff": 1,
+   "thema": "Niederlande · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Brüssel ist die Hauptstadt von den Niederlanden.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von den Niederlanden ist Amsterdam.",
+   "stoff": 1,
+   "thema": "Niederlande · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehören die Niederlande?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Westeuropa",
+   "erklaerung": "Die Niederlande gehören zu Westeuropa.",
+   "stoff": 1,
+   "thema": "Niederlande · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Die Niederlande gehören zu Osteuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Niederlande gehören zu Westeuropa.",
+   "stoff": 1,
+   "thema": "Niederlande · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an die Niederlande?",
+   "optionen": [
+    "Belgien",
+    "Luxemburg",
+    "Vereinigtes Königreich",
+    "Dänemark"
+   ],
+   "antwort": "Belgien",
+   "erklaerung": "Belgien ist ein Nachbarland von den Niederlanden. Alle Nachbarn: Belgien, Deutschland.",
+   "stoff": 1,
+   "thema": "Niederlande · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an die Niederlande?",
+   "optionen": [
+    "Deutschland",
+    "Schweiz",
+    "Tschechien",
+    "Luxemburg"
+   ],
+   "antwort": "Deutschland",
+   "erklaerung": "Deutschland ist ein Nachbarland von den Niederlanden. Alle Nachbarn: Belgien, Deutschland.",
+   "stoff": 1,
+   "thema": "Niederlande · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "442",
+   "frage": "Tippe auf der Karte auf: Luxemburg",
+   "antwort": "Luxemburg",
+   "erklaerung": "Luxemburg liegt in Westeuropa – Hauptstadt Luxemburg.",
+   "stoff": 1,
+   "thema": "Luxemburg · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "442",
+   "frage": "Tippe auf das Land mit der Hauptstadt Luxemburg.",
+   "antwort": "Luxemburg",
+   "erklaerung": "Luxemburg ist die Hauptstadt von Luxemburg.",
+   "stoff": 1,
+   "thema": "Luxemburg · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "442",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Frankreich",
+    "Luxemburg",
+    "Belgien",
+    "Niederlande"
+   ],
+   "antwort": "Luxemburg",
+   "erklaerung": "Das ist Luxemburg (Hauptstadt Luxemburg).",
+   "stoff": 1,
+   "thema": "Luxemburg · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "442",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Luxemburg"
+   ],
+   "erklaerung": "Das ist Luxemburg (Hauptstadt Luxemburg).",
+   "stoff": 1,
+   "thema": "Luxemburg · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "442",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Brüssel",
+    "Luxemburg",
+    "London",
+    "Dublin"
+   ],
+   "antwort": "Luxemburg",
+   "erklaerung": "Markiert ist Luxemburg – Hauptstadt Luxemburg.",
+   "stoff": 1,
+   "thema": "Luxemburg · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "442",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Luxemburg"
+   ],
+   "erklaerung": "Markiert ist Luxemburg – Hauptstadt Luxemburg.",
+   "stoff": 1,
+   "thema": "Luxemburg · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Luxemburg?",
+   "antwort": [
+    "Luxemburg"
+   ],
+   "erklaerung": "Die Hauptstadt von Luxemburg ist Luxemburg.",
+   "stoff": 1,
+   "thema": "Luxemburg · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Luxemburg?",
+   "optionen": [
+    "Amsterdam",
+    "Brüssel",
+    "Luxemburg",
+    "Paris"
+   ],
+   "antwort": "Luxemburg",
+   "erklaerung": "Die Hauptstadt von Luxemburg ist Luxemburg.",
+   "stoff": 1,
+   "thema": "Luxemburg · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Luxemburg?",
+   "optionen": [
+    "Irland",
+    "Vereinigtes Königreich",
+    "Belgien",
+    "Luxemburg"
+   ],
+   "antwort": "Luxemburg",
+   "erklaerung": "Luxemburg ist die Hauptstadt von Luxemburg.",
+   "stoff": 1,
+   "thema": "Luxemburg · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Luxemburg ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Luxemburg"
+   ],
+   "erklaerung": "Luxemburg ist die Hauptstadt von Luxemburg.",
+   "stoff": 1,
+   "thema": "Luxemburg · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Luxemburg ist die Hauptstadt von Luxemburg.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Luxemburg ist die Hauptstadt von Luxemburg.",
+   "stoff": 1,
+   "thema": "Luxemburg · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Amsterdam ist die Hauptstadt von Luxemburg.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Luxemburg ist Luxemburg.",
+   "stoff": 1,
+   "thema": "Luxemburg · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört Luxemburg?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Westeuropa",
+   "erklaerung": "Luxemburg gehört zu Westeuropa.",
+   "stoff": 1,
+   "thema": "Luxemburg · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Luxemburg gehört zu Osteuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Luxemburg gehört zu Westeuropa.",
+   "stoff": 1,
+   "thema": "Luxemburg · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Luxemburg?",
+   "optionen": [
+    "Österreich",
+    "Niederlande",
+    "Belgien",
+    "Schweiz"
+   ],
+   "antwort": "Belgien",
+   "erklaerung": "Belgien ist ein Nachbarland von Luxemburg. Alle Nachbarn: Belgien, Deutschland, Frankreich.",
+   "stoff": 1,
+   "thema": "Luxemburg · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Luxemburg?",
+   "optionen": [
+    "Dänemark",
+    "Spanien",
+    "Deutschland",
+    "Niederlande"
+   ],
+   "antwort": "Deutschland",
+   "erklaerung": "Deutschland ist ein Nachbarland von Luxemburg. Alle Nachbarn: Belgien, Deutschland, Frankreich.",
+   "stoff": 1,
+   "thema": "Luxemburg · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Luxemburg?",
+   "optionen": [
+    "Spanien",
+    "Schweiz",
+    "Frankreich",
+    "Dänemark"
+   ],
+   "antwort": "Frankreich",
+   "erklaerung": "Frankreich ist ein Nachbarland von Luxemburg. Alle Nachbarn: Belgien, Deutschland, Frankreich.",
+   "stoff": 1,
+   "thema": "Luxemburg · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches Land grenzt NICHT an Luxemburg?",
+   "optionen": [
+    "Frankreich",
+    "Deutschland",
+    "Belgien",
+    "Spanien"
+   ],
+   "antwort": "Spanien",
+   "erklaerung": "Spanien ist kein Nachbar von Luxemburg. Die Nachbarn sind: Belgien, Deutschland, Frankreich.",
+   "stoff": 1,
+   "thema": "Luxemburg · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Westeuropa?",
+   "optionen": [
+    "Vereinigtes Königreich",
+    "Finnland",
+    "Niederlande",
+    "Frankreich"
+   ],
+   "antwort": "Finnland",
+   "erklaerung": "Finnland gehört zu Nordeuropa. Vereinigtes Königreich, Frankreich, Niederlande gehören zu Westeuropa.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Westeuropa?",
+   "optionen": [
+    "Schweden",
+    "Niederlande",
+    "Vereinigtes Königreich",
+    "Luxemburg"
+   ],
+   "antwort": "Schweden",
+   "erklaerung": "Schweden gehört zu Nordeuropa. Vereinigtes Königreich, Niederlande, Luxemburg gehören zu Westeuropa.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Westeuropa?",
+   "optionen": [
+    "Niederlande",
+    "Frankreich",
+    "Luxemburg",
+    "Norwegen"
+   ],
+   "antwort": "Norwegen",
+   "erklaerung": "Norwegen gehört zu Nordeuropa. Frankreich, Niederlande, Luxemburg gehören zu Westeuropa.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Westeuropa?",
+   "optionen": [
+    "Russland",
+    "Niederlande",
+    "Luxemburg",
+    "Belgien"
+   ],
+   "antwort": "Russland",
+   "erklaerung": "Russland gehört zu Osteuropa. Belgien, Niederlande, Luxemburg gehören zu Westeuropa.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Westeuropa?",
+   "optionen": [
+    "Luxemburg",
+    "Frankreich",
+    "Irland",
+    "Dänemark"
+   ],
+   "antwort": "Dänemark",
+   "erklaerung": "Dänemark gehört zu Nordeuropa. Irland, Frankreich, Luxemburg gehören zu Westeuropa.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Westeuropa?",
+   "optionen": [
+    "Niederlande",
+    "Polen",
+    "Luxemburg",
+    "Irland"
+   ],
+   "antwort": "Polen",
+   "erklaerung": "Polen gehört zu Mitteleuropa. Irland, Niederlande, Luxemburg gehören zu Westeuropa.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Westeuropa?",
+   "optionen": [
+    "Liechtenstein",
+    "Belgien",
+    "Frankreich",
+    "Luxemburg"
+   ],
+   "antwort": "Liechtenstein",
+   "erklaerung": "Liechtenstein gehört zu Mitteleuropa. Frankreich, Belgien, Luxemburg gehören zu Westeuropa.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Westeuropa?",
+   "optionen": [
+    "Frankreich",
+    "Niederlande",
+    "Deutschland",
+    "Irland"
+   ],
+   "antwort": "Deutschland",
+   "erklaerung": "Deutschland gehört zu Mitteleuropa. Irland, Frankreich, Niederlande gehören zu Westeuropa.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Welches dieser Länder liegt in Westeuropa?",
+   "optionen": [
+    "Vereinigtes Königreich",
+    "Österreich",
+    "Belarus",
+    "Deutschland"
+   ],
+   "antwort": "Vereinigtes Königreich",
+   "erklaerung": "Das Vereinigte Königreich gehört zu Westeuropa. Österreich: Mitteleuropa. Belarus: Osteuropa. Deutschland: Mitteleuropa.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Welches dieser Länder liegt in Westeuropa?",
+   "optionen": [
+    "Niederlande",
+    "Liechtenstein",
+    "Russland",
+    "Slowakei"
+   ],
+   "antwort": "Niederlande",
+   "erklaerung": "Die Niederlande gehören zu Westeuropa. Liechtenstein: Mitteleuropa. Russland: Osteuropa. Slowakei: Mitteleuropa.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Welches dieser Länder liegt in Westeuropa?",
+   "optionen": [
+    "Deutschland",
+    "Luxemburg",
+    "Österreich",
+    "Dänemark"
+   ],
+   "antwort": "Luxemburg",
+   "erklaerung": "Luxemburg gehört zu Westeuropa. Deutschland: Mitteleuropa. Österreich: Mitteleuropa. Dänemark: Nordeuropa.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Welches dieser Länder liegt in Westeuropa?",
+   "optionen": [
+    "Österreich",
+    "Slowakei",
+    "Irland",
+    "Tschechien"
+   ],
+   "antwort": "Irland",
+   "erklaerung": "Irland gehört zu Westeuropa. Österreich: Mitteleuropa. Slowakei: Mitteleuropa. Tschechien: Mitteleuropa.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Welches dieser Länder liegt in Westeuropa?",
+   "optionen": [
+    "Ungarn",
+    "Schweiz",
+    "Tschechien",
+    "Belgien"
+   ],
+   "antwort": "Belgien",
+   "erklaerung": "Belgien gehört zu Westeuropa. Ungarn: Mitteleuropa. Schweiz: Mitteleuropa. Tschechien: Mitteleuropa.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche dieser Hauptstädte liegt in Westeuropa?",
+   "optionen": [
+    "Kopenhagen",
+    "Moskau",
+    "Reykjavík",
+    "Paris"
+   ],
+   "antwort": "Paris",
+   "erklaerung": "Paris ist die Hauptstadt von Frankreich (Westeuropa).",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche dieser Hauptstädte liegt in Westeuropa?",
+   "optionen": [
+    "Berlin",
+    "Dublin",
+    "Stockholm",
+    "Reykjavík"
+   ],
+   "antwort": "Dublin",
+   "erklaerung": "Dublin ist die Hauptstadt von Irland (Westeuropa).",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche dieser Hauptstädte liegt in Westeuropa?",
+   "optionen": [
+    "Oslo",
+    "Brüssel",
+    "Helsinki",
+    "Reykjavík"
+   ],
+   "antwort": "Brüssel",
+   "erklaerung": "Brüssel ist die Hauptstadt von Belgien (Westeuropa).",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche dieser Hauptstädte liegt in Westeuropa?",
+   "optionen": [
+    "Amsterdam",
+    "Kiew",
+    "Helsinki",
+    "Prag"
+   ],
+   "antwort": "Amsterdam",
+   "erklaerung": "Amsterdam ist die Hauptstadt von den Niederlanden (Westeuropa).",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche dieser Hauptstädte liegt in Westeuropa?",
+   "optionen": [
+    "Reykjavík",
+    "London",
+    "Helsinki",
+    "Wien"
+   ],
+   "antwort": "London",
+   "erklaerung": "London ist die Hauptstadt vom Vereinigten Königreich (Westeuropa).",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Nenne die Länder von Westeuropa.",
+   "kern": [
+    {
+     "t": "Vereinigtes Königreich",
+     "w": [
+      "königreich|koenigreich|großbritannien|grossbritannien|england|uk\\b"
+     ]
+    },
+    {
+     "t": "Irland",
+     "w": [
+      "irland"
+     ]
+    },
+    {
+     "t": "Frankreich",
+     "w": [
+      "frankr"
+     ]
+    },
+    {
+     "t": "Belgien",
+     "w": [
+      "belgie"
+     ]
+    },
+    {
+     "t": "Niederlande",
+     "w": [
+      "niederlande|holland"
+     ]
+    },
+    {
+     "t": "Luxemburg",
+     "w": [
+      "luxemb"
+     ]
+    }
+   ],
+   "mindest": 4,
+   "muster": "Vereinigtes Königreich, Irland, Frankreich, Belgien, Niederlande und Luxemburg.",
+   "antwort": "Vereinigtes Königreich, Irland, Frankreich, Belgien, Niederlande und Luxemburg.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Nenne die Hauptstädte der Länder von Westeuropa.",
+   "kern": [
+    {
+     "t": "London (Vereinigtes Königreich)",
+     "w": [
+      "london"
+     ]
+    },
+    {
+     "t": "Dublin (Irland)",
+     "w": [
+      "dublin"
+     ]
+    },
+    {
+     "t": "Paris (Frankreich)",
+     "w": [
+      "paris"
+     ]
+    },
+    {
+     "t": "Brüssel (Belgien)",
+     "w": [
+      "brüssel|bruxelles|brussel"
+     ]
+    },
+    {
+     "t": "Amsterdam (Niederlande)",
+     "w": [
+      "amsterdam"
+     ]
+    },
+    {
+     "t": "Luxemburg (Luxemburg)",
+     "w": [
+      "luxemburg"
+     ]
+    }
+   ],
+   "mindest": 4,
+   "muster": "Vereinigtes Königreich: London, Irland: Dublin, Frankreich: Paris, Belgien: Brüssel, Niederlande: Amsterdam, Luxemburg: Luxemburg.",
+   "antwort": "Vereinigtes Königreich: London, Irland: Dublin, Frankreich: Paris, Belgien: Brüssel, Niederlande: Amsterdam, Luxemburg: Luxemburg.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Nenne mindestens 4 Nachbarländer von Frankreich.",
+   "kern": [
+    {
+     "t": "Belgien",
+     "w": [
+      "belgie"
+     ]
+    },
+    {
+     "t": "Luxemburg",
+     "w": [
+      "luxemb"
+     ]
+    },
+    {
+     "t": "Deutschland",
+     "w": [
+      "deutsc"
+     ]
+    },
+    {
+     "t": "Schweiz",
+     "w": [
+      "schweiz"
+     ]
+    },
+    {
+     "t": "Italien",
+     "w": [
+      "italie"
+     ]
+    },
+    {
+     "t": "Spanien",
+     "w": [
+      "spanie"
+     ]
+    }
+   ],
+   "mindest": 4,
+   "muster": "Frankreich grenzt an Belgien, Luxemburg, Deutschland, Schweiz, Italien und Spanien.",
+   "antwort": "Frankreich grenzt an Belgien, Luxemburg, Deutschland, Schweiz, Italien und Spanien.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Nenne mindestens 2 Nachbarländer von Belgien.",
+   "kern": [
+    {
+     "t": "Frankreich",
+     "w": [
+      "frankr"
+     ]
+    },
+    {
+     "t": "Luxemburg",
+     "w": [
+      "luxemb"
+     ]
+    },
+    {
+     "t": "Deutschland",
+     "w": [
+      "deutsc"
+     ]
+    },
+    {
+     "t": "Niederlande",
+     "w": [
+      "niederlande|holland"
+     ]
+    }
+   ],
+   "mindest": 2,
+   "muster": "Belgien grenzt an Frankreich, Luxemburg, Deutschland und Niederlande.",
+   "antwort": "Belgien grenzt an Frankreich, Luxemburg, Deutschland und Niederlande.",
+   "stoff": 1,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "276",
+   "frage": "Tippe auf der Karte auf: Deutschland",
+   "antwort": "Deutschland",
+   "erklaerung": "Deutschland liegt in Mitteleuropa – Hauptstadt Berlin.",
+   "stoff": 2,
+   "thema": "Deutschland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "276",
+   "frage": "Tippe auf das Land mit der Hauptstadt Berlin.",
+   "antwort": "Deutschland",
+   "erklaerung": "Berlin ist die Hauptstadt von Deutschland.",
+   "stoff": 2,
+   "thema": "Deutschland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "276",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Ungarn",
+    "Deutschland",
+    "Schweiz",
+    "Slowenien"
+   ],
+   "antwort": "Deutschland",
+   "erklaerung": "Das ist Deutschland (Hauptstadt Berlin).",
+   "stoff": 2,
+   "thema": "Deutschland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "276",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Deutschland"
+   ],
+   "erklaerung": "Das ist Deutschland (Hauptstadt Berlin).",
+   "stoff": 2,
+   "thema": "Deutschland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "276",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Vaduz",
+    "Wien",
+    "Budapest",
+    "Berlin"
+   ],
+   "antwort": "Berlin",
+   "erklaerung": "Markiert ist Deutschland – Hauptstadt Berlin.",
+   "stoff": 2,
+   "thema": "Deutschland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "276",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Berlin"
+   ],
+   "erklaerung": "Markiert ist Deutschland – Hauptstadt Berlin.",
+   "stoff": 2,
+   "thema": "Deutschland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Deutschland?",
+   "antwort": [
+    "Berlin"
+   ],
+   "erklaerung": "Die Hauptstadt von Deutschland ist Berlin.",
+   "stoff": 2,
+   "thema": "Deutschland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Deutschland?",
+   "optionen": [
+    "Berlin",
+    "Wien",
+    "Bern",
+    "Warschau"
+   ],
+   "antwort": "Berlin",
+   "erklaerung": "Die Hauptstadt von Deutschland ist Berlin.",
+   "stoff": 2,
+   "thema": "Deutschland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Berlin?",
+   "optionen": [
+    "Schweiz",
+    "Österreich",
+    "Deutschland",
+    "Liechtenstein"
+   ],
+   "antwort": "Deutschland",
+   "erklaerung": "Berlin ist die Hauptstadt von Deutschland.",
+   "stoff": 2,
+   "thema": "Deutschland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Berlin ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Deutschland"
+   ],
+   "erklaerung": "Berlin ist die Hauptstadt von Deutschland.",
+   "stoff": 2,
+   "thema": "Deutschland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Berlin ist die Hauptstadt von Deutschland.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Berlin ist die Hauptstadt von Deutschland.",
+   "stoff": 2,
+   "thema": "Deutschland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Budapest ist die Hauptstadt von Deutschland.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Deutschland ist Berlin.",
+   "stoff": 2,
+   "thema": "Deutschland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Ljubljana ist die Hauptstadt von Deutschland.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Deutschland ist Berlin.",
+   "stoff": 2,
+   "thema": "Deutschland · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört Deutschland?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Mitteleuropa",
+   "erklaerung": "Deutschland gehört zu Mitteleuropa.",
+   "stoff": 2,
+   "thema": "Deutschland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Deutschland gehört zu Westeuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Deutschland gehört zu Mitteleuropa.",
+   "stoff": 2,
+   "thema": "Deutschland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Deutschland?",
+   "optionen": [
+    "Litauen",
+    "Slowakei",
+    "Dänemark",
+    "Spanien"
+   ],
+   "antwort": "Dänemark",
+   "erklaerung": "Dänemark ist ein Nachbarland von Deutschland. Alle Nachbarn: Dänemark, Polen, Tschechien, Österreich, Schweiz, Frankreich, Luxemburg, Belgien, Niederlande.",
+   "stoff": 2,
+   "thema": "Deutschland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Deutschland?",
+   "optionen": [
+    "Belarus",
+    "Slowakei",
+    "Italien",
+    "Polen"
+   ],
+   "antwort": "Polen",
+   "erklaerung": "Polen ist ein Nachbarland von Deutschland. Alle Nachbarn: Dänemark, Polen, Tschechien, Österreich, Schweiz, Frankreich, Luxemburg, Belgien, Niederlande.",
+   "stoff": 2,
+   "thema": "Deutschland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Deutschland?",
+   "optionen": [
+    "Slowakei",
+    "Slowenien",
+    "Tschechien",
+    "Ukraine"
+   ],
+   "antwort": "Tschechien",
+   "erklaerung": "Tschechien ist ein Nachbarland von Deutschland. Alle Nachbarn: Dänemark, Polen, Tschechien, Österreich, Schweiz, Frankreich, Luxemburg, Belgien, Niederlande.",
+   "stoff": 2,
+   "thema": "Deutschland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Deutschland?",
+   "optionen": [
+    "Belarus",
+    "Litauen",
+    "Slowenien",
+    "Österreich"
+   ],
+   "antwort": "Österreich",
+   "erklaerung": "Österreich ist ein Nachbarland von Deutschland. Alle Nachbarn: Dänemark, Polen, Tschechien, Österreich, Schweiz, Frankreich, Luxemburg, Belgien, Niederlande.",
+   "stoff": 2,
+   "thema": "Deutschland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches Land grenzt NICHT an Deutschland?",
+   "optionen": [
+    "Tschechien",
+    "Frankreich",
+    "Ukraine",
+    "Dänemark"
+   ],
+   "antwort": "Ukraine",
+   "erklaerung": "Die Ukraine ist kein Nachbar von Deutschland. Die Nachbarn sind: Dänemark, Polen, Tschechien, Österreich, Schweiz, Frankreich, Luxemburg, Belgien, Niederlande.",
+   "stoff": 2,
+   "thema": "Deutschland · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "040",
+   "frage": "Tippe auf der Karte auf: Österreich",
+   "antwort": "Österreich",
+   "erklaerung": "Österreich liegt in Mitteleuropa – Hauptstadt Wien.",
+   "stoff": 2,
+   "thema": "Österreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "040",
+   "frage": "Tippe auf das Land mit der Hauptstadt Wien.",
+   "antwort": "Österreich",
+   "erklaerung": "Wien ist die Hauptstadt von Österreich.",
+   "stoff": 2,
+   "thema": "Österreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "040",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Ungarn",
+    "Polen",
+    "Deutschland",
+    "Österreich"
+   ],
+   "antwort": "Österreich",
+   "erklaerung": "Das ist Österreich (Hauptstadt Wien).",
+   "stoff": 2,
+   "thema": "Österreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "040",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Österreich"
+   ],
+   "erklaerung": "Das ist Österreich (Hauptstadt Wien).",
+   "stoff": 2,
+   "thema": "Österreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "040",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Wien",
+    "Berlin",
+    "Warschau",
+    "Ljubljana"
+   ],
+   "antwort": "Wien",
+   "erklaerung": "Markiert ist Österreich – Hauptstadt Wien.",
+   "stoff": 2,
+   "thema": "Österreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "040",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Wien"
+   ],
+   "erklaerung": "Markiert ist Österreich – Hauptstadt Wien.",
+   "stoff": 2,
+   "thema": "Österreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Österreich?",
+   "antwort": [
+    "Wien"
+   ],
+   "erklaerung": "Die Hauptstadt von Österreich ist Wien.",
+   "stoff": 2,
+   "thema": "Österreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Österreich?",
+   "optionen": [
+    "Bern",
+    "Bratislava",
+    "Wien",
+    "Ljubljana"
+   ],
+   "antwort": "Wien",
+   "erklaerung": "Die Hauptstadt von Österreich ist Wien.",
+   "stoff": 2,
+   "thema": "Österreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Wien?",
+   "optionen": [
+    "Liechtenstein",
+    "Tschechien",
+    "Deutschland",
+    "Österreich"
+   ],
+   "antwort": "Österreich",
+   "erklaerung": "Wien ist die Hauptstadt von Österreich.",
+   "stoff": 2,
+   "thema": "Österreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wien ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Österreich"
+   ],
+   "erklaerung": "Wien ist die Hauptstadt von Österreich.",
+   "stoff": 2,
+   "thema": "Österreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Wien ist die Hauptstadt von Österreich.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Wien ist die Hauptstadt von Österreich.",
+   "stoff": 2,
+   "thema": "Österreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Vaduz ist die Hauptstadt von Österreich.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Österreich ist Wien.",
+   "stoff": 2,
+   "thema": "Österreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Warschau ist die Hauptstadt von Österreich.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Österreich ist Wien.",
+   "stoff": 2,
+   "thema": "Österreich · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört Österreich?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Mitteleuropa",
+   "erklaerung": "Österreich gehört zu Mitteleuropa.",
+   "stoff": 2,
+   "thema": "Österreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Österreich gehört zu Westeuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Österreich gehört zu Mitteleuropa.",
+   "stoff": 2,
+   "thema": "Österreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Österreich?",
+   "optionen": [
+    "Deutschland",
+    "Polen",
+    "Dänemark",
+    "Kroatien"
+   ],
+   "antwort": "Deutschland",
+   "erklaerung": "Deutschland ist ein Nachbarland von Österreich. Alle Nachbarn: Deutschland, Tschechien, Slowakei, Ungarn, Slowenien, Italien, Schweiz, Liechtenstein.",
+   "stoff": 2,
+   "thema": "Österreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Österreich?",
+   "optionen": [
+    "Luxemburg",
+    "Kroatien",
+    "Tschechien",
+    "Serbien"
+   ],
+   "antwort": "Tschechien",
+   "erklaerung": "Tschechien ist ein Nachbarland von Österreich. Alle Nachbarn: Deutschland, Tschechien, Slowakei, Ungarn, Slowenien, Italien, Schweiz, Liechtenstein.",
+   "stoff": 2,
+   "thema": "Österreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Österreich?",
+   "optionen": [
+    "Kroatien",
+    "Ukraine",
+    "Belgien",
+    "Slowakei"
+   ],
+   "antwort": "Slowakei",
+   "erklaerung": "Die Slowakei ist ein Nachbarland von Österreich. Alle Nachbarn: Deutschland, Tschechien, Slowakei, Ungarn, Slowenien, Italien, Schweiz, Liechtenstein.",
+   "stoff": 2,
+   "thema": "Österreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Österreich?",
+   "optionen": [
+    "Ungarn",
+    "Luxemburg",
+    "Rumänien",
+    "Niederlande"
+   ],
+   "antwort": "Ungarn",
+   "erklaerung": "Ungarn ist ein Nachbarland von Österreich. Alle Nachbarn: Deutschland, Tschechien, Slowakei, Ungarn, Slowenien, Italien, Schweiz, Liechtenstein.",
+   "stoff": 2,
+   "thema": "Österreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches Land grenzt NICHT an Österreich?",
+   "optionen": [
+    "Slowakei",
+    "Ungarn",
+    "Niederlande",
+    "Schweiz"
+   ],
+   "antwort": "Niederlande",
+   "erklaerung": "Die Niederlande sind kein Nachbar von Österreich. Die Nachbarn sind: Deutschland, Tschechien, Slowakei, Ungarn, Slowenien, Italien, Schweiz, Liechtenstein.",
+   "stoff": 2,
+   "thema": "Österreich · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "756",
+   "frage": "Tippe auf der Karte auf: Schweiz",
+   "antwort": "Schweiz",
+   "erklaerung": "Die Schweiz liegt in Mitteleuropa – Hauptstadt Bern.",
+   "stoff": 2,
+   "thema": "Schweiz · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "756",
+   "frage": "Tippe auf das Land mit der Hauptstadt Bern.",
+   "antwort": "Schweiz",
+   "erklaerung": "Bern ist die Hauptstadt von der Schweiz.",
+   "stoff": 2,
+   "thema": "Schweiz · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "756",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Schweiz",
+    "Polen",
+    "Deutschland",
+    "Slowakei"
+   ],
+   "antwort": "Schweiz",
+   "erklaerung": "Das ist die Schweiz (Hauptstadt Bern).",
+   "stoff": 2,
+   "thema": "Schweiz · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "756",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Schweiz"
+   ],
+   "erklaerung": "Das ist die Schweiz (Hauptstadt Bern).",
+   "stoff": 2,
+   "thema": "Schweiz · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "756",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Warschau",
+    "Wien",
+    "Bern",
+    "Ljubljana"
+   ],
+   "antwort": "Bern",
+   "erklaerung": "Markiert ist die Schweiz – Hauptstadt Bern.",
+   "stoff": 2,
+   "thema": "Schweiz · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "756",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Bern"
+   ],
+   "erklaerung": "Markiert ist die Schweiz – Hauptstadt Bern.",
+   "stoff": 2,
+   "thema": "Schweiz · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von der Schweiz?",
+   "antwort": [
+    "Bern"
+   ],
+   "erklaerung": "Die Hauptstadt von der Schweiz ist Bern.",
+   "stoff": 2,
+   "thema": "Schweiz · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von der Schweiz?",
+   "optionen": [
+    "Vaduz",
+    "Ljubljana",
+    "Bern",
+    "Bratislava"
+   ],
+   "antwort": "Bern",
+   "erklaerung": "Die Hauptstadt von der Schweiz ist Bern.",
+   "stoff": 2,
+   "thema": "Schweiz · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Bern?",
+   "optionen": [
+    "Slowenien",
+    "Tschechien",
+    "Polen",
+    "Schweiz"
+   ],
+   "antwort": "Schweiz",
+   "erklaerung": "Bern ist die Hauptstadt von der Schweiz.",
+   "stoff": 2,
+   "thema": "Schweiz · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Bern ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Schweiz"
+   ],
+   "erklaerung": "Bern ist die Hauptstadt von der Schweiz.",
+   "stoff": 2,
+   "thema": "Schweiz · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Bern ist die Hauptstadt von der Schweiz.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Bern ist die Hauptstadt von der Schweiz.",
+   "stoff": 2,
+   "thema": "Schweiz · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Berlin ist die Hauptstadt von der Schweiz.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von der Schweiz ist Bern.",
+   "stoff": 2,
+   "thema": "Schweiz · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Warschau ist die Hauptstadt von der Schweiz.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von der Schweiz ist Bern.",
+   "stoff": 2,
+   "thema": "Schweiz · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört die Schweiz?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Mitteleuropa",
+   "erklaerung": "Die Schweiz gehört zu Mitteleuropa.",
+   "stoff": 2,
+   "thema": "Schweiz · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Die Schweiz gehört zu Westeuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Schweiz gehört zu Mitteleuropa.",
+   "stoff": 2,
+   "thema": "Schweiz · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an die Schweiz?",
+   "optionen": [
+    "Belgien",
+    "Deutschland",
+    "Polen",
+    "Spanien"
+   ],
+   "antwort": "Deutschland",
+   "erklaerung": "Deutschland ist ein Nachbarland von der Schweiz. Alle Nachbarn: Deutschland, Österreich, Liechtenstein, Italien, Frankreich.",
+   "stoff": 2,
+   "thema": "Schweiz · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an die Schweiz?",
+   "optionen": [
+    "Belgien",
+    "Spanien",
+    "Österreich",
+    "Dänemark"
+   ],
+   "antwort": "Österreich",
+   "erklaerung": "Österreich ist ein Nachbarland von der Schweiz. Alle Nachbarn: Deutschland, Österreich, Liechtenstein, Italien, Frankreich.",
+   "stoff": 2,
+   "thema": "Schweiz · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an die Schweiz?",
+   "optionen": [
+    "Dänemark",
+    "Liechtenstein",
+    "Tschechien",
+    "Polen"
+   ],
+   "antwort": "Liechtenstein",
+   "erklaerung": "Liechtenstein ist ein Nachbarland von der Schweiz. Alle Nachbarn: Deutschland, Österreich, Liechtenstein, Italien, Frankreich.",
+   "stoff": 2,
+   "thema": "Schweiz · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an die Schweiz?",
+   "optionen": [
+    "Slowakei",
+    "Polen",
+    "Italien",
+    "Ungarn"
+   ],
+   "antwort": "Italien",
+   "erklaerung": "Italien ist ein Nachbarland von der Schweiz. Alle Nachbarn: Deutschland, Österreich, Liechtenstein, Italien, Frankreich.",
+   "stoff": 2,
+   "thema": "Schweiz · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches Land grenzt NICHT an die Schweiz?",
+   "optionen": [
+    "Deutschland",
+    "Österreich",
+    "Italien",
+    "Polen"
+   ],
+   "antwort": "Polen",
+   "erklaerung": "Polen ist kein Nachbar von der Schweiz. Die Nachbarn sind: Deutschland, Österreich, Liechtenstein, Italien, Frankreich.",
+   "stoff": 2,
+   "thema": "Schweiz · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "438",
+   "frage": "Tippe auf der Karte auf: Liechtenstein",
+   "antwort": "Liechtenstein",
+   "erklaerung": "Liechtenstein liegt in Mitteleuropa – Hauptstadt Vaduz.",
+   "stoff": 2,
+   "thema": "Liechtenstein · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "438",
+   "frage": "Tippe auf das Land mit der Hauptstadt Vaduz.",
+   "antwort": "Liechtenstein",
+   "erklaerung": "Vaduz ist die Hauptstadt von Liechtenstein.",
+   "stoff": 2,
+   "thema": "Liechtenstein · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "438",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Slowakei",
+    "Liechtenstein",
+    "Schweiz",
+    "Österreich"
+   ],
+   "antwort": "Liechtenstein",
+   "erklaerung": "Das ist Liechtenstein (Hauptstadt Vaduz).",
+   "stoff": 2,
+   "thema": "Liechtenstein · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "438",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Liechtenstein"
+   ],
+   "erklaerung": "Das ist Liechtenstein (Hauptstadt Vaduz).",
+   "stoff": 2,
+   "thema": "Liechtenstein · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "438",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Warschau",
+    "Prag",
+    "Bern",
+    "Vaduz"
+   ],
+   "antwort": "Vaduz",
+   "erklaerung": "Markiert ist Liechtenstein – Hauptstadt Vaduz.",
+   "stoff": 2,
+   "thema": "Liechtenstein · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "438",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Vaduz"
+   ],
+   "erklaerung": "Markiert ist Liechtenstein – Hauptstadt Vaduz.",
+   "stoff": 2,
+   "thema": "Liechtenstein · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Liechtenstein?",
+   "antwort": [
+    "Vaduz"
+   ],
+   "erklaerung": "Die Hauptstadt von Liechtenstein ist Vaduz.",
+   "stoff": 2,
+   "thema": "Liechtenstein · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Liechtenstein?",
+   "optionen": [
+    "Budapest",
+    "Wien",
+    "Bratislava",
+    "Vaduz"
+   ],
+   "antwort": "Vaduz",
+   "erklaerung": "Die Hauptstadt von Liechtenstein ist Vaduz.",
+   "stoff": 2,
+   "thema": "Liechtenstein · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Vaduz?",
+   "optionen": [
+    "Slowenien",
+    "Liechtenstein",
+    "Ungarn",
+    "Tschechien"
+   ],
+   "antwort": "Liechtenstein",
+   "erklaerung": "Vaduz ist die Hauptstadt von Liechtenstein.",
+   "stoff": 2,
+   "thema": "Liechtenstein · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Vaduz ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Liechtenstein"
+   ],
+   "erklaerung": "Vaduz ist die Hauptstadt von Liechtenstein.",
+   "stoff": 2,
+   "thema": "Liechtenstein · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Vaduz ist die Hauptstadt von Liechtenstein.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Vaduz ist die Hauptstadt von Liechtenstein.",
+   "stoff": 2,
+   "thema": "Liechtenstein · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Budapest ist die Hauptstadt von Liechtenstein.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Liechtenstein ist Vaduz.",
+   "stoff": 2,
+   "thema": "Liechtenstein · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Bratislava ist die Hauptstadt von Liechtenstein.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Liechtenstein ist Vaduz.",
+   "stoff": 2,
+   "thema": "Liechtenstein · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört Liechtenstein?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Mitteleuropa",
+   "erklaerung": "Liechtenstein gehört zu Mitteleuropa.",
+   "stoff": 2,
+   "thema": "Liechtenstein · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Liechtenstein gehört zu Osteuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Liechtenstein gehört zu Mitteleuropa.",
+   "stoff": 2,
+   "thema": "Liechtenstein · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Liechtenstein?",
+   "optionen": [
+    "Ungarn",
+    "Italien",
+    "Schweiz",
+    "Tschechien"
+   ],
+   "antwort": "Schweiz",
+   "erklaerung": "Die Schweiz ist ein Nachbarland von Liechtenstein. Alle Nachbarn: Schweiz, Österreich.",
+   "stoff": 2,
+   "thema": "Liechtenstein · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Liechtenstein?",
+   "optionen": [
+    "Slowakei",
+    "Italien",
+    "Österreich",
+    "Polen"
+   ],
+   "antwort": "Österreich",
+   "erklaerung": "Österreich ist ein Nachbarland von Liechtenstein. Alle Nachbarn: Schweiz, Österreich.",
+   "stoff": 2,
+   "thema": "Liechtenstein · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "616",
+   "frage": "Tippe auf der Karte auf: Polen",
+   "antwort": "Polen",
+   "erklaerung": "Polen liegt in Mitteleuropa – Hauptstadt Warschau.",
+   "stoff": 2,
+   "thema": "Polen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "616",
+   "frage": "Tippe auf das Land mit der Hauptstadt Warschau.",
+   "antwort": "Polen",
+   "erklaerung": "Warschau ist die Hauptstadt von Polen.",
+   "stoff": 2,
+   "thema": "Polen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "616",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Ungarn",
+    "Schweiz",
+    "Polen",
+    "Österreich"
+   ],
+   "antwort": "Polen",
+   "erklaerung": "Das ist Polen (Hauptstadt Warschau).",
+   "stoff": 2,
+   "thema": "Polen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "616",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Polen"
+   ],
+   "erklaerung": "Das ist Polen (Hauptstadt Warschau).",
+   "stoff": 2,
+   "thema": "Polen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "616",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Warschau",
+    "Budapest",
+    "Prag",
+    "Bern"
+   ],
+   "antwort": "Warschau",
+   "erklaerung": "Markiert ist Polen – Hauptstadt Warschau.",
+   "stoff": 2,
+   "thema": "Polen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "616",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Warschau",
+    "Warszawa"
+   ],
+   "erklaerung": "Markiert ist Polen – Hauptstadt Warschau.",
+   "stoff": 2,
+   "thema": "Polen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Polen?",
+   "antwort": [
+    "Warschau",
+    "Warszawa"
+   ],
+   "erklaerung": "Die Hauptstadt von Polen ist Warschau.",
+   "stoff": 2,
+   "thema": "Polen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Polen?",
+   "optionen": [
+    "Prag",
+    "Wien",
+    "Berlin",
+    "Warschau"
+   ],
+   "antwort": "Warschau",
+   "erklaerung": "Die Hauptstadt von Polen ist Warschau.",
+   "stoff": 2,
+   "thema": "Polen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Warschau?",
+   "optionen": [
+    "Österreich",
+    "Polen",
+    "Deutschland",
+    "Liechtenstein"
+   ],
+   "antwort": "Polen",
+   "erklaerung": "Warschau ist die Hauptstadt von Polen.",
+   "stoff": 2,
+   "thema": "Polen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Warschau ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Polen"
+   ],
+   "erklaerung": "Warschau ist die Hauptstadt von Polen.",
+   "stoff": 2,
+   "thema": "Polen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Warschau ist die Hauptstadt von Polen.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Warschau ist die Hauptstadt von Polen.",
+   "stoff": 2,
+   "thema": "Polen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Prag ist die Hauptstadt von Polen.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Polen ist Warschau.",
+   "stoff": 2,
+   "thema": "Polen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Budapest ist die Hauptstadt von Polen.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Polen ist Warschau.",
+   "stoff": 2,
+   "thema": "Polen · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört Polen?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Mitteleuropa",
+   "erklaerung": "Polen gehört zu Mitteleuropa.",
+   "stoff": 2,
+   "thema": "Polen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Polen gehört zu Osteuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Polen gehört zu Mitteleuropa.",
+   "stoff": 2,
+   "thema": "Polen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Polen?",
+   "optionen": [
+    "Deutschland",
+    "Moldau",
+    "Dänemark",
+    "Luxemburg"
+   ],
+   "antwort": "Deutschland",
+   "erklaerung": "Deutschland ist ein Nachbarland von Polen. Alle Nachbarn: Deutschland, Tschechien, Slowakei, Ukraine, Belarus, Litauen.",
+   "stoff": 2,
+   "thema": "Polen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Polen?",
+   "optionen": [
+    "Belgien",
+    "Rumänien",
+    "Tschechien",
+    "Schweiz"
+   ],
+   "antwort": "Tschechien",
+   "erklaerung": "Tschechien ist ein Nachbarland von Polen. Alle Nachbarn: Deutschland, Tschechien, Slowakei, Ukraine, Belarus, Litauen.",
+   "stoff": 2,
+   "thema": "Polen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Polen?",
+   "optionen": [
+    "Liechtenstein",
+    "Slowakei",
+    "Schweiz",
+    "Belgien"
+   ],
+   "antwort": "Slowakei",
+   "erklaerung": "Die Slowakei ist ein Nachbarland von Polen. Alle Nachbarn: Deutschland, Tschechien, Slowakei, Ukraine, Belarus, Litauen.",
+   "stoff": 2,
+   "thema": "Polen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Polen?",
+   "optionen": [
+    "Frankreich",
+    "Schweiz",
+    "Ukraine",
+    "Liechtenstein"
+   ],
+   "antwort": "Ukraine",
+   "erklaerung": "Die Ukraine ist ein Nachbarland von Polen. Alle Nachbarn: Deutschland, Tschechien, Slowakei, Ukraine, Belarus, Litauen.",
+   "stoff": 2,
+   "thema": "Polen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches Land grenzt NICHT an Polen?",
+   "optionen": [
+    "Litauen",
+    "Ukraine",
+    "Slowakei",
+    "Dänemark"
+   ],
+   "antwort": "Dänemark",
+   "erklaerung": "Dänemark ist kein Nachbar von Polen. Die Nachbarn sind: Deutschland, Tschechien, Slowakei, Ukraine, Belarus, Litauen.",
+   "stoff": 2,
+   "thema": "Polen · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "203",
+   "frage": "Tippe auf der Karte auf: Tschechien",
+   "antwort": "Tschechien",
+   "erklaerung": "Tschechien liegt in Mitteleuropa – Hauptstadt Prag.",
+   "stoff": 2,
+   "thema": "Tschechien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "203",
+   "frage": "Tippe auf das Land mit der Hauptstadt Prag.",
+   "antwort": "Tschechien",
+   "erklaerung": "Prag ist die Hauptstadt von Tschechien.",
+   "stoff": 2,
+   "thema": "Tschechien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "203",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Tschechien",
+    "Österreich",
+    "Liechtenstein",
+    "Slowenien"
+   ],
+   "antwort": "Tschechien",
+   "erklaerung": "Das ist Tschechien (Hauptstadt Prag).",
+   "stoff": 2,
+   "thema": "Tschechien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "203",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Tschechien",
+    "Tschechische Republik"
+   ],
+   "erklaerung": "Das ist Tschechien (Hauptstadt Prag).",
+   "stoff": 2,
+   "thema": "Tschechien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "203",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Bern",
+    "Bratislava",
+    "Prag",
+    "Warschau"
+   ],
+   "antwort": "Prag",
+   "erklaerung": "Markiert ist Tschechien – Hauptstadt Prag.",
+   "stoff": 2,
+   "thema": "Tschechien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "203",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Prag",
+    "Praha"
+   ],
+   "erklaerung": "Markiert ist Tschechien – Hauptstadt Prag.",
+   "stoff": 2,
+   "thema": "Tschechien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Tschechien?",
+   "antwort": [
+    "Prag",
+    "Praha"
+   ],
+   "erklaerung": "Die Hauptstadt von Tschechien ist Prag.",
+   "stoff": 2,
+   "thema": "Tschechien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Tschechien?",
+   "optionen": [
+    "Bern",
+    "Berlin",
+    "Prag",
+    "Warschau"
+   ],
+   "antwort": "Prag",
+   "erklaerung": "Die Hauptstadt von Tschechien ist Prag.",
+   "stoff": 2,
+   "thema": "Tschechien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Prag?",
+   "optionen": [
+    "Tschechien",
+    "Slowenien",
+    "Polen",
+    "Schweiz"
+   ],
+   "antwort": "Tschechien",
+   "erklaerung": "Prag ist die Hauptstadt von Tschechien.",
+   "stoff": 2,
+   "thema": "Tschechien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Prag ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Tschechien",
+    "Tschechische Republik"
+   ],
+   "erklaerung": "Prag ist die Hauptstadt von Tschechien.",
+   "stoff": 2,
+   "thema": "Tschechien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Prag ist die Hauptstadt von Tschechien.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Prag ist die Hauptstadt von Tschechien.",
+   "stoff": 2,
+   "thema": "Tschechien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Bern ist die Hauptstadt von Tschechien.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Tschechien ist Prag.",
+   "stoff": 2,
+   "thema": "Tschechien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Berlin ist die Hauptstadt von Tschechien.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Tschechien ist Prag.",
+   "stoff": 2,
+   "thema": "Tschechien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört Tschechien?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Mitteleuropa",
+   "erklaerung": "Tschechien gehört zu Mitteleuropa.",
+   "stoff": 2,
+   "thema": "Tschechien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Tschechien gehört zu Westeuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Tschechien gehört zu Mitteleuropa.",
+   "stoff": 2,
+   "thema": "Tschechien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Tschechien?",
+   "optionen": [
+    "Belarus",
+    "Deutschland",
+    "Italien",
+    "Ukraine"
+   ],
+   "antwort": "Deutschland",
+   "erklaerung": "Deutschland ist ein Nachbarland von Tschechien. Alle Nachbarn: Deutschland, Polen, Slowakei, Österreich.",
+   "stoff": 2,
+   "thema": "Tschechien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Tschechien?",
+   "optionen": [
+    "Polen",
+    "Niederlande",
+    "Schweiz",
+    "Dänemark"
+   ],
+   "antwort": "Polen",
+   "erklaerung": "Polen ist ein Nachbarland von Tschechien. Alle Nachbarn: Deutschland, Polen, Slowakei, Österreich.",
+   "stoff": 2,
+   "thema": "Tschechien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Tschechien?",
+   "optionen": [
+    "Ungarn",
+    "Niederlande",
+    "Slowakei",
+    "Slowenien"
+   ],
+   "antwort": "Slowakei",
+   "erklaerung": "Die Slowakei ist ein Nachbarland von Tschechien. Alle Nachbarn: Deutschland, Polen, Slowakei, Österreich.",
+   "stoff": 2,
+   "thema": "Tschechien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Tschechien?",
+   "optionen": [
+    "Ungarn",
+    "Österreich",
+    "Schweiz",
+    "Dänemark"
+   ],
+   "antwort": "Österreich",
+   "erklaerung": "Österreich ist ein Nachbarland von Tschechien. Alle Nachbarn: Deutschland, Polen, Slowakei, Österreich.",
+   "stoff": 2,
+   "thema": "Tschechien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches Land grenzt NICHT an Tschechien?",
+   "optionen": [
+    "Belarus",
+    "Deutschland",
+    "Polen",
+    "Slowakei"
+   ],
+   "antwort": "Belarus",
+   "erklaerung": "Belarus ist kein Nachbar von Tschechien. Die Nachbarn sind: Deutschland, Polen, Slowakei, Österreich.",
+   "stoff": 2,
+   "thema": "Tschechien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "703",
+   "frage": "Tippe auf der Karte auf: Slowakei",
+   "antwort": "Slowakei",
+   "erklaerung": "Die Slowakei liegt in Mitteleuropa – Hauptstadt Bratislava.",
+   "stoff": 2,
+   "thema": "Slowakei · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "703",
+   "frage": "Tippe auf das Land mit der Hauptstadt Bratislava.",
+   "antwort": "Slowakei",
+   "erklaerung": "Bratislava ist die Hauptstadt von der Slowakei.",
+   "stoff": 2,
+   "thema": "Slowakei · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "703",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Deutschland",
+    "Ungarn",
+    "Slowakei",
+    "Liechtenstein"
+   ],
+   "antwort": "Slowakei",
+   "erklaerung": "Das ist die Slowakei (Hauptstadt Bratislava).",
+   "stoff": 2,
+   "thema": "Slowakei · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "703",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Slowakei"
+   ],
+   "erklaerung": "Das ist die Slowakei (Hauptstadt Bratislava).",
+   "stoff": 2,
+   "thema": "Slowakei · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "703",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Prag",
+    "Bratislava",
+    "Vaduz",
+    "Ljubljana"
+   ],
+   "antwort": "Bratislava",
+   "erklaerung": "Markiert ist die Slowakei – Hauptstadt Bratislava.",
+   "stoff": 2,
+   "thema": "Slowakei · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "703",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Bratislava",
+    "Pressburg"
+   ],
+   "erklaerung": "Markiert ist die Slowakei – Hauptstadt Bratislava.",
+   "stoff": 2,
+   "thema": "Slowakei · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von der Slowakei?",
+   "antwort": [
+    "Bratislava",
+    "Pressburg"
+   ],
+   "erklaerung": "Die Hauptstadt von der Slowakei ist Bratislava.",
+   "stoff": 2,
+   "thema": "Slowakei · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von der Slowakei?",
+   "optionen": [
+    "Berlin",
+    "Prag",
+    "Bratislava",
+    "Vaduz"
+   ],
+   "antwort": "Bratislava",
+   "erklaerung": "Die Hauptstadt von der Slowakei ist Bratislava.",
+   "stoff": 2,
+   "thema": "Slowakei · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Bratislava?",
+   "optionen": [
+    "Schweiz",
+    "Ungarn",
+    "Slowakei",
+    "Slowenien"
+   ],
+   "antwort": "Slowakei",
+   "erklaerung": "Bratislava ist die Hauptstadt von der Slowakei.",
+   "stoff": 2,
+   "thema": "Slowakei · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Bratislava ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Slowakei"
+   ],
+   "erklaerung": "Bratislava ist die Hauptstadt von der Slowakei.",
+   "stoff": 2,
+   "thema": "Slowakei · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Bratislava ist die Hauptstadt von der Slowakei.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Bratislava ist die Hauptstadt von der Slowakei.",
+   "stoff": 2,
+   "thema": "Slowakei · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Ljubljana ist die Hauptstadt von der Slowakei.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von der Slowakei ist Bratislava.",
+   "stoff": 2,
+   "thema": "Slowakei · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Prag ist die Hauptstadt von der Slowakei.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von der Slowakei ist Bratislava.",
+   "stoff": 2,
+   "thema": "Slowakei · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört die Slowakei?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Mitteleuropa",
+   "erklaerung": "Die Slowakei gehört zu Mitteleuropa.",
+   "stoff": 2,
+   "thema": "Slowakei · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Die Slowakei gehört zu Osteuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Slowakei gehört zu Mitteleuropa.",
+   "stoff": 2,
+   "thema": "Slowakei · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an die Slowakei?",
+   "optionen": [
+    "Tschechien",
+    "Deutschland",
+    "Belarus",
+    "Moldau"
+   ],
+   "antwort": "Tschechien",
+   "erklaerung": "Tschechien ist ein Nachbarland von der Slowakei. Alle Nachbarn: Tschechien, Polen, Ukraine, Ungarn, Österreich.",
+   "stoff": 2,
+   "thema": "Slowakei · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an die Slowakei?",
+   "optionen": [
+    "Moldau",
+    "Polen",
+    "Italien",
+    "Litauen"
+   ],
+   "antwort": "Polen",
+   "erklaerung": "Polen ist ein Nachbarland von der Slowakei. Alle Nachbarn: Tschechien, Polen, Ukraine, Ungarn, Österreich.",
+   "stoff": 2,
+   "thema": "Slowakei · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an die Slowakei?",
+   "optionen": [
+    "Liechtenstein",
+    "Ukraine",
+    "Schweiz",
+    "Serbien"
+   ],
+   "antwort": "Ukraine",
+   "erklaerung": "Die Ukraine ist ein Nachbarland von der Slowakei. Alle Nachbarn: Tschechien, Polen, Ukraine, Ungarn, Österreich.",
+   "stoff": 2,
+   "thema": "Slowakei · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an die Slowakei?",
+   "optionen": [
+    "Liechtenstein",
+    "Ungarn",
+    "Schweiz",
+    "Serbien"
+   ],
+   "antwort": "Ungarn",
+   "erklaerung": "Ungarn ist ein Nachbarland von der Slowakei. Alle Nachbarn: Tschechien, Polen, Ukraine, Ungarn, Österreich.",
+   "stoff": 2,
+   "thema": "Slowakei · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches Land grenzt NICHT an die Slowakei?",
+   "optionen": [
+    "Ukraine",
+    "Tschechien",
+    "Schweiz",
+    "Österreich"
+   ],
+   "antwort": "Schweiz",
+   "erklaerung": "Die Schweiz ist kein Nachbar von der Slowakei. Die Nachbarn sind: Tschechien, Polen, Ukraine, Ungarn, Österreich.",
+   "stoff": 2,
+   "thema": "Slowakei · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "348",
+   "frage": "Tippe auf der Karte auf: Ungarn",
+   "antwort": "Ungarn",
+   "erklaerung": "Ungarn liegt in Mitteleuropa – Hauptstadt Budapest.",
+   "stoff": 2,
+   "thema": "Ungarn · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "348",
+   "frage": "Tippe auf das Land mit der Hauptstadt Budapest.",
+   "antwort": "Ungarn",
+   "erklaerung": "Budapest ist die Hauptstadt von Ungarn.",
+   "stoff": 2,
+   "thema": "Ungarn · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "348",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Liechtenstein",
+    "Tschechien",
+    "Ungarn",
+    "Deutschland"
+   ],
+   "antwort": "Ungarn",
+   "erklaerung": "Das ist Ungarn (Hauptstadt Budapest).",
+   "stoff": 2,
+   "thema": "Ungarn · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "348",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Ungarn"
+   ],
+   "erklaerung": "Das ist Ungarn (Hauptstadt Budapest).",
+   "stoff": 2,
+   "thema": "Ungarn · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "348",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Prag",
+    "Bratislava",
+    "Budapest",
+    "Vaduz"
+   ],
+   "antwort": "Budapest",
+   "erklaerung": "Markiert ist Ungarn – Hauptstadt Budapest.",
+   "stoff": 2,
+   "thema": "Ungarn · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "348",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Budapest"
+   ],
+   "erklaerung": "Markiert ist Ungarn – Hauptstadt Budapest.",
+   "stoff": 2,
+   "thema": "Ungarn · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Ungarn?",
+   "antwort": [
+    "Budapest"
+   ],
+   "erklaerung": "Die Hauptstadt von Ungarn ist Budapest.",
+   "stoff": 2,
+   "thema": "Ungarn · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Ungarn?",
+   "optionen": [
+    "Budapest",
+    "Prag",
+    "Warschau",
+    "Wien"
+   ],
+   "antwort": "Budapest",
+   "erklaerung": "Die Hauptstadt von Ungarn ist Budapest.",
+   "stoff": 2,
+   "thema": "Ungarn · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Budapest?",
+   "optionen": [
+    "Ungarn",
+    "Slowenien",
+    "Slowakei",
+    "Österreich"
+   ],
+   "antwort": "Ungarn",
+   "erklaerung": "Budapest ist die Hauptstadt von Ungarn.",
+   "stoff": 2,
+   "thema": "Ungarn · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Budapest ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Ungarn"
+   ],
+   "erklaerung": "Budapest ist die Hauptstadt von Ungarn.",
+   "stoff": 2,
+   "thema": "Ungarn · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Budapest ist die Hauptstadt von Ungarn.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Budapest ist die Hauptstadt von Ungarn.",
+   "stoff": 2,
+   "thema": "Ungarn · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Vaduz ist die Hauptstadt von Ungarn.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Ungarn ist Budapest.",
+   "stoff": 2,
+   "thema": "Ungarn · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Warschau ist die Hauptstadt von Ungarn.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Ungarn ist Budapest.",
+   "stoff": 2,
+   "thema": "Ungarn · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Zu welcher Großregion gehört Ungarn?",
+   "optionen": [
+    "Osteuropa",
+    "Westeuropa",
+    "Mitteleuropa",
+    "Nordeuropa"
+   ],
+   "antwort": "Mitteleuropa",
+   "erklaerung": "Ungarn gehört zu Mitteleuropa.",
+   "stoff": 2,
+   "thema": "Ungarn · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Ungarn gehört zu Westeuropa.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Ungarn gehört zu Mitteleuropa.",
+   "stoff": 2,
+   "thema": "Ungarn · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Ungarn?",
+   "optionen": [
+    "Russland",
+    "Schweiz",
+    "Belarus",
+    "Österreich"
+   ],
+   "antwort": "Österreich",
+   "erklaerung": "Österreich ist ein Nachbarland von Ungarn. Alle Nachbarn: Österreich, Slowakei, Ukraine, Rumänien, Serbien, Kroatien, Slowenien.",
+   "stoff": 2,
+   "thema": "Ungarn · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Ungarn?",
+   "optionen": [
+    "Polen",
+    "Russland",
+    "Slowakei",
+    "Schweiz"
+   ],
+   "antwort": "Slowakei",
+   "erklaerung": "Die Slowakei ist ein Nachbarland von Ungarn. Alle Nachbarn: Österreich, Slowakei, Ukraine, Rumänien, Serbien, Kroatien, Slowenien.",
+   "stoff": 2,
+   "thema": "Ungarn · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Ungarn?",
+   "optionen": [
+    "Deutschland",
+    "Ukraine",
+    "Moldau",
+    "Belarus"
+   ],
+   "antwort": "Ukraine",
+   "erklaerung": "Die Ukraine ist ein Nachbarland von Ungarn. Alle Nachbarn: Österreich, Slowakei, Ukraine, Rumänien, Serbien, Kroatien, Slowenien.",
+   "stoff": 2,
+   "thema": "Ungarn · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Ungarn?",
+   "optionen": [
+    "Italien",
+    "Russland",
+    "Rumänien",
+    "Polen"
+   ],
+   "antwort": "Rumänien",
+   "erklaerung": "Rumänien ist ein Nachbarland von Ungarn. Alle Nachbarn: Österreich, Slowakei, Ukraine, Rumänien, Serbien, Kroatien, Slowenien.",
+   "stoff": 2,
+   "thema": "Ungarn · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches Land grenzt NICHT an Ungarn?",
+   "optionen": [
+    "Moldau",
+    "Serbien",
+    "Slowenien",
+    "Kroatien"
+   ],
+   "antwort": "Moldau",
+   "erklaerung": "Moldau ist kein Nachbar von Ungarn. Die Nachbarn sind: Österreich, Slowakei, Ukraine, Rumänien, Serbien, Kroatien, Slowenien.",
+   "stoff": 2,
+   "thema": "Ungarn · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "705",
+   "frage": "Tippe auf der Karte auf: Slowenien",
+   "antwort": "Slowenien",
+   "erklaerung": "Slowenien – Hauptstadt Ljubljana.",
+   "stoff": 2,
+   "thema": "Slowenien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "karte",
+   "art": "Karte",
+   "land": "705",
+   "frage": "Tippe auf das Land mit der Hauptstadt Ljubljana.",
+   "antwort": "Slowenien",
+   "erklaerung": "Ljubljana ist die Hauptstadt von Slowenien.",
+   "stoff": 2,
+   "thema": "Slowenien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "705",
+   "frage": "Welches Land ist auf der Karte markiert?",
+   "optionen": [
+    "Slowakei",
+    "Österreich",
+    "Liechtenstein",
+    "Slowenien"
+   ],
+   "antwort": "Slowenien",
+   "erklaerung": "Das ist Slowenien (Hauptstadt Ljubljana).",
+   "stoff": 2,
+   "thema": "Slowenien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "705",
+   "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+   "antwort": [
+    "Slowenien"
+   ],
+   "erklaerung": "Das ist Slowenien (Hauptstadt Ljubljana).",
+   "stoff": 2,
+   "thema": "Slowenien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Karte",
+   "karte": "705",
+   "frage": "Welche Hauptstadt hat das markierte Land?",
+   "optionen": [
+    "Berlin",
+    "Prag",
+    "Budapest",
+    "Ljubljana"
+   ],
+   "antwort": "Ljubljana",
+   "erklaerung": "Markiert ist Slowenien – Hauptstadt Ljubljana.",
+   "stoff": 2,
+   "thema": "Slowenien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Karte",
+   "karte": "705",
+   "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+   "antwort": [
+    "Ljubljana",
+    "Laibach"
+   ],
+   "erklaerung": "Markiert ist Slowenien – Hauptstadt Ljubljana.",
+   "stoff": 2,
+   "thema": "Slowenien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Wie heißt die Hauptstadt von Slowenien?",
+   "antwort": [
+    "Ljubljana",
+    "Laibach"
+   ],
+   "erklaerung": "Die Hauptstadt von Slowenien ist Ljubljana.",
+   "stoff": 2,
+   "thema": "Slowenien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche Stadt ist die Hauptstadt von Slowenien?",
+   "optionen": [
+    "Budapest",
+    "Berlin",
+    "Ljubljana",
+    "Warschau"
+   ],
+   "antwort": "Ljubljana",
+   "erklaerung": "Die Hauptstadt von Slowenien ist Ljubljana.",
+   "stoff": 2,
+   "thema": "Slowenien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welches Land hat die Hauptstadt Ljubljana?",
+   "optionen": [
+    "Slowenien",
+    "Deutschland",
+    "Liechtenstein",
+    "Schweiz"
+   ],
+   "antwort": "Slowenien",
+   "erklaerung": "Ljubljana ist die Hauptstadt von Slowenien.",
+   "stoff": 2,
+   "thema": "Slowenien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Hauptstadt",
+   "frage": "Ljubljana ist die Hauptstadt von welchem Land?",
+   "antwort": [
+    "Slowenien"
+   ],
+   "erklaerung": "Ljubljana ist die Hauptstadt von Slowenien.",
+   "stoff": 2,
+   "thema": "Slowenien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Ljubljana ist die Hauptstadt von Slowenien.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "richtig",
+   "erklaerung": "Richtig: Ljubljana ist die Hauptstadt von Slowenien.",
+   "stoff": 2,
+   "thema": "Slowenien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Wien ist die Hauptstadt von Slowenien.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Slowenien ist Ljubljana.",
+   "stoff": 2,
+   "thema": "Slowenien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Richtig oder falsch",
+   "frage": "Stimmt das? Prag ist die Hauptstadt von Slowenien.",
+   "optionen": [
+    "richtig",
+    "falsch"
+   ],
+   "antwort": "falsch",
+   "erklaerung": "Falsch: Die Hauptstadt von Slowenien ist Ljubljana.",
+   "stoff": 2,
+   "thema": "Slowenien · Hauptstadt",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Slowenien?",
+   "optionen": [
+    "Polen",
+    "Deutschland",
+    "Ukraine",
+    "Österreich"
+   ],
+   "antwort": "Österreich",
+   "erklaerung": "Österreich ist ein Nachbarland von Slowenien. Alle Nachbarn: Österreich, Italien, Ungarn, Kroatien.",
+   "stoff": 2,
+   "thema": "Slowenien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Slowenien?",
+   "optionen": [
+    "Polen",
+    "Ukraine",
+    "Italien",
+    "Liechtenstein"
+   ],
+   "antwort": "Italien",
+   "erklaerung": "Italien ist ein Nachbarland von Slowenien. Alle Nachbarn: Österreich, Italien, Ungarn, Kroatien.",
+   "stoff": 2,
+   "thema": "Slowenien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Slowenien?",
+   "optionen": [
+    "Rumänien",
+    "Ungarn",
+    "Tschechien",
+    "Polen"
+   ],
+   "antwort": "Ungarn",
+   "erklaerung": "Ungarn ist ein Nachbarland von Slowenien. Alle Nachbarn: Österreich, Italien, Ungarn, Kroatien.",
+   "stoff": 2,
+   "thema": "Slowenien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches dieser Länder grenzt an Slowenien?",
+   "optionen": [
+    "Polen",
+    "Ukraine",
+    "Kroatien",
+    "Liechtenstein"
+   ],
+   "antwort": "Kroatien",
+   "erklaerung": "Kroatien ist ein Nachbarland von Slowenien. Alle Nachbarn: Österreich, Italien, Ungarn, Kroatien.",
+   "stoff": 2,
+   "thema": "Slowenien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Nachbarland",
+   "frage": "Welches Land grenzt NICHT an Slowenien?",
+   "optionen": [
+    "Ungarn",
+    "Kroatien",
+    "Österreich",
+    "Polen"
+   ],
+   "antwort": "Polen",
+   "erklaerung": "Polen ist kein Nachbar von Slowenien. Die Nachbarn sind: Österreich, Italien, Ungarn, Kroatien.",
+   "stoff": 2,
+   "thema": "Slowenien · Lage",
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Mitteleuropa?",
+   "optionen": [
+    "Schweiz",
+    "Polen",
+    "Slowakei",
+    "Norwegen"
+   ],
+   "antwort": "Norwegen",
+   "erklaerung": "Norwegen gehört zu Nordeuropa. Schweiz, Polen, Slowakei gehören zu Mitteleuropa.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Mitteleuropa?",
+   "optionen": [
+    "Österreich",
+    "Ukraine",
+    "Ungarn",
+    "Liechtenstein"
+   ],
+   "antwort": "Ukraine",
+   "erklaerung": "Die Ukraine gehört zu Osteuropa. Österreich, Liechtenstein, Ungarn gehören zu Mitteleuropa.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Mitteleuropa?",
+   "optionen": [
+    "Slowakei",
+    "Deutschland",
+    "Belarus",
+    "Österreich"
+   ],
+   "antwort": "Belarus",
+   "erklaerung": "Belarus gehört zu Osteuropa. Deutschland, Österreich, Slowakei gehören zu Mitteleuropa.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Mitteleuropa?",
+   "optionen": [
+    "Österreich",
+    "Polen",
+    "Schweden",
+    "Schweiz"
+   ],
+   "antwort": "Schweden",
+   "erklaerung": "Schweden gehört zu Nordeuropa. Österreich, Schweiz, Polen gehören zu Mitteleuropa.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Mitteleuropa?",
+   "optionen": [
+    "Österreich",
+    "Polen",
+    "Island",
+    "Liechtenstein"
+   ],
+   "antwort": "Island",
+   "erklaerung": "Island gehört zu Nordeuropa. Österreich, Liechtenstein, Polen gehören zu Mitteleuropa.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Mitteleuropa?",
+   "optionen": [
+    "Slowakei",
+    "Österreich",
+    "Schweiz",
+    "Irland"
+   ],
+   "antwort": "Irland",
+   "erklaerung": "Irland gehört zu Westeuropa. Österreich, Schweiz, Slowakei gehören zu Mitteleuropa.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Mitteleuropa?",
+   "optionen": [
+    "Dänemark",
+    "Ungarn",
+    "Slowakei",
+    "Schweiz"
+   ],
+   "antwort": "Dänemark",
+   "erklaerung": "Dänemark gehört zu Nordeuropa. Schweiz, Slowakei, Ungarn gehören zu Mitteleuropa.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Wer gehört nicht dazu?",
+   "frage": "Welches Land gehört NICHT zu Mitteleuropa?",
+   "optionen": [
+    "Tschechien",
+    "Schweiz",
+    "Slowakei",
+    "Frankreich"
+   ],
+   "antwort": "Frankreich",
+   "erklaerung": "Frankreich gehört zu Westeuropa. Schweiz, Tschechien, Slowakei gehören zu Mitteleuropa.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Welches dieser Länder liegt in Mitteleuropa?",
+   "optionen": [
+    "Slowakei",
+    "Ukraine",
+    "Niederlande",
+    "Belgien"
+   ],
+   "antwort": "Slowakei",
+   "erklaerung": "Die Slowakei gehört zu Mitteleuropa. Ukraine: Osteuropa. Niederlande: Westeuropa. Belgien: Westeuropa.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Welches dieser Länder liegt in Mitteleuropa?",
+   "optionen": [
+    "Liechtenstein",
+    "Finnland",
+    "Dänemark",
+    "Vereinigtes Königreich"
+   ],
+   "antwort": "Liechtenstein",
+   "erklaerung": "Liechtenstein gehört zu Mitteleuropa. Finnland: Nordeuropa. Dänemark: Nordeuropa. Vereinigtes Königreich: Westeuropa.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Welches dieser Länder liegt in Mitteleuropa?",
+   "optionen": [
+    "Frankreich",
+    "Belarus",
+    "Tschechien",
+    "Ukraine"
+   ],
+   "antwort": "Tschechien",
+   "erklaerung": "Tschechien gehört zu Mitteleuropa. Frankreich: Westeuropa. Belarus: Osteuropa. Ukraine: Osteuropa.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Welches dieser Länder liegt in Mitteleuropa?",
+   "optionen": [
+    "Niederlande",
+    "Belarus",
+    "Deutschland",
+    "Luxemburg"
+   ],
+   "antwort": "Deutschland",
+   "erklaerung": "Deutschland gehört zu Mitteleuropa. Niederlande: Westeuropa. Belarus: Osteuropa. Luxemburg: Westeuropa.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Region",
+   "frage": "Welches dieser Länder liegt in Mitteleuropa?",
+   "optionen": [
+    "Irland",
+    "Finnland",
+    "Ungarn",
+    "Belgien"
+   ],
+   "antwort": "Ungarn",
+   "erklaerung": "Ungarn gehört zu Mitteleuropa. Irland: Westeuropa. Finnland: Nordeuropa. Belgien: Westeuropa.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche dieser Hauptstädte liegt in Mitteleuropa?",
+   "optionen": [
+    "Vaduz",
+    "Kopenhagen",
+    "Brüssel",
+    "Dublin"
+   ],
+   "antwort": "Vaduz",
+   "erklaerung": "Vaduz ist die Hauptstadt von Liechtenstein (Mitteleuropa).",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche dieser Hauptstädte liegt in Mitteleuropa?",
+   "optionen": [
+    "Minsk",
+    "Reykjavík",
+    "Bratislava",
+    "Brüssel"
+   ],
+   "antwort": "Bratislava",
+   "erklaerung": "Bratislava ist die Hauptstadt von der Slowakei (Mitteleuropa).",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche dieser Hauptstädte liegt in Mitteleuropa?",
+   "optionen": [
+    "Chișinău",
+    "Ljubljana",
+    "Helsinki",
+    "Stockholm"
+   ],
+   "antwort": "Ljubljana",
+   "erklaerung": "Ljubljana ist die Hauptstadt von Slowenien (Mitteleuropa).",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche dieser Hauptstädte liegt in Mitteleuropa?",
+   "optionen": [
+    "Budapest",
+    "Paris",
+    "Brüssel",
+    "Luxemburg"
+   ],
+   "antwort": "Budapest",
+   "erklaerung": "Budapest ist die Hauptstadt von Ungarn (Mitteleuropa).",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "auswahl",
+   "art": "Hauptstadt",
+   "frage": "Welche dieser Hauptstädte liegt in Mitteleuropa?",
+   "optionen": [
+    "Dublin",
+    "London",
+    "Bern",
+    "Paris"
+   ],
+   "antwort": "Bern",
+   "erklaerung": "Bern ist die Hauptstadt von der Schweiz (Mitteleuropa).",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Nenne die Länder von Mitteleuropa.",
+   "kern": [
+    {
+     "t": "Deutschland",
+     "w": [
+      "deutsc"
+     ]
+    },
+    {
+     "t": "Österreich",
+     "w": [
+      "österreich|oesterreich|osterreich"
+     ]
+    },
+    {
+     "t": "Schweiz",
+     "w": [
+      "schweiz"
+     ]
+    },
+    {
+     "t": "Liechtenstein",
+     "w": [
+      "liecht"
+     ]
+    },
+    {
+     "t": "Polen",
+     "w": [
+      "polen"
+     ]
+    },
+    {
+     "t": "Tschechien",
+     "w": [
+      "tschech"
+     ]
+    },
+    {
+     "t": "Slowakei",
+     "w": [
+      "slowak"
+     ]
+    },
+    {
+     "t": "Ungarn",
+     "w": [
+      "ungarn"
+     ]
+    },
+    {
+     "t": "Slowenien",
+     "w": [
+      "slowen"
+     ]
+    }
+   ],
+   "mindest": 7,
+   "muster": "Deutschland, Österreich, Schweiz, Liechtenstein, Polen, Tschechien, Slowakei, Ungarn und Slowenien.",
+   "antwort": "Deutschland, Österreich, Schweiz, Liechtenstein, Polen, Tschechien, Slowakei, Ungarn und Slowenien.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Nenne die Hauptstädte der Länder von Mitteleuropa.",
+   "kern": [
+    {
+     "t": "Berlin (Deutschland)",
+     "w": [
+      "berlin"
+     ]
+    },
+    {
+     "t": "Wien (Österreich)",
+     "w": [
+      "wien"
+     ]
+    },
+    {
+     "t": "Bern (Schweiz)",
+     "w": [
+      "bern"
+     ]
+    },
+    {
+     "t": "Vaduz (Liechtenstein)",
+     "w": [
+      "vaduz"
+     ]
+    },
+    {
+     "t": "Warschau (Polen)",
+     "w": [
+      "warschau|warszawa"
+     ]
+    },
+    {
+     "t": "Prag (Tschechien)",
+     "w": [
+      "prag|praha"
+     ]
+    },
+    {
+     "t": "Bratislava (Slowakei)",
+     "w": [
+      "bratislava|pressburg"
+     ]
+    },
+    {
+     "t": "Budapest (Ungarn)",
+     "w": [
+      "budapest"
+     ]
+    },
+    {
+     "t": "Ljubljana (Slowenien)",
+     "w": [
+      "ljubljana|laibach"
+     ]
+    }
+   ],
+   "mindest": 7,
+   "muster": "Deutschland: Berlin, Österreich: Wien, Schweiz: Bern, Liechtenstein: Vaduz, Polen: Warschau, Tschechien: Prag, Slowakei: Bratislava, Ungarn: Budapest, Slowenien: Ljubljana.",
+   "antwort": "Deutschland: Berlin, Österreich: Wien, Schweiz: Bern, Liechtenstein: Vaduz, Polen: Warschau, Tschechien: Prag, Slowakei: Bratislava, Ungarn: Budapest, Slowenien: Ljubljana.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Nenne mindestens 7 Nachbarländer von Deutschland.",
+   "kern": [
+    {
+     "t": "Dänemark",
+     "w": [
+      "dänemark|daenemark|danemark"
+     ]
+    },
+    {
+     "t": "Polen",
+     "w": [
+      "polen"
+     ]
+    },
+    {
+     "t": "Tschechien",
+     "w": [
+      "tschech"
+     ]
+    },
+    {
+     "t": "Österreich",
+     "w": [
+      "österreich|oesterreich|osterreich"
+     ]
+    },
+    {
+     "t": "Schweiz",
+     "w": [
+      "schweiz"
+     ]
+    },
+    {
+     "t": "Frankreich",
+     "w": [
+      "frankr"
+     ]
+    },
+    {
+     "t": "Luxemburg",
+     "w": [
+      "luxemb"
+     ]
+    },
+    {
+     "t": "Belgien",
+     "w": [
+      "belgie"
+     ]
+    },
+    {
+     "t": "Niederlande",
+     "w": [
+      "niederlande|holland"
+     ]
+    }
+   ],
+   "mindest": 7,
+   "muster": "Deutschland grenzt an Dänemark, Polen, Tschechien, Österreich, Schweiz, Frankreich, Luxemburg, Belgien und Niederlande.",
+   "antwort": "Deutschland grenzt an Dänemark, Polen, Tschechien, Österreich, Schweiz, Frankreich, Luxemburg, Belgien und Niederlande.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  },
+  {
+   "typ": "offen",
+   "art": "Frei antworten",
+   "frage": "Nenne mindestens 6 Nachbarländer von Österreich.",
+   "kern": [
+    {
+     "t": "Deutschland",
+     "w": [
+      "deutsc"
+     ]
+    },
+    {
+     "t": "Tschechien",
+     "w": [
+      "tschech"
+     ]
+    },
+    {
+     "t": "Slowakei",
+     "w": [
+      "slowak"
+     ]
+    },
+    {
+     "t": "Ungarn",
+     "w": [
+      "ungarn"
+     ]
+    },
+    {
+     "t": "Slowenien",
+     "w": [
+      "slowen"
+     ]
+    },
+    {
+     "t": "Italien",
+     "w": [
+      "italie"
+     ]
+    },
+    {
+     "t": "Schweiz",
+     "w": [
+      "schweiz"
+     ]
+    },
+    {
+     "t": "Liechtenstein",
+     "w": [
+      "liecht"
+     ]
+    }
+   ],
+   "mindest": 6,
+   "muster": "Österreich grenzt an Deutschland, Tschechien, Slowakei, Ungarn, Slowenien, Italien, Schweiz und Liechtenstein.",
+   "antwort": "Österreich grenzt an Deutschland, Tschechien, Slowakei, Ungarn, Slowenien, Italien, Schweiz und Liechtenstein.",
+   "stoff": 2,
+   "sprache": "de-AT"
+  }
+ ],
+ "test": {
+  "titel": "Probetest Ost-, West- und Mitteleuropa",
+  "fragen": [
+   {
+    "typ": "auswahl",
+    "art": "Richtig oder falsch",
+    "frage": "Stimmt das? Moskau ist die Hauptstadt von Belarus.",
+    "optionen": [
+     "richtig",
+     "falsch"
+    ],
+    "antwort": "falsch",
+    "erklaerung": "Falsch: Die Hauptstadt von Belarus ist Minsk.",
+    "stoff": 0,
+    "thema": "Belarus · Hauptstadt",
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "auswahl",
+    "art": "Hauptstadt",
+    "frage": "Welche dieser Hauptstädte liegt in Osteuropa?",
+    "optionen": [
+     "Luxemburg",
+     "Bratislava",
+     "Moskau",
+     "Kopenhagen"
+    ],
+    "antwort": "Moskau",
+    "erklaerung": "Moskau ist die Hauptstadt von Russland (Osteuropa).",
+    "stoff": 0,
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "auswahl",
+    "art": "Hauptstadt",
+    "frage": "Welche Stadt ist die Hauptstadt von Estland?",
+    "optionen": [
+     "Tallinn",
+     "Kiew",
+     "Chișinău",
+     "Moskau"
+    ],
+    "antwort": "Tallinn",
+    "erklaerung": "Die Hauptstadt von Estland ist Tallinn.",
+    "stoff": 0,
+    "thema": "Estland · Hauptstadt",
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "auswahl",
+    "art": "Nachbarland",
+    "frage": "Welches dieser Länder grenzt an Russland?",
+    "optionen": [
+     "Moldau",
+     "Norwegen",
+     "Ungarn",
+     "Rumänien"
+    ],
+    "antwort": "Norwegen",
+    "erklaerung": "Norwegen ist ein Nachbarland von Russland. Alle Nachbarn: Finnland, Norwegen, Estland, Lettland, Belarus, Ukraine.",
+    "stoff": 0,
+    "thema": "Russland · Lage",
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "auswahl",
+    "art": "Richtig oder falsch",
+    "frage": "Stimmt das? Moldau gehört zu Westeuropa.",
+    "optionen": [
+     "richtig",
+     "falsch"
+    ],
+    "antwort": "falsch",
+    "erklaerung": "Falsch: Moldau gehört zu Osteuropa.",
+    "stoff": 0,
+    "thema": "Moldau · Lage",
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "auswahl",
+    "art": "Nachbarland",
+    "frage": "Welches dieser Länder grenzt an Belgien?",
+    "optionen": [
+     "Vereinigtes Königreich",
+     "Schweiz",
+     "Luxemburg",
+     "Dänemark"
+    ],
+    "antwort": "Luxemburg",
+    "erklaerung": "Luxemburg ist ein Nachbarland von Belgien. Alle Nachbarn: Frankreich, Luxemburg, Deutschland, Niederlande.",
+    "stoff": 1,
+    "thema": "Belgien · Lage",
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "eingabe",
+    "art": "Karte",
+    "karte": "372",
+    "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+    "antwort": [
+     "Dublin"
+    ],
+    "erklaerung": "Markiert ist Irland – Hauptstadt Dublin.",
+    "stoff": 1,
+    "thema": "Irland · Hauptstadt",
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "eingabe",
+    "art": "Karte",
+    "karte": "056",
+    "frage": "Wie heißt die Hauptstadt des markierten Landes?",
+    "antwort": [
+     "Brüssel",
+     "Bruxelles",
+     "Brussel"
+    ],
+    "erklaerung": "Markiert ist Belgien – Hauptstadt Brüssel.",
+    "stoff": 1,
+    "thema": "Belgien · Hauptstadt",
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "auswahl",
+    "art": "Region",
+    "frage": "Zu welcher Großregion gehört Luxemburg?",
+    "optionen": [
+     "Osteuropa",
+     "Westeuropa",
+     "Mitteleuropa",
+     "Nordeuropa"
+    ],
+    "antwort": "Westeuropa",
+    "erklaerung": "Luxemburg gehört zu Westeuropa.",
+    "stoff": 1,
+    "thema": "Luxemburg · Lage",
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "auswahl",
+    "art": "Richtig oder falsch",
+    "frage": "Stimmt das? Luxemburg ist die Hauptstadt von Luxemburg.",
+    "optionen": [
+     "richtig",
+     "falsch"
+    ],
+    "antwort": "richtig",
+    "erklaerung": "Richtig: Luxemburg ist die Hauptstadt von Luxemburg.",
+    "stoff": 1,
+    "thema": "Luxemburg · Hauptstadt",
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "eingabe",
+    "art": "Karte",
+    "karte": "040",
+    "frage": "Wie heißt das markierte Land? Tippe den Namen ein.",
+    "antwort": [
+     "Österreich"
+    ],
+    "erklaerung": "Das ist Österreich (Hauptstadt Wien).",
+    "stoff": 2,
+    "thema": "Österreich · Lage",
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "auswahl",
+    "art": "Hauptstadt",
+    "frage": "Welche dieser Hauptstädte liegt in Mitteleuropa?",
+    "optionen": [
+     "Dublin",
+     "London",
+     "Bern",
+     "Paris"
+    ],
+    "antwort": "Bern",
+    "erklaerung": "Bern ist die Hauptstadt von der Schweiz (Mitteleuropa).",
+    "stoff": 2,
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "auswahl",
+    "art": "Richtig oder falsch",
+    "frage": "Stimmt das? Warschau ist die Hauptstadt von Ungarn.",
+    "optionen": [
+     "richtig",
+     "falsch"
+    ],
+    "antwort": "falsch",
+    "erklaerung": "Falsch: Die Hauptstadt von Ungarn ist Budapest.",
+    "stoff": 2,
+    "thema": "Ungarn · Hauptstadt",
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "karte",
+    "art": "Karte",
+    "land": "438",
+    "frage": "Tippe auf der Karte auf: Liechtenstein",
+    "antwort": "Liechtenstein",
+    "erklaerung": "Liechtenstein liegt in Mitteleuropa – Hauptstadt Vaduz.",
+    "stoff": 2,
+    "thema": "Liechtenstein · Lage",
+    "sprache": "de-AT"
+   },
+   {
+    "typ": "auswahl",
+    "art": "Richtig oder falsch",
+    "frage": "Stimmt das? Warschau ist die Hauptstadt von Österreich.",
+    "optionen": [
+     "richtig",
+     "falsch"
+    ],
+    "antwort": "falsch",
+    "erklaerung": "Falsch: Die Hauptstadt von Österreich ist Wien.",
+    "stoff": 2,
+    "thema": "Österreich · Hauptstadt",
+    "sprache": "de-AT"
+   }
+  ]
+ },
+ "wissen": [
+  {
+   "titel": "1 · Osteuropa",
+   "kurz": "7 Länder – Lage, Hauptstädte, Nachbarn",
+   "karte": true,
+   "problem": "Teststoff „Osteuropa (mit Baltikum): Länder, Lage und Hauptstädte“ für die Wiederholung am Freitag 11.12. Grundlage: Europa-Wiederholung vom 23.11. und die Europakarte.",
+   "text": [
+    "Russland (Moskau), Ukraine (Kiew), Belarus (Minsk), Moldau (Chișinău), Estland (Tallinn), Lettland (Riga), Litauen (Vilnius).",
+    "Russland grenzt an Finnland, Norwegen, Estland, Lettland, Belarus, Ukraine.",
+    "Die Ukraine grenzt an Russland, Belarus, Polen, Slowakei, Ungarn, Rumänien, Moldau.",
+    "Belarus grenzt an Russland, Ukraine, Polen, Litauen, Lettland.",
+    "Moldau grenzt an Ukraine, Rumänien.",
+    "Estland grenzt an Russland, Lettland.",
+    "Lettland grenzt an Estland, Litauen, Russland, Belarus.",
+    "Litauen grenzt an Lettland, Belarus, Polen."
+   ],
+   "schritte": [
+    "Tippe auf der Karte jedes Land an und sag laut die Hauptstadt dazu.",
+    "Starte beim größten Land und arbeite dich zu den Nachbarn vor.",
+    "Übe dann mit dem Play-Knopf nur dieses Gebiet."
+   ],
+   "fehler": [
+    "Lettland und Litauen vertauschen – von Norden nach Süden: Estland, Lettland, Litauen.",
+    "Belarus heißt auch Weißrussland, Hauptstadt Minsk.",
+    "Moldau liegt zwischen Ukraine und Rumänien."
+   ],
+   "merke": "Osteuropa: Russland, Ukraine, Belarus, Moldau – dazu das Baltikum: Estland, Lettland, Litauen.",
+   "video": "Osteuropa Länder und Hauptstädte",
+   "stichworte": [
+    "Osteuropa",
+    "Russland",
+    "Ukraine",
+    "Belarus",
+    "Moldau",
+    "Estland",
+    "Lettland",
+    "Litauen"
+   ]
+  },
+  {
+   "titel": "2 · Westeuropa",
+   "kurz": "6 Länder – Lage, Hauptstädte, Nachbarn",
+   "karte": true,
+   "problem": "Teststoff „Westeuropa: Länder, Lage und Hauptstädte“ für die Wiederholung am Freitag 11.12. Grundlage: Europa-Wiederholung vom 23.11. und die Europakarte.",
+   "text": [
+    "Vereinigtes Königreich (London), Irland (Dublin), Frankreich (Paris), Belgien (Brüssel), Niederlande (Amsterdam), Luxemburg (Luxemburg).",
+    "Das Vereinigte Königreich grenzt an Irland.",
+    "Irland grenzt an Vereinigtes Königreich.",
+    "Frankreich grenzt an Belgien, Luxemburg, Deutschland, Schweiz, Italien, Spanien.",
+    "Belgien grenzt an Frankreich, Luxemburg, Deutschland, Niederlande.",
+    "Die Niederlande grenzen an Belgien, Deutschland.",
+    "Luxemburg grenzt an Belgien, Deutschland, Frankreich."
+   ],
+   "schritte": [
+    "Tippe auf der Karte jedes Land an und sag laut die Hauptstadt dazu.",
+    "Starte beim größten Land und arbeite dich zu den Nachbarn vor.",
+    "Übe dann mit dem Play-Knopf nur dieses Gebiet."
+   ],
+   "fehler": [
+    "Luxemburg: Land und Hauptstadt heißen gleich.",
+    "Die Hauptstadt der Niederlande ist Amsterdam.",
+    "Irland und Vereinigtes Königreich teilen sich eine Insel – nur diese eine Landgrenze."
+   ],
+   "merke": "Westeuropa: Vereinigtes Königreich, Irland, Frankreich, Belgien, Niederlande, Luxemburg.",
+   "video": "Westeuropa Länder und Hauptstädte",
+   "stichworte": [
+    "Westeuropa",
+    "Vereinigtes Königreich",
+    "Irland",
+    "Frankreich",
+    "Belgien",
+    "Niederlande",
+    "Luxemburg"
+   ]
+  },
+  {
+   "titel": "3 · Mitteleuropa",
+   "kurz": "9 Länder – Lage, Hauptstädte, Nachbarn",
+   "karte": true,
+   "problem": "Teststoff „Mitteleuropa: Länder, Lage und Hauptstädte“ für die Wiederholung am Freitag 11.12. Grundlage: Europa-Wiederholung vom 23.11. und die Europakarte.",
+   "text": [
+    "Deutschland (Berlin), Österreich (Wien), Schweiz (Bern), Liechtenstein (Vaduz), Polen (Warschau), Tschechien (Prag), Slowakei (Bratislava), Ungarn (Budapest), Slowenien (Ljubljana).",
+    "Deutschland grenzt an Dänemark, Polen, Tschechien, Österreich, Schweiz, Frankreich, Luxemburg, Belgien, Niederlande.",
+    "Österreich grenzt an Deutschland, Tschechien, Slowakei, Ungarn, Slowenien, Italien, Schweiz, Liechtenstein.",
+    "Die Schweiz grenzt an Deutschland, Österreich, Liechtenstein, Italien, Frankreich.",
+    "Liechtenstein grenzt an Schweiz, Österreich.",
+    "Polen grenzt an Deutschland, Tschechien, Slowakei, Ukraine, Belarus, Litauen.",
+    "Tschechien grenzt an Deutschland, Polen, Slowakei, Österreich.",
+    "Die Slowakei grenzt an Tschechien, Polen, Ukraine, Ungarn, Österreich.",
+    "Ungarn grenzt an Österreich, Slowakei, Ukraine, Rumänien, Serbien, Kroatien, Slowenien.",
+    "Slowenien grenzt an Österreich, Italien, Ungarn, Kroatien."
+   ],
+   "schritte": [
+    "Tippe auf der Karte jedes Land an und sag laut die Hauptstadt dazu.",
+    "Starte beim größten Land und arbeite dich zu den Nachbarn vor.",
+    "Übe dann mit dem Play-Knopf nur dieses Gebiet."
+   ],
+   "fehler": [
+    "Slowakei (Osten von Österreich, Bratislava) und Slowenien (Süden, Ljubljana) nicht verwechseln.",
+    "Schweiz – Hauptstadt Bern, nicht Zürich.",
+    "Liechtenstein liegt zwischen Schweiz und Österreich."
+   ],
+   "merke": "Österreich hat 8 Nachbarn: Deutschland, Tschechien, Slowakei, Ungarn, Slowenien, Italien, Schweiz, Liechtenstein.",
+   "video": "Mitteleuropa Länder und Hauptstädte",
+   "stichworte": [
+    "Mitteleuropa",
+    "Deutschland",
+    "Österreich",
+    "Schweiz",
+    "Liechtenstein",
+    "Polen",
+    "Tschechien",
+    "Slowakei",
+    "Ungarn",
+    "Slowenien"
+   ]
+  }
+ ],
+ "podcast": {
+  "titel": "Europa-Reise: Ost, West, Mitte",
+  "kurz": "Drei kurze Folgen zur Wiederholung am Freitag – am besten mit der Karte daneben.",
+  "kapitel": [
+   {
+    "titel": "Osteuropa und das Baltikum",
+    "text": "Hallo Valentin! Am Freitag ist die Wiederholung. Drei Gebiete kommen dran: Osteuropa, Westeuropa und Mitteleuropa.\nWir starten im Osten.\nDas größte Land ist Russland. Hauptstadt Moskau.\nSüdlich davon liegt die Ukraine. Hauptstadt Kiew.\nZwischen Russland, Ukraine und Polen liegt Belarus. Manche sagen Weißrussland. Hauptstadt Minsk.\nGanz klein, eingeklemmt zwischen Ukraine und Rumänien: Moldau. Die Hauptstadt heißt Chișinău. Sprich: Kischinau.\nJetzt hinauf zur Ostsee. Dort liegen die drei baltischen Staaten. Von Norden nach Süden: Estland, Lettland, Litauen.\nEstland hat Tallinn. Lettland hat Riga. Litauen hat Vilnius.\nAchtung, Falle! Lettland liegt in der Mitte. Litauen ganz unten.\nMerk dir: vier große Länder und drei kleine an der Ostsee. Sieben Länder für Osteuropa."
+   },
+   {
+    "titel": "Westeuropa",
+    "text": "Jetzt reisen wir in den Westen. Bis ans Meer.\nIm Atlantik liegen zwei Länder auf Inseln. Das Vereinigte Königreich mit London. Und Irland mit Dublin.\nDie beiden haben nur eine einzige Landgrenze. Die zwischen Irland und dem Vereinigten Königreich.\nAuf dem Festland ist Frankreich das größte Land. Hauptstadt Paris.\nNördlich davon drei kleine Länder. Belgien mit Brüssel. Die Niederlande mit Amsterdam. Und Luxemburg.\nLuxemburg ist leicht. Die Hauptstadt heißt auch Luxemburg.\nAchtung, Falle! Bei den Niederlanden ist es Amsterdam. Nicht eine andere große Stadt.\nSechs Länder hat Westeuropa. Zähl mit: Vereinigtes Königreich, Irland, Frankreich, Belgien, Niederlande, Luxemburg."
+   },
+   {
+    "titel": "Mitteleuropa – rund um Österreich",
+    "text": "Zum Schluss kommen wir nach Hause. Nach Mitteleuropa.\nÖsterreich, Hauptstadt Wien. Und rundherum unsere Nachbarn.\nIm Norden Deutschland mit Berlin. Und Tschechien mit Prag.\nIm Osten die Slowakei mit Bratislava. Und Ungarn mit Budapest.\nIm Westen die Schweiz mit Bern. Und das winzige Liechtenstein mit Vaduz.\nIm Süden Slowenien mit Ljubljana. Und Italien, aber das gehört zu Südeuropa.\nNördlich von Tschechien und der Slowakei liegt noch Polen. Hauptstadt Warschau.\nAchtung, Falle! Slowakei und Slowenien. Slowakei im Osten, Bratislava. Slowenien im Süden, Ljubljana.\nKurz zusammengefasst: Osteuropa hat sieben Länder, Westeuropa sechs, Mitteleuropa neun.\nÜbe jedes Gebiet mit seinem Play-Knopf. Dann machst du den Test zu jedem Gebiet. Und am Schluss den Gesamttest. Viel Erfolg am Freitag!"
+   }
+  ]
+ }
+}
