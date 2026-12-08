@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Valentin Geografie: Wiederholung Ost-, West- und Mitteleuropa (Fr 11.12.2026).
+"""Valentin Geografie: Wiederholung Mittel-, West-, Nord- und Südeuropa (Fr 11.12.2026; Osteuropa kommt nicht – Johannes 8.12.).
 
 Baut das Paket werkzeug/material/valentin/geografie/valentin-geo-regionen.json.
 Grundlage ist NUR das vorhandene Europa-Paket (valentin-geo-europa.json): dessen Länderliste
@@ -7,10 +7,12 @@ Grundlage ist NUR das vorhandene Europa-Paket (valentin-geo-europa.json): dessen
 SVG-Karte (europa.json). Lage-Fragen = Nachbarländer, wie sie auf der Karte zu sehen sind.
 
 Einteilung (wie im Europa-Paket vom 21.11.):
-  Osteuropa:   Russland, Ukraine, Belarus, Moldau + Baltikum (Estland, Lettland, Litauen)
-  Westeuropa:  Vereinigtes Königreich, Irland, Frankreich, Belgien, Niederlande, Luxemburg
   Mitteleuropa: Deutschland, Österreich, Schweiz, Liechtenstein, Polen, Tschechien, Slowakei, Ungarn, Slowenien
-Baltikum und Slowenien werden nicht nach der Region gefragt (Zuordnung schwankt).
+  Westeuropa:  Vereinigtes Königreich, Irland, Frankreich, Belgien, Niederlande, Luxemburg
+  Nordeuropa:  Island, Norwegen, Schweden, Finnland, Dänemark
+  Südeuropa:   Portugal, Spanien, Italien, Griechenland, Malta, Zypern + Südosteuropa (Kroatien, Bosnien und Herzegowina,
+               Serbien, Montenegro, Kosovo, Nordmazedonien, Albanien, Rumänien, Bulgarien)
+Slowenien und Südosteuropa werden nicht nach der Region gefragt (Zuordnung schwankt). Malta/Zypern ohne Kartenfragen (zu klein/abseits).
 
 Aufruf (aus lern-app/): python3 werkzeug/valentin_geo_regionen.py && python3 werkzeug/fragen_bauen.py
 """
@@ -37,19 +39,42 @@ Nom = lambda n: nom(n)[0].upper() + nom(n)[1:]
 lv = lambda n: LAND_VAR.get(n, [n])
 hs = lambda n: LAND[n]["hauptstadt"]
 
+SUEDOST = ["Kroatien", "Bosnien und Herzegowina", "Serbien", "Montenegro", "Kosovo", "Nordmazedonien", "Albanien", "Rumänien", "Bulgarien"]
 REG = {
-    "Osteuropa": ["Russland", "Ukraine", "Belarus", "Moldau", "Estland", "Lettland", "Litauen"],
-    "Westeuropa": ["Vereinigtes Königreich", "Irland", "Frankreich", "Belgien", "Niederlande", "Luxemburg"],
     "Mitteleuropa": ["Deutschland", "Österreich", "Schweiz", "Liechtenstein", "Polen", "Tschechien", "Slowakei", "Ungarn", "Slowenien"],
+    "Westeuropa": ["Vereinigtes Königreich", "Irland", "Frankreich", "Belgien", "Niederlande", "Luxemburg"],
+    "Nordeuropa": ["Island", "Norwegen", "Schweden", "Finnland", "Dänemark"],
+    "Südeuropa": ["Portugal", "Spanien", "Italien", "Griechenland", "Malta", "Zypern"] + SUEDOST,
 }
-OHNE_REGIONSFRAGE = {"Estland", "Lettland", "Litauen", "Slowenien"}
-NORD = ["Island", "Norwegen", "Schweden", "Finnland", "Dänemark"]
+OHNE_REGIONSFRAGE = {"Slowenien"} | set(SUEDOST)
+OHNE_KARTE = {"Malta", "Zypern"}
+OST = ["Russland", "Ukraine", "Belarus", "Moldau"]  # nur als Ablenker („gehört nicht dazu“)
+NORD = []
 REGION_VON = {n: r for r, ls in REG.items() for n in ls}
-for n in NORD: REGION_VON[n] = "Nordeuropa"
-STOFF = {"Osteuropa": 0, "Westeuropa": 1, "Mitteleuropa": 2}
+for n in OST: REGION_VON[n] = "Osteuropa"
+STOFF = {r: i for i, r in enumerate(REG)}
+REGIONEN = list(REG)
 
 # Nachbarländer (Landgrenzen, wie auf der Karte); UNKLAR = Grenze nur über Kaliningrad → nie als Ablenker
 NACHBAR = {
+    "Island": [], "Malta": [], "Zypern": [],
+    "Norwegen": ["Schweden", "Finnland", "Russland"],
+    "Schweden": ["Norwegen", "Finnland"],
+    "Finnland": ["Schweden", "Norwegen", "Russland"],
+    "Dänemark": ["Deutschland"],
+    "Portugal": ["Spanien"],
+    "Spanien": ["Portugal", "Frankreich"],
+    "Italien": ["Frankreich", "Schweiz", "Österreich", "Slowenien"],
+    "Griechenland": ["Albanien", "Nordmazedonien", "Bulgarien"],
+    "Kroatien": ["Slowenien", "Ungarn", "Serbien", "Bosnien und Herzegowina", "Montenegro"],
+    "Bosnien und Herzegowina": ["Kroatien", "Serbien", "Montenegro"],
+    "Serbien": ["Ungarn", "Rumänien", "Bulgarien", "Nordmazedonien", "Kosovo", "Montenegro", "Bosnien und Herzegowina", "Kroatien"],
+    "Montenegro": ["Kroatien", "Bosnien und Herzegowina", "Serbien", "Kosovo", "Albanien"],
+    "Kosovo": ["Serbien", "Montenegro", "Albanien", "Nordmazedonien"],
+    "Nordmazedonien": ["Kosovo", "Serbien", "Bulgarien", "Griechenland", "Albanien"],
+    "Albanien": ["Montenegro", "Kosovo", "Nordmazedonien", "Griechenland"],
+    "Rumänien": ["Ungarn", "Ukraine", "Moldau", "Bulgarien", "Serbien"],
+    "Bulgarien": ["Rumänien", "Serbien", "Nordmazedonien", "Griechenland"],
     "Russland": ["Finnland", "Norwegen", "Estland", "Lettland", "Belarus", "Ukraine"],
     "Ukraine": ["Russland", "Belarus", "Polen", "Slowakei", "Ungarn", "Rumänien", "Moldau"],
     "Belarus": ["Russland", "Ukraine", "Polen", "Litauen", "Lettland"],
@@ -87,10 +112,9 @@ def land_fragen(n, reg):
     st, cap, cid = STOFF[reg], hs(n), LAND[n]["id"]
     andere = [x for x in REG[reg] if x != n]
     caps_reg = [hs(x) for x in andere]
-    caps_alle = [hs(x) for x in REG["Osteuropa"] + REG["Westeuropa"] + REG["Mitteleuropa"] + NORD if x != n]
     L, H = f"{n} · Lage", f"{n} · Hauptstadt"
     q = []
-    e = f"{Nom(n)} liegt in {reg} – Hauptstadt {cap}." if n not in OHNE_REGIONSFRAGE else f"{Nom(n)} – Hauptstadt {cap}." + (" Baltikum." if n in ("Estland", "Lettland", "Litauen") else "")
+    e = f"{Nom(n)} liegt in {reg} – Hauptstadt {cap}." if n not in OHNE_REGIONSFRAGE else f"{Nom(n)} – Hauptstadt {cap}." + (" Südosteuropa." if n in SUEDOST else "")
     # Lage auf der Karte
     q.append(frage(typ="karte", art="Karte", land=cid, frage=f"Tippe auf der Karte auf: {n}", antwort=n, erklaerung=e, stoff=st, thema=L))
     q.append(frage(typ="karte", art="Karte", land=cid, frage=f"Tippe auf das Land mit der Hauptstadt {cap}.", antwort=n, erklaerung=f"{cap} ist die Hauptstadt {von(n)}.", stoff=st, thema=L))
@@ -98,6 +122,7 @@ def land_fragen(n, reg):
     q.append(frage(typ="eingabe", art="Karte", karte=cid, frage="Wie heißt das markierte Land? Tippe den Namen ein.", antwort=lv(n), erklaerung=f"Das ist {nom(n)} (Hauptstadt {cap}).", stoff=st, thema=L))
     q.append(frage(typ="auswahl", art="Karte", karte=cid, frage="Welche Hauptstadt hat das markierte Land?", optionen=opts(cap, caps_reg), antwort=cap, erklaerung=f"Markiert ist {nom(n)} – Hauptstadt {cap}.", stoff=st, thema=H))
     q.append(frage(typ="eingabe", art="Karte", karte=cid, frage="Wie heißt die Hauptstadt des markierten Landes?", antwort=CAP[n], erklaerung=f"Markiert ist {nom(n)} – Hauptstadt {cap}.", stoff=st, thema=H))
+    if n in OHNE_KARTE: q = []
     # Hauptstadt
     q.append(frage(typ="eingabe", art="Hauptstadt", frage=f"Wie heißt die Hauptstadt {von(n)}?", antwort=CAP[n], erklaerung=f"Die Hauptstadt {von(n)} ist {cap}.", stoff=st, thema=H))
     q.append(frage(typ="auswahl", art="Hauptstadt", frage=f"Welche Stadt ist die Hauptstadt {von(n)}?", optionen=opts(cap, caps_reg), antwort=cap, erklaerung=f"Die Hauptstadt {von(n)} ist {cap}.", stoff=st, thema=H))
@@ -108,8 +133,8 @@ def land_fragen(n, reg):
         q.append(frage(typ="auswahl", art="Richtig oder falsch", frage=f"Stimmt das? {falsch} ist die Hauptstadt {von(n)}.", optionen=["richtig", "falsch"], antwort="falsch", erklaerung=f"Falsch: Die Hauptstadt {von(n)} ist {cap}.", stoff=st, thema=H))
     # Region
     if n not in OHNE_REGIONSFRAGE:
-        q.append(frage(typ="auswahl", art="Region", frage=f"Zu welcher Großregion gehört {nom(n)}?", optionen=["Osteuropa", "Westeuropa", "Mitteleuropa", "Nordeuropa"], antwort=reg, erklaerung=f"{Nom(n)} gehört zu {reg}.", stoff=st, thema=L))
-        falsch = R.choice([r for r in ("Osteuropa", "Westeuropa", "Mitteleuropa") if r != reg])
+        q.append(frage(typ="auswahl", art="Region", frage=f"Zu welcher Großregion gehört {nom(n)}?", optionen=REGIONEN, antwort=reg, erklaerung=f"{Nom(n)} gehört zu {reg}.", stoff=st, thema=L))
+        falsch = R.choice([r for r in REGIONEN if r != reg])
         q.append(frage(typ="auswahl", art="Richtig oder falsch", frage=f"Stimmt das? {Nom(n)} gehört zu {falsch}.", optionen=["richtig", "falsch"], antwort="falsch", erklaerung=f"Falsch: {Nom(n)} gehört zu {reg}.", stoff=st, thema=L))
     # Nachbarn (Lage)
     nb = NACHBAR[n]
@@ -127,7 +152,7 @@ def land_fragen(n, reg):
 def kern(n):
     w = {"Vereinigtes Königreich": "königreich|koenigreich|großbritannien|grossbritannien|england|uk\\b", "Belarus": "belarus|weißrussland|weissrussland",
          "Moldau": "moldau|moldawien|moldova", "Niederlande": "niederlande|holland", "Österreich": "österreich|oesterreich|osterreich",
-         "Tschechien": "tschech", "Dänemark": "dänemark|daenemark|danemark", "Slowakei": "slowak", "Slowenien": "slowen", "Schweiz": "schweiz"}.get(n, n.lower()[:6])
+         "Tschechien": "tschech", "Rumänien": "rumän|ruman", "Bosnien und Herzegowina": "bosni", "Nordmazedonien": "mazedon", "Griechenland": "griech", "Dänemark": "dänemark|daenemark|danemark", "Slowakei": "slowak", "Slowenien": "slowen", "Schweiz": "schweiz"}.get(n, n.lower()[:6])
     return {"t": n, "w": [w]}
 
 def kern_hs(n):
@@ -137,7 +162,7 @@ def region_fragen(reg):
     st, ls = STOFF[reg], REG[reg]
     q = []
     klar = [x for x in ls if x not in OHNE_REGIONSFRAGE]
-    fremd = [x for r, l in REG.items() if r != reg for x in l if x not in OHNE_REGIONSFRAGE] + NORD
+    fremd = [x for r, l in REG.items() if r != reg for x in l if x not in OHNE_REGIONSFRAGE] + OST
     # Wer gehört nicht dazu?
     kombis = list(itertools.combinations(klar, 3)); R.shuffle(kombis)
     fr = fremd[:]; R.shuffle(fr)
@@ -157,8 +182,8 @@ def region_fragen(reg):
         q.append(frage(typ="auswahl", art="Hauptstadt", frage=f"Welche dieser Hauptstädte liegt in {reg}?", optionen=o, antwort=hs(x),
                        erklaerung=f"{hs(x)} ist die Hauptstadt {von(x)} ({reg}).", stoff=st))
     # Offene Fragen
-    mind = max(3, len(ls) - 2)
-    extra = " (mit dem Baltikum)" if reg == "Osteuropa" else ""
+    mind = max(3, len(ls) - 2) if len(ls) < 10 else len(ls) - 4
+    extra = " (mit Südosteuropa)" if reg == "Südeuropa" else ""
     q.append(frage(typ="offen", art="Frei antworten", frage=f"Nenne die Länder von {reg}{extra}.", kern=[kern(x) for x in ls], mindest=mind,
                    muster=f"{', '.join(ls[:-1])} und {ls[-1]}.", antwort=f"{', '.join(ls[:-1])} und {ls[-1]}.", stoff=st))
     q.append(frage(typ="offen", art="Frei antworten", frage=f"Nenne die Hauptstädte der Länder von {reg}{extra}.", kern=[kern_hs(x) for x in ls], mindest=mind,
@@ -195,57 +220,63 @@ def grundstock(stoffe, n):
             if len([o for o in out if o["stoff"] == st]) >= n: break
     return out
 
-PUNKTE = ["Osteuropa (mit Baltikum): Länder, Lage und Hauptstädte",
+PUNKTE = ["Mitteleuropa: Länder, Lage und Hauptstädte",
           "Westeuropa: Länder, Lage und Hauptstädte",
-          "Mitteleuropa: Länder, Lage und Hauptstädte"]
+          "Nordeuropa: Länder, Lage und Hauptstädte",
+          "Südeuropa (mit Südosteuropa): Länder, Lage und Hauptstädte"]
 
 def karte_wissen(reg, i):
     ls = REG[reg]
-    nb_txt = [f"{Nom(x)} grenzt an {', '.join(NACHBAR[x])}." for x in ls]
+    nb_txt = [f"{Nom(x)} grenzt an {', '.join(NACHBAR[x])}." if NACHBAR[x] else f"{Nom(x)} ist eine Insel – keine Landgrenze." for x in ls]
     return {"titel": f"{i + 1} · {reg}", "kurz": f"{len(ls)} Länder – Lage, Hauptstädte, Nachbarn", "karte": True,
             "problem": f"Teststoff „{PUNKTE[i]}“ für die Wiederholung am Freitag 11.12. Grundlage: Europa-Wiederholung vom 23.11. und die Europakarte.",
             "text": [", ".join(f"{x} ({hs(x)})" for x in ls) + "."] + nb_txt,
             "schritte": ["Tippe auf der Karte jedes Land an und sag laut die Hauptstadt dazu.", "Starte beim größten Land und arbeite dich zu den Nachbarn vor.", "Übe dann mit dem Play-Knopf nur dieses Gebiet."],
-            "fehler": {"Osteuropa": ["Lettland und Litauen vertauschen – von Norden nach Süden: Estland, Lettland, Litauen.", "Belarus heißt auch Weißrussland, Hauptstadt Minsk.", "Moldau liegt zwischen Ukraine und Rumänien."],
+            "fehler": {"Nordeuropa": ["Schweden und Schweiz verwechseln – Schweden liegt im Norden, Hauptstadt Stockholm.", "Norwegen ist der lange Streifen am Meer (Oslo), Schweden liegt daneben (Stockholm).", "Island ist eine Insel weit draußen im Atlantik."],
+                       "Südeuropa": ["Malta und Zypern sind kleine Inseln im Mittelmeer.", "Slowakei/Slowenien nicht mit Serbien verwechseln – Serbien: Belgrad.", "Kosovo (Priština) und Nordmazedonien (Skopje) liegen nebeneinander."],
                        "Westeuropa": ["Luxemburg: Land und Hauptstadt heißen gleich.", "Die Hauptstadt der Niederlande ist Amsterdam.", "Irland und Vereinigtes Königreich teilen sich eine Insel – nur diese eine Landgrenze."],
                        "Mitteleuropa": ["Slowakei (Osten von Österreich, Bratislava) und Slowenien (Süden, Ljubljana) nicht verwechseln.", "Schweiz – Hauptstadt Bern, nicht Zürich.", "Liechtenstein liegt zwischen Schweiz und Österreich."]}[reg],
-            "merke": {"Osteuropa": "Osteuropa: Russland, Ukraine, Belarus, Moldau – dazu das Baltikum: Estland, Lettland, Litauen.",
+            "merke": {"Nordeuropa": "Nordeuropa: Island, Norwegen, Schweden, Finnland, Dänemark.",
+                      "Südeuropa": "Südeuropa: Portugal, Spanien, Italien, Griechenland, Malta, Zypern – dazu Südosteuropa auf dem Balkan.",
                       "Westeuropa": "Westeuropa: Vereinigtes Königreich, Irland, Frankreich, Belgien, Niederlande, Luxemburg.",
                       "Mitteleuropa": "Österreich hat 8 Nachbarn: Deutschland, Tschechien, Slowakei, Ungarn, Slowenien, Italien, Schweiz, Liechtenstein."}[reg],
             "video": f"{reg} Länder und Hauptstädte", "stichworte": [reg] + ls}
 
 POD = [
- {"titel": "Osteuropa und das Baltikum", "text":
-  "Hallo Valentin! Am Freitag ist die Wiederholung. Drei Gebiete kommen dran: Osteuropa, Westeuropa und Mitteleuropa.\nWir starten im Osten.\n"
-  "Das größte Land ist Russland. Hauptstadt Moskau.\nSüdlich davon liegt die Ukraine. Hauptstadt Kiew.\nZwischen Russland, Ukraine und Polen liegt Belarus. Manche sagen Weißrussland. Hauptstadt Minsk.\n"
-  "Ganz klein, eingeklemmt zwischen Ukraine und Rumänien: Moldau. Die Hauptstadt heißt Chișinău. Sprich: Kischinau.\n"
-  "Jetzt hinauf zur Ostsee. Dort liegen die drei baltischen Staaten. Von Norden nach Süden: Estland, Lettland, Litauen.\nEstland hat Tallinn. Lettland hat Riga. Litauen hat Vilnius.\n"
-  "Achtung, Falle! Lettland liegt in der Mitte. Litauen ganz unten.\nMerk dir: vier große Länder und drei kleine an der Ostsee. Sieben Länder für Osteuropa."},
+ {"titel": "Mitteleuropa – rund um Österreich", "text":
+  "Hallo Valentin! Am Freitag ist die Wiederholung. Vier Gebiete kommen dran: Mitteleuropa, Westeuropa, Nordeuropa und Südeuropa.\nWir starten zu Hause. In Mitteleuropa.\n"
+  "Österreich, Hauptstadt Wien. Und rundherum unsere Nachbarn.\nIm Norden Deutschland mit Berlin. Und Tschechien mit Prag.\nIm Osten die Slowakei mit Bratislava. Und Ungarn mit Budapest.\n"
+  "Im Westen die Schweiz mit Bern. Und das winzige Liechtenstein mit Vaduz.\nIm Süden Slowenien mit Ljubljana. Und Italien, das gehört aber schon zu Südeuropa.\n"
+  "Nördlich von Tschechien und der Slowakei liegt noch Polen. Hauptstadt Warschau.\nAchtung, Falle! Slowakei und Slowenien. Slowakei im Osten, Bratislava. Slowenien im Süden, Ljubljana.\nNeun Länder hat Mitteleuropa."},
  {"titel": "Westeuropa", "text":
   "Jetzt reisen wir in den Westen. Bis ans Meer.\nIm Atlantik liegen zwei Länder auf Inseln. Das Vereinigte Königreich mit London. Und Irland mit Dublin.\n"
   "Die beiden haben nur eine einzige Landgrenze. Die zwischen Irland und dem Vereinigten Königreich.\n"
   "Auf dem Festland ist Frankreich das größte Land. Hauptstadt Paris.\nNördlich davon drei kleine Länder. Belgien mit Brüssel. Die Niederlande mit Amsterdam. Und Luxemburg.\n"
-  "Luxemburg ist leicht. Die Hauptstadt heißt auch Luxemburg.\nAchtung, Falle! Bei den Niederlanden ist es Amsterdam. Nicht eine andere große Stadt.\n"
-  "Sechs Länder hat Westeuropa. Zähl mit: Vereinigtes Königreich, Irland, Frankreich, Belgien, Niederlande, Luxemburg."},
- {"titel": "Mitteleuropa – rund um Österreich", "text":
-  "Zum Schluss kommen wir nach Hause. Nach Mitteleuropa.\nÖsterreich, Hauptstadt Wien. Und rundherum unsere Nachbarn.\n"
-  "Im Norden Deutschland mit Berlin. Und Tschechien mit Prag.\nIm Osten die Slowakei mit Bratislava. Und Ungarn mit Budapest.\nIm Westen die Schweiz mit Bern. Und das winzige Liechtenstein mit Vaduz.\n"
-  "Im Süden Slowenien mit Ljubljana. Und Italien, aber das gehört zu Südeuropa.\nNördlich von Tschechien und der Slowakei liegt noch Polen. Hauptstadt Warschau.\n"
-  "Achtung, Falle! Slowakei und Slowenien. Slowakei im Osten, Bratislava. Slowenien im Süden, Ljubljana.\n"
-  "Kurz zusammengefasst: Osteuropa hat sieben Länder, Westeuropa sechs, Mitteleuropa neun.\nÜbe jedes Gebiet mit seinem Play-Knopf. Dann machst du den Test zu jedem Gebiet. Und am Schluss den Gesamttest. Viel Erfolg am Freitag!"},
+  "Luxemburg ist leicht. Die Hauptstadt heißt auch Luxemburg.\nSechs Länder hat Westeuropa. Zähl mit: Vereinigtes Königreich, Irland, Frankreich, Belgien, Niederlande, Luxemburg."},
+ {"titel": "Nordeuropa", "text":
+  "Jetzt geht es nach Norden. Über Deutschland kommen wir nach Dänemark. Hauptstadt Kopenhagen.\n"
+  "Dann übers Meer nach Skandinavien. Auf der großen Halbinsel liegen Norwegen und Schweden.\nNorwegen ist der lange Streifen am Meer, Hauptstadt Oslo. Schweden liegt daneben, Hauptstadt Stockholm.\n"
+  "Rechts davon kommt Finnland. Hauptstadt Helsinki.\nUnd ganz weit draußen im Atlantik liegt die Insel Island. Hauptstadt Reykjavík.\n"
+  "Achtung, Falle! Schweden und Schweiz klingen ähnlich. Schweden ist im Norden, die Schweiz in Mitteleuropa.\nFünf Länder hat Nordeuropa."},
+ {"titel": "Südeuropa und der Balkan", "text":
+  "Zum Schluss in den warmen Süden. Ans Mittelmeer.\nGanz im Westen liegt Portugal mit Lissabon. Daneben Spanien mit Madrid.\nDann der Stiefel: Italien mit Rom. Und im Osten Griechenland mit Athen.\n"
+  "Im Meer liegen zwei kleine Inselstaaten. Malta mit Valletta. Und Zypern mit Nikosia.\n"
+  "Auf der Balkanhalbinsel, also in Südosteuropa, gibt es viele Länder. Kroatien mit Zagreb. Bosnien und Herzegowina mit Sarajevo. Serbien mit Belgrad.\n"
+  "Montenegro mit Podgorica. Kosovo mit Priština. Nordmazedonien mit Skopje. Albanien mit Tirana.\nUnd am Schwarzen Meer Rumänien mit Bukarest und Bulgarien mit Sofia.\n"
+  "Kurz zusammengefasst: Mitteleuropa neun Länder, Westeuropa sechs, Nordeuropa fünf, Südeuropa mit dem Balkan fünfzehn.\nÜbe jedes Gebiet mit seinem Play-Knopf. Dann machst du den Test zu jedem Gebiet. Und am Schluss den Probetest. Viel Erfolg am Freitag!"},
 ]
 
 paket = {
     "paket": "valentin-geo-regionen",
-    "kapitel": "Wiederholung Ost-, West- und Mitteleuropa",
+    "kapitel": "Wiederholung Mittel-, West-, Nord- und Südeuropa",
     "datum": "2026-12-08",
     "quelle": "Europa-Wiederholung vom 23.11. (Länder, Hauptstädte, Regionen) und Europakarte der App",
-    "teststoff": {"termin": "2026-12-11", "titel": "Wiederholung Ost-, West- und Mitteleuropa", "quelle": "Angabe von Papa (8.12.)", "punkte": PUNKTE},
-    "bereichstests": [{"titel": "Test: Osteuropa", "stoff": [0], "n": 10}, {"titel": "Test: Westeuropa", "stoff": [1], "n": 10}, {"titel": "Test: Mitteleuropa", "stoff": [2], "n": 10}],
+    "teststoff": {"termin": "2026-12-11", "titel": "Wiederholung Mittel-, West-, Nord- und Südeuropa", "quelle": "Angabe von Papa (8.12.)", "punkte": PUNKTE},
+    "bereichstests": [{"titel": f"Test: {r}", "stoff": [i], "n": 10} for i, r in enumerate(REG)],
     "fragen": fragen,
-    "test": {"titel": "Probetest Ost-, West- und Mitteleuropa", "fragen": grundstock([0, 1, 2], 5)},
+    "test": {"titel": "Probetest Mittel-, West-, Nord- und Südeuropa", "fragen": grundstock([0, 1, 2, 3], 4)},
     "wissen": [karte_wissen(r, i) for i, r in enumerate(REG)],
-    "podcast": {"titel": "Europa-Reise: Ost, West, Mitte", "kurz": "Drei kurze Folgen zur Wiederholung am Freitag – am besten mit der Karte daneben.", "kapitel": POD},
+    "podcast": {"titel": "Europa-Reise: Mitte, West, Nord, Süd", "kurz": "Drei kurze Folgen zur Wiederholung am Freitag – am besten mit der Karte daneben.", "kapitel": POD},
 }
 txt = json.dumps(paket, ensure_ascii=False, indent=1)
 for a, b in [("Die Niederlande gehört", "Die Niederlande gehören"), ("gehört die Niederlande", "gehören die Niederlande"), ("Die Niederlande liegt", "Die Niederlande liegen"),
