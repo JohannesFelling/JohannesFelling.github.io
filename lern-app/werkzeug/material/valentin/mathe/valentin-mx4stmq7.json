@@ -2908,6 +2908,1282 @@
    "erklaerung": "",
    "stoff": 6,
    "sprache": "de-AT"
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 11/6 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "1 5/6",
+    "1 5 / 6"
+   ],
+   "erklaerung": "11 : 6 = 1 Rest 5 → 1 5/6. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 7/3 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "2 1/3",
+    "2 1 / 3"
+   ],
+   "erklaerung": "7 : 3 = 2 Rest 1 → 2 1/3. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 9/2 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "4 1/2",
+    "4 1 / 2"
+   ],
+   "erklaerung": "9 : 2 = 4 Rest 1 → 4 1/2. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 37/31 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "1 6/31",
+    "1 6 / 31"
+   ],
+   "erklaerung": "37 : 31 = 1 Rest 6 → 1 6/31. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 49/20 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "2 9/20",
+    "2 9 / 20"
+   ],
+   "erklaerung": "49 : 20 = 2 Rest 9 → 2 9/20. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 7/6 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "1 1/6",
+    "1 1 / 6"
+   ],
+   "erklaerung": "7 : 6 = 1 Rest 1 → 1 1/6. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 15/12 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "1 3/12",
+    "1 3 / 12"
+   ],
+   "erklaerung": "15 : 12 = 1 Rest 3 → 1 3/12. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 10/6 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "1 4/6",
+    "1 4 / 6"
+   ],
+   "erklaerung": "10 : 6 = 1 Rest 4 → 1 4/6. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 13/4 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "3 1/4",
+    "3 1 / 4"
+   ],
+   "erklaerung": "13 : 4 = 3 Rest 1 → 3 1/4. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 23/5 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "4 3/5",
+    "4 3 / 5"
+   ],
+   "erklaerung": "23 : 5 = 4 Rest 3 → 4 3/5. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 29/8 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "3 5/8",
+    "3 5 / 8"
+   ],
+   "erklaerung": "29 : 8 = 3 Rest 5 → 3 5/8. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 17/3 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "5 2/3",
+    "5 2 / 3"
+   ],
+   "erklaerung": "17 : 3 = 5 Rest 2 → 5 2/3. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 41/9 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "4 5/9",
+    "4 5 / 9"
+   ],
+   "erklaerung": "41 : 9 = 4 Rest 5 → 4 5/9. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 26/7 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "3 5/7",
+    "3 5 / 7"
+   ],
+   "erklaerung": "26 : 7 = 3 Rest 5 → 3 5/7. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 19/2 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "9 1/2",
+    "9 1 / 2"
+   ],
+   "erklaerung": "19 : 2 = 9 Rest 1 → 9 1/2. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 33/10 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "3 3/10",
+    "3 3 / 10"
+   ],
+   "erklaerung": "33 : 10 = 3 Rest 3 → 3 3/10. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 47/6 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "7 5/6",
+    "7 5 / 6"
+   ],
+   "erklaerung": "47 : 6 = 7 Rest 5 → 7 5/6. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 55/12 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "4 7/12",
+    "4 7 / 12"
+   ],
+   "erklaerung": "55 : 12 = 4 Rest 7 → 4 7/12. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 61/11 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "5 6/11",
+    "5 6 / 11"
+   ],
+   "erklaerung": "61 : 11 = 5 Rest 6 → 5 6/11. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Division mit Rest",
+   "frage": "Verwandle 38/5 in eine gemischte Zahl (Zähler durch Nenner dividieren).",
+   "antwort": [
+    "7 3/5",
+    "7 3 / 5"
+   ],
+   "erklaerung": "38 : 5 = 7 Rest 3 → 7 3/5. Schulheft „Bruchzahlen“: „Man muss den Zähler durch den Nenner dividieren.“",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 1 5/11 in einen unechten Bruch.",
+   "antwort": [
+    "16/11",
+    "16 / 11"
+   ],
+   "erklaerung": "1 · 11 + 5 = 16 → 16/11. Schulheft „Bruchzahlen“: Man muss das Ganze in Zähler des Nenners umwandeln.",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 2 4/7 in einen unechten Bruch.",
+   "antwort": [
+    "18/7",
+    "18 / 7"
+   ],
+   "erklaerung": "2 · 7 + 4 = 18 → 18/7. Schulheft „Bruchzahlen“: Man muss das Ganze in Zähler des Nenners umwandeln.",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 3 2/5 in einen unechten Bruch.",
+   "antwort": [
+    "17/5",
+    "17 / 5"
+   ],
+   "erklaerung": "3 · 5 + 2 = 17 → 17/5. Schulheft „Bruchzahlen“: Man muss das Ganze in Zähler des Nenners umwandeln.",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 1 2/3 in einen unechten Bruch.",
+   "antwort": [
+    "5/3",
+    "5 / 3"
+   ],
+   "erklaerung": "1 · 3 + 2 = 5 → 5/3. Schulheft „Bruchzahlen“: Man muss das Ganze in Zähler des Nenners umwandeln.",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 1 3/4 in einen unechten Bruch.",
+   "antwort": [
+    "7/4",
+    "7 / 4"
+   ],
+   "erklaerung": "1 · 4 + 3 = 7 → 7/4. Schulheft „Bruchzahlen“: Man muss das Ganze in Zähler des Nenners umwandeln.",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 4 1/6 in einen unechten Bruch.",
+   "antwort": [
+    "25/6",
+    "25 / 6"
+   ],
+   "erklaerung": "4 · 6 + 1 = 25 → 25/6. Schulheft „Bruchzahlen“: Man muss das Ganze in Zähler des Nenners umwandeln.",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 2 5/9 in einen unechten Bruch.",
+   "antwort": [
+    "23/9",
+    "23 / 9"
+   ],
+   "erklaerung": "2 · 9 + 5 = 23 → 23/9. Schulheft „Bruchzahlen“: Man muss das Ganze in Zähler des Nenners umwandeln.",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 5 3/8 in einen unechten Bruch.",
+   "antwort": [
+    "43/8",
+    "43 / 8"
+   ],
+   "erklaerung": "5 · 8 + 3 = 43 → 43/8. Schulheft „Bruchzahlen“: Man muss das Ganze in Zähler des Nenners umwandeln.",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 3 7/10 in einen unechten Bruch.",
+   "antwort": [
+    "37/10",
+    "37 / 10"
+   ],
+   "erklaerung": "3 · 10 + 7 = 37 → 37/10. Schulheft „Bruchzahlen“: Man muss das Ganze in Zähler des Nenners umwandeln.",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "In unechten Bruch",
+   "frage": "Verwandle 6 2/3 in einen unechten Bruch.",
+   "antwort": [
+    "20/3",
+    "20 / 3"
+   ],
+   "erklaerung": "6 · 3 + 2 = 20 → 20/3. Schulheft „Bruchzahlen“: Man muss das Ganze in Zähler des Nenners umwandeln.",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Fehler finden",
+   "frage": "Im Heft steht 6/4 = 1 2/6. Was ist richtig?",
+   "optionen": [
+    "6/4 = 1 2/6",
+    "6/4 = 1 2/4",
+    "6/4 = 2 1/4",
+    "6/4 = 1 4/6"
+   ],
+   "antwort": "6/4 = 1 2/4",
+   "erklaerung": "6 : 4 = 1 Rest 2 → 1 2/4 (der Nenner bleibt 4). Im Heft hat sich ein Schreibfehler eingeschlichen.",
+   "stoff": 3,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Ordnen",
+   "frage": "Ordne der Größe nach (kleinster zuerst): 2/3, 2/10, 2/8, 2/6",
+   "optionen": [
+    "2/3 < 2/6 < 2/8 < 2/10",
+    "2/8 < 2/10 < 2/3 < 2/6",
+    "2/10 < 2/8 < 2/6 < 2/3"
+   ],
+   "antwort": "2/10 < 2/8 < 2/6 < 2/3",
+   "erklaerung": "Gleicher zähler: Der Bruch mit dem größeren Nenner ist kleiner – das Ganze ist in mehr Teile geteilt. Schulheft „Bruchzahlen“, „Das Vergleichen von Bruchzahlen“.",
+   "stoff": 4,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Ordnen",
+   "frage": "Ordne der Größe nach (kleinster zuerst): 3/4, 3/15, 3/2, 3/9",
+   "optionen": [
+    "3/9 < 3/15 < 3/2 < 3/4",
+    "3/15 < 3/9 < 3/4 < 3/2",
+    "3/2 < 3/4 < 3/9 < 3/15"
+   ],
+   "antwort": "3/15 < 3/9 < 3/4 < 3/2",
+   "erklaerung": "Gleicher zähler: Der Bruch mit dem größeren Nenner ist kleiner – das Ganze ist in mehr Teile geteilt. Schulheft „Bruchzahlen“, „Das Vergleichen von Bruchzahlen“.",
+   "stoff": 4,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Ordnen",
+   "frage": "Ordne der Größe nach (kleinster zuerst): 4/8, 3/8, 7/8, 1/8",
+   "optionen": [
+    "7/8 < 4/8 < 3/8 < 1/8",
+    "3/8 < 1/8 < 7/8 < 4/8",
+    "1/8 < 3/8 < 4/8 < 7/8"
+   ],
+   "antwort": "1/8 < 3/8 < 4/8 < 7/8",
+   "erklaerung": "Gleicher nenner: Der Bruch mit dem kleineren Zähler ist kleiner. Schulheft „Bruchzahlen“, „Das Vergleichen von Bruchzahlen“.",
+   "stoff": 4,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Ordnen",
+   "frage": "Ordne der Größe nach (kleinster zuerst): 5/6, 4/6, 1/6, 2/6",
+   "optionen": [
+    "5/6 < 4/6 < 2/6 < 1/6",
+    "1/6 < 2/6 < 4/6 < 5/6",
+    "2/6 < 1/6 < 5/6 < 4/6"
+   ],
+   "antwort": "1/6 < 2/6 < 4/6 < 5/6",
+   "erklaerung": "Gleicher nenner: Der Bruch mit dem kleineren Zähler ist kleiner. Schulheft „Bruchzahlen“, „Das Vergleichen von Bruchzahlen“.",
+   "stoff": 4,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Ordnen",
+   "frage": "Ordne der Größe nach (kleinster zuerst): 5/3, 5/12, 5/9, 5/7",
+   "optionen": [
+    "5/9 < 5/12 < 5/3 < 5/7",
+    "5/3 < 5/7 < 5/9 < 5/12",
+    "5/12 < 5/9 < 5/7 < 5/3"
+   ],
+   "antwort": "5/12 < 5/9 < 5/7 < 5/3",
+   "erklaerung": "Gleicher zähler: Der Bruch mit dem größeren Nenner ist kleiner – das Ganze ist in mehr Teile geteilt. Schulheft „Bruchzahlen“, „Das Vergleichen von Bruchzahlen“.",
+   "stoff": 4,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Ordnen",
+   "frage": "Ordne der Größe nach (kleinster zuerst): 7/11, 2/11, 9/11, 5/11",
+   "optionen": [
+    "2/11 < 5/11 < 7/11 < 9/11",
+    "5/11 < 2/11 < 9/11 < 7/11",
+    "9/11 < 7/11 < 5/11 < 2/11"
+   ],
+   "antwort": "2/11 < 5/11 < 7/11 < 9/11",
+   "erklaerung": "Gleicher nenner: Der Bruch mit dem kleineren Zähler ist kleiner. Schulheft „Bruchzahlen“, „Das Vergleichen von Bruchzahlen“.",
+   "stoff": 4,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Ordnen",
+   "frage": "Ordne der Größe nach (kleinster zuerst): 4/13, 4/9, 4/5, 4/3",
+   "optionen": [
+    "4/9 < 4/13 < 4/3 < 4/5",
+    "4/3 < 4/5 < 4/9 < 4/13",
+    "4/13 < 4/9 < 4/5 < 4/3"
+   ],
+   "antwort": "4/13 < 4/9 < 4/5 < 4/3",
+   "erklaerung": "Gleicher zähler: Der Bruch mit dem größeren Nenner ist kleiner – das Ganze ist in mehr Teile geteilt. Schulheft „Bruchzahlen“, „Das Vergleichen von Bruchzahlen“.",
+   "stoff": 4,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Ordnen",
+   "frage": "Ordne der Größe nach (kleinster zuerst): 8/10, 3/10, 6/10, 1/10",
+   "optionen": [
+    "8/10 < 6/10 < 3/10 < 1/10",
+    "3/10 < 1/10 < 8/10 < 6/10",
+    "1/10 < 3/10 < 6/10 < 8/10"
+   ],
+   "antwort": "1/10 < 3/10 < 6/10 < 8/10",
+   "erklaerung": "Gleicher nenner: Der Bruch mit dem kleineren Zähler ist kleiner. Schulheft „Bruchzahlen“, „Das Vergleichen von Bruchzahlen“.",
+   "stoff": 4,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Vergleichen",
+   "frage": "Welcher Bruch ist größer: 3/7 oder 3/5?",
+   "optionen": [
+    "3/7",
+    "3/5"
+   ],
+   "antwort": "3/5",
+   "erklaerung": "Schulheft „Bruchzahlen“: gleicher Zähler → kleinerer Nenner ist größer; gleicher Nenner → größerer Zähler ist größer.",
+   "stoff": 4,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Vergleichen",
+   "frage": "Welcher Bruch ist größer: 5/9 oder 5/6?",
+   "optionen": [
+    "5/6",
+    "5/9"
+   ],
+   "antwort": "5/6",
+   "erklaerung": "Schulheft „Bruchzahlen“: gleicher Zähler → kleinerer Nenner ist größer; gleicher Nenner → größerer Zähler ist größer.",
+   "stoff": 4,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Vergleichen",
+   "frage": "Welcher Bruch ist größer: 2/11 oder 2/13?",
+   "optionen": [
+    "2/11",
+    "2/13"
+   ],
+   "antwort": "2/11",
+   "erklaerung": "Schulheft „Bruchzahlen“: gleicher Zähler → kleinerer Nenner ist größer; gleicher Nenner → größerer Zähler ist größer.",
+   "stoff": 4,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Vergleichen",
+   "frage": "Welcher Bruch ist größer: 7/12 oder 5/12?",
+   "optionen": [
+    "7/12",
+    "5/12"
+   ],
+   "antwort": "7/12",
+   "erklaerung": "Schulheft „Bruchzahlen“: gleicher Zähler → kleinerer Nenner ist größer; gleicher Nenner → größerer Zähler ist größer.",
+   "stoff": 4,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Vergleichen",
+   "frage": "Welcher Bruch ist größer: 4/9 oder 7/9?",
+   "optionen": [
+    "7/9",
+    "4/9"
+   ],
+   "antwort": "7/9",
+   "erklaerung": "Schulheft „Bruchzahlen“: gleicher Zähler → kleinerer Nenner ist größer; gleicher Nenner → größerer Zähler ist größer.",
+   "stoff": 4,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Vergleichen",
+   "frage": "Welcher Bruch ist größer: 6/15 oder 6/10?",
+   "optionen": [
+    "6/10",
+    "6/15"
+   ],
+   "antwort": "6/10",
+   "erklaerung": "Schulheft „Bruchzahlen“: gleicher Zähler → kleinerer Nenner ist größer; gleicher Nenner → größerer Zähler ist größer.",
+   "stoff": 4,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit …",
+   "frage": "Erweitere 8/2 mit 2.",
+   "antwort": [
+    "16/4",
+    "16 / 4"
+   ],
+   "erklaerung": "Zähler und Nenner mal 2: 8/2 = 16/4. Schulheft „Bruchzahlen“ „Erweitern von Brüchen“ (Erweiterungszahl 2).",
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit …",
+   "frage": "Erweitere 5/3 mit 3.",
+   "antwort": [
+    "15/9",
+    "15 / 9"
+   ],
+   "erklaerung": "Zähler und Nenner mal 3: 5/3 = 15/9. Schulheft „Bruchzahlen“ „Erweitern von Brüchen“ (Erweiterungszahl 3).",
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit …",
+   "frage": "Erweitere 6/13 mit 3.",
+   "antwort": [
+    "18/39",
+    "18 / 39"
+   ],
+   "erklaerung": "Zähler und Nenner mal 3: 6/13 = 18/39. Schulheft „Bruchzahlen“ „Erweitern von Brüchen“ (Erweiterungszahl 3).",
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit …",
+   "frage": "Erweitere 3/4 mit 4.",
+   "antwort": [
+    "12/16",
+    "12 / 16"
+   ],
+   "erklaerung": "Zähler und Nenner mal 4: 3/4 = 12/16. Schulheft „Bruchzahlen“ „Erweitern von Brüchen“ (Erweiterungszahl 4).",
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit …",
+   "frage": "Erweitere 7/6 mit 6.",
+   "antwort": [
+    "42/36",
+    "42 / 36"
+   ],
+   "erklaerung": "Zähler und Nenner mal 6: 7/6 = 42/36. Schulheft „Bruchzahlen“ „Erweitern von Brüchen“ (Erweiterungszahl 6).",
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit …",
+   "frage": "Erweitere 2/9 mit 9.",
+   "antwort": [
+    "18/81",
+    "18 / 81"
+   ],
+   "erklaerung": "Zähler und Nenner mal 9: 2/9 = 18/81. Schulheft „Bruchzahlen“ „Erweitern von Brüchen“ (Erweiterungszahl 9).",
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit …",
+   "frage": "Erweitere 5/7 mit 11.",
+   "antwort": [
+    "55/77",
+    "55 / 77"
+   ],
+   "erklaerung": "Zähler und Nenner mal 11: 5/7 = 55/77. Schulheft „Bruchzahlen“ „Erweitern von Brüchen“ (Erweiterungszahl 11).",
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit …",
+   "frage": "Erweitere 4/12 mit 10.",
+   "antwort": [
+    "40/120",
+    "40 / 120"
+   ],
+   "erklaerung": "Zähler und Nenner mal 10: 4/12 = 40/120. Schulheft „Bruchzahlen“ „Erweitern von Brüchen“ (Erweiterungszahl 10).",
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit …",
+   "frage": "Erweitere 3/8 mit 4.",
+   "antwort": [
+    "12/32",
+    "12 / 32"
+   ],
+   "erklaerung": "Zähler und Nenner mal 4: 3/8 = 12/32. Schulheft „Bruchzahlen“ „Erweitern von Brüchen“ (Erweiterungszahl 4).",
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit …",
+   "frage": "Erweitere 2/3 mit 6.",
+   "antwort": [
+    "12/18",
+    "12 / 18"
+   ],
+   "erklaerung": "Zähler und Nenner mal 6: 2/3 = 12/18. Schulheft „Bruchzahlen“ „Erweitern von Brüchen“ (Erweiterungszahl 6).",
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit …",
+   "frage": "Erweitere 4/5 mit 3.",
+   "antwort": [
+    "12/15",
+    "12 / 15"
+   ],
+   "erklaerung": "Zähler und Nenner mal 3: 4/5 = 12/15. Schulheft „Bruchzahlen“ „Erweitern von Brüchen“ (Erweiterungszahl 3).",
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit …",
+   "frage": "Erweitere 7/9 mit 5.",
+   "antwort": [
+    "35/45",
+    "35 / 45"
+   ],
+   "erklaerung": "Zähler und Nenner mal 5: 7/9 = 35/45. Schulheft „Bruchzahlen“ „Erweitern von Brüchen“ (Erweiterungszahl 5).",
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit …",
+   "frage": "Erweitere 1/6 mit 5.",
+   "antwort": [
+    "5/30",
+    "5 / 30"
+   ],
+   "erklaerung": "Zähler und Nenner mal 5: 1/6 = 5/30. Schulheft „Bruchzahlen“ „Erweitern von Brüchen“ (Erweiterungszahl 5).",
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern mit …",
+   "frage": "Erweitere 5/11 mit 3.",
+   "antwort": [
+    "15/33",
+    "15 / 33"
+   ],
+   "erklaerung": "Zähler und Nenner mal 3: 5/11 = 15/33. Schulheft „Bruchzahlen“ „Erweitern von Brüchen“ (Erweiterungszahl 3).",
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern auf …",
+   "frage": "Erweitere 3/2 auf Zwölftel. Wie heißt der neue Zähler?",
+   "antwort": [
+    "18"
+   ],
+   "erklaerung": "12 : 2 = 6 → Erweiterungszahl 6: 3/2 = 18/12. (Schulheft „Bruchzahlen“: „auf Zwölftel“, „auf Hundertstel“.)",
+   "zahl": true,
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern auf …",
+   "frage": "Erweitere 4/6 auf Zwölftel. Wie heißt der neue Zähler?",
+   "antwort": [
+    "8"
+   ],
+   "erklaerung": "12 : 6 = 2 → Erweiterungszahl 2: 4/6 = 8/12. (Schulheft „Bruchzahlen“: „auf Zwölftel“, „auf Hundertstel“.)",
+   "zahl": true,
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern auf …",
+   "frage": "Erweitere 9/3 auf Zwölftel. Wie heißt der neue Zähler?",
+   "antwort": [
+    "36"
+   ],
+   "erklaerung": "12 : 3 = 4 → Erweiterungszahl 4: 9/3 = 36/12. (Schulheft „Bruchzahlen“: „auf Zwölftel“, „auf Hundertstel“.)",
+   "zahl": true,
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern auf …",
+   "frage": "Erweitere 7/4 auf Zwölftel. Wie heißt der neue Zähler?",
+   "antwort": [
+    "21"
+   ],
+   "erklaerung": "12 : 4 = 3 → Erweiterungszahl 3: 7/4 = 21/12. (Schulheft „Bruchzahlen“: „auf Zwölftel“, „auf Hundertstel“.)",
+   "zahl": true,
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern auf …",
+   "frage": "Erweitere 5/6 auf Zwölftel. Wie heißt der neue Zähler?",
+   "antwort": [
+    "10"
+   ],
+   "erklaerung": "12 : 6 = 2 → Erweiterungszahl 2: 5/6 = 10/12. (Schulheft „Bruchzahlen“: „auf Zwölftel“, „auf Hundertstel“.)",
+   "zahl": true,
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern auf …",
+   "frage": "Erweitere 1/3 auf Zwölftel. Wie heißt der neue Zähler?",
+   "antwort": [
+    "4"
+   ],
+   "erklaerung": "12 : 3 = 4 → Erweiterungszahl 4: 1/3 = 4/12. (Schulheft „Bruchzahlen“: „auf Zwölftel“, „auf Hundertstel“.)",
+   "zahl": true,
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern auf …",
+   "frage": "Erweitere 4/20 auf Hundertstel. Wie heißt der neue Zähler?",
+   "antwort": [
+    "20"
+   ],
+   "erklaerung": "100 : 20 = 5 → Erweiterungszahl 5: 4/20 = 20/100. (Schulheft „Bruchzahlen“: „auf Zwölftel“, „auf Hundertstel“.)",
+   "zahl": true,
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern auf …",
+   "frage": "Erweitere 8/50 auf Hundertstel. Wie heißt der neue Zähler?",
+   "antwort": [
+    "16"
+   ],
+   "erklaerung": "100 : 50 = 2 → Erweiterungszahl 2: 8/50 = 16/100. (Schulheft „Bruchzahlen“: „auf Zwölftel“, „auf Hundertstel“.)",
+   "zahl": true,
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern auf …",
+   "frage": "Erweitere 3/4 auf Hundertstel. Wie heißt der neue Zähler?",
+   "antwort": [
+    "75"
+   ],
+   "erklaerung": "100 : 4 = 25 → Erweiterungszahl 25: 3/4 = 75/100. (Schulheft „Bruchzahlen“: „auf Zwölftel“, „auf Hundertstel“.)",
+   "zahl": true,
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern auf …",
+   "frage": "Erweitere 6/25 auf Hundertstel. Wie heißt der neue Zähler?",
+   "antwort": [
+    "24"
+   ],
+   "erklaerung": "100 : 25 = 4 → Erweiterungszahl 4: 6/25 = 24/100. (Schulheft „Bruchzahlen“: „auf Zwölftel“, „auf Hundertstel“.)",
+   "zahl": true,
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern auf …",
+   "frage": "Erweitere 7/20 auf Hundertstel. Wie heißt der neue Zähler?",
+   "antwort": [
+    "35"
+   ],
+   "erklaerung": "100 : 20 = 5 → Erweiterungszahl 5: 7/20 = 35/100. (Schulheft „Bruchzahlen“: „auf Zwölftel“, „auf Hundertstel“.)",
+   "zahl": true,
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern auf …",
+   "frage": "Erweitere 1/2 auf Hundertstel. Wie heißt der neue Zähler?",
+   "antwort": [
+    "50"
+   ],
+   "erklaerung": "100 : 2 = 50 → Erweiterungszahl 50: 1/2 = 50/100. (Schulheft „Bruchzahlen“: „auf Zwölftel“, „auf Hundertstel“.)",
+   "zahl": true,
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern auf …",
+   "frage": "Erweitere 9/10 auf Hundertstel. Wie heißt der neue Zähler?",
+   "antwort": [
+    "90"
+   ],
+   "erklaerung": "100 : 10 = 10 → Erweiterungszahl 10: 9/10 = 90/100. (Schulheft „Bruchzahlen“: „auf Zwölftel“, „auf Hundertstel“.)",
+   "zahl": true,
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern auf …",
+   "frage": "Erweitere 3/5 auf Hundertstel. Wie heißt der neue Zähler?",
+   "antwort": [
+    "60"
+   ],
+   "erklaerung": "100 : 5 = 20 → Erweiterungszahl 20: 3/5 = 60/100. (Schulheft „Bruchzahlen“: „auf Zwölftel“, „auf Hundertstel“.)",
+   "zahl": true,
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern auf …",
+   "frage": "Erweitere 11/25 auf Hundertstel. Wie heißt der neue Zähler?",
+   "antwort": [
+    "44"
+   ],
+   "erklaerung": "100 : 25 = 4 → Erweiterungszahl 4: 11/25 = 44/100. (Schulheft „Bruchzahlen“: „auf Zwölftel“, „auf Hundertstel“.)",
+   "zahl": true,
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Erweitern auf …",
+   "frage": "Erweitere 1/4 auf Zwölftel. Wie heißt der neue Zähler?",
+   "antwort": [
+    "3"
+   ],
+   "erklaerung": "12 : 4 = 3 → Erweiterungszahl 3: 1/4 = 3/12. (Schulheft „Bruchzahlen“: „auf Zwölftel“, „auf Hundertstel“.)",
+   "zahl": true,
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "auswahl",
+   "art": "Erweitern",
+   "frage": "Was passiert mit dem Wert eines Bruchs beim Erweitern?",
+   "optionen": [
+    "Er wird größer.",
+    "Er wird kleiner.",
+    "Er bleibt gleich.",
+    "Er verdoppelt sich."
+   ],
+   "antwort": "Er bleibt gleich.",
+   "erklaerung": "Schulheft „Bruchzahlen“: Der Wert des Bruches bleibt beim Erweitern gleich! Nur die Einteilung des Ganzen wird verfeinert.",
+   "stoff": 5,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzen mit …",
+   "frage": "Kürze 81/90 mit 9.",
+   "antwort": [
+    "9/10",
+    "9 / 10"
+   ],
+   "erklaerung": "Zähler und Nenner durch 9: 81/90 = 9/10. Schulheft „Bruchzahlen“ „Kürzen von Brüchen“ (Kürzungszahl 9).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzen mit …",
+   "frage": "Kürze 4/16 mit 4.",
+   "antwort": [
+    "1/4",
+    "1 / 4"
+   ],
+   "erklaerung": "Zähler und Nenner durch 4: 4/16 = 1/4. Schulheft „Bruchzahlen“ „Kürzen von Brüchen“ (Kürzungszahl 4).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzen mit …",
+   "frage": "Kürze 9/24 mit 3.",
+   "antwort": [
+    "3/8",
+    "3 / 8"
+   ],
+   "erklaerung": "Zähler und Nenner durch 3: 9/24 = 3/8. Schulheft „Bruchzahlen“ „Kürzen von Brüchen“ (Kürzungszahl 3).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzen mit …",
+   "frage": "Kürze 4/8 mit 2.",
+   "antwort": [
+    "2/4",
+    "2 / 4"
+   ],
+   "erklaerung": "Zähler und Nenner durch 2: 4/8 = 2/4. Schulheft „Bruchzahlen“ „Kürzen von Brüchen“ (Kürzungszahl 2).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzen mit …",
+   "frage": "Kürze 12/27 mit 3.",
+   "antwort": [
+    "4/9",
+    "4 / 9"
+   ],
+   "erklaerung": "Zähler und Nenner durch 3: 12/27 = 4/9. Schulheft „Bruchzahlen“ „Kürzen von Brüchen“ (Kürzungszahl 3).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzen mit …",
+   "frage": "Kürze 15/40 mit 5.",
+   "antwort": [
+    "3/8",
+    "3 / 8"
+   ],
+   "erklaerung": "Zähler und Nenner durch 5: 15/40 = 3/8. Schulheft „Bruchzahlen“ „Kürzen von Brüchen“ (Kürzungszahl 5).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzen mit …",
+   "frage": "Kürze 18/33 mit 3.",
+   "antwort": [
+    "6/11",
+    "6 / 11"
+   ],
+   "erklaerung": "Zähler und Nenner durch 3: 18/33 = 6/11. Schulheft „Bruchzahlen“ „Kürzen von Brüchen“ (Kürzungszahl 3).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Kürzen mit …",
+   "frage": "Kürze 20/35 mit 5.",
+   "antwort": [
+    "4/7",
+    "4 / 7"
+   ],
+   "erklaerung": "Zähler und Nenner durch 5: 20/35 = 4/7. Schulheft „Bruchzahlen“ „Kürzen von Brüchen“ (Kürzungszahl 5).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vollständig kürzen",
+   "frage": "Kürze 10/12 so weit wie möglich.",
+   "antwort": [
+    "5/6",
+    "5 / 6"
+   ],
+   "erklaerung": "Größte Kürzungszahl = 2: 10/12 = 5/6. Schulheft „Bruchzahlen“, Übungen f).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vollständig kürzen",
+   "frage": "Kürze 25/30 so weit wie möglich.",
+   "antwort": [
+    "5/6",
+    "5 / 6"
+   ],
+   "erklaerung": "Größte Kürzungszahl = 5: 25/30 = 5/6. Schulheft „Bruchzahlen“, Übungen f).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vollständig kürzen",
+   "frage": "Kürze 6/18 so weit wie möglich.",
+   "antwort": [
+    "1/3",
+    "1 / 3"
+   ],
+   "erklaerung": "Größte Kürzungszahl = 6: 6/18 = 1/3. (Im Heft steht 6/18 = 2/6 – man kann aber noch weiter kürzen.) Schulheft „Bruchzahlen“, Übungen f).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vollständig kürzen",
+   "frage": "Kürze 21/28 so weit wie möglich.",
+   "antwort": [
+    "3/4",
+    "3 / 4"
+   ],
+   "erklaerung": "Größte Kürzungszahl = 7: 21/28 = 3/4. Schulheft „Bruchzahlen“, Übungen f).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vollständig kürzen",
+   "frage": "Kürze 48/50 so weit wie möglich.",
+   "antwort": [
+    "24/25",
+    "24 / 25"
+   ],
+   "erklaerung": "Größte Kürzungszahl = 2: 48/50 = 24/25. Schulheft „Bruchzahlen“, Übungen f).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vollständig kürzen",
+   "frage": "Kürze 9/45 so weit wie möglich.",
+   "antwort": [
+    "1/5",
+    "1 / 5"
+   ],
+   "erklaerung": "Größte Kürzungszahl = 9: 9/45 = 1/5. Schulheft „Bruchzahlen“, Übungen f).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vollständig kürzen",
+   "frage": "Kürze 15/60 so weit wie möglich.",
+   "antwort": [
+    "1/4",
+    "1 / 4"
+   ],
+   "erklaerung": "Größte Kürzungszahl = 15: 15/60 = 1/4. Schulheft „Bruchzahlen“, Übungen f).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vollständig kürzen",
+   "frage": "Kürze 180/1000 so weit wie möglich.",
+   "antwort": [
+    "9/50",
+    "9 / 50"
+   ],
+   "erklaerung": "Größte Kürzungszahl = 20: 180/1000 = 9/50. Schulheft „Bruchzahlen“, Übungen f).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vollständig kürzen",
+   "frage": "Kürze 8/12 so weit wie möglich.",
+   "antwort": [
+    "2/3",
+    "2 / 3"
+   ],
+   "erklaerung": "Größte Kürzungszahl = 4: 8/12 = 2/3. Schulheft „Bruchzahlen“, Übungen f).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vollständig kürzen",
+   "frage": "Kürze 14/35 so weit wie möglich.",
+   "antwort": [
+    "2/5",
+    "2 / 5"
+   ],
+   "erklaerung": "Größte Kürzungszahl = 7: 14/35 = 2/5. Schulheft „Bruchzahlen“, Übungen f).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vollständig kürzen",
+   "frage": "Kürze 16/24 so weit wie möglich.",
+   "antwort": [
+    "2/3",
+    "2 / 3"
+   ],
+   "erklaerung": "Größte Kürzungszahl = 8: 16/24 = 2/3. Schulheft „Bruchzahlen“, Übungen f).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
+  },
+  {
+   "typ": "eingabe",
+   "art": "Vollständig kürzen",
+   "frage": "Kürze 12/30 so weit wie möglich.",
+   "antwort": [
+    "2/5",
+    "2 / 5"
+   ],
+   "erklaerung": "Größte Kürzungszahl = 6: 12/30 = 2/5. Schulheft „Bruchzahlen“, Übungen f).",
+   "stoff": 6,
+   "sprache": "de-AT",
+   "heft": true
   }
  ],
  "test": {
